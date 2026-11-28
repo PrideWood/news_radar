@@ -365,6 +365,11 @@
       "link": "https://gigazine.net/news/20261104-project-nomad",
       "title": "無料でネット接続なしでもWikipedia・教科書・オフラインマップが検索できAIアシスタントも搭載したオフライン知識検索ツール「Project NOMAD」"
     },
+    "05d07a771166aa91544d": {
+      "first_seen": "2026-11-29",
+      "link": "https://gigazine.net/news/20261128-filebrowser-quantum",
+      "title": "無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能"
+    },
     "05d0811f450c2392317b": {
       "first_seen": "2026-10-16",
       "link": "https://gigazine.net/news/20261016-accenture-ai-limit",
@@ -2255,11 +2260,6 @@
       "link": "https://gigazine.net/news/20260930-ibms-quantum-computer",
       "title": "IBMの量子コンピュータがスーパーコンピュータで100年かかる計算を19秒で完了"
     },
-    "270f948aaa33600958e7": {
-      "first_seen": "2026-08-29",
-      "link": "https://www.itmedia.co.jp/news/article/2608/29/2000000934",
-      "title": "大人向け「スーパーカー自転車」は和テイストだった リトラクタブルライトにRFID認証など装備満載"
-    },
     "271cd1fd7eb7c3b46b92": {
       "first_seen": "2026-09-22",
       "link": "https://gigazine.net/news/20260922-coffee-fat-muscle-sex-hormone",
@@ -2605,11 +2605,6 @@
       "link": "https://gigazine.net/news/20261006-google-gemini-ai-subscription",
       "title": "Googleが無料・下位プランで使えるGeminiのモデルを制限"
     },
-    "2d415217af4673dbe58f": {
-      "first_seen": "2026-08-29",
-      "link": "https://gigazine.net/news/20260828-cloudflare-dns-cache-optimization",
-      "title": "Cloudflareが1.1.1.1のDNSキャッシュを数十バイト単位で削り込んで100TBのメモリを節約"
-    },
     "2d59edbc348f6bf74972": {
       "first_seen": "2026-11-10",
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003044",
@@ -2619,11 +2614,6 @@
       "first_seen": "2026-10-13",
       "link": "https://gigazine.net/news/20261013-french-refrigerator-hacked",
       "title": "ハッカーがサイバー攻撃でスーパーの冷蔵庫を50℃まで加熱"
-    },
-    "2d7c8358007f7e09c8d1": {
-      "first_seen": "2026-08-29",
-      "link": "https://gigazine.net/news/20260829-million-years-without-sexual-reproduction-stick-insects",
-      "title": "150万年前からセックスをしていない昆虫に有性生殖の仕組みが残っていることが判明"
     },
     "2d93269b821031335bea": {
       "first_seen": "2026-10-29",
@@ -3449,11 +3439,6 @@
       "first_seen": "2026-10-08",
       "link": "https://gigazine.net/news/20261007-decisions-api",
       "title": "OpenAIが判断専用の「Decisions API」を公開、テキストや画像を約10倍高速に判定して確率や信頼度を出力"
-    },
-    "3ae316b553077c473026": {
-      "first_seen": "2026-08-29",
-      "link": "https://www.itmedia.co.jp/news/article/2608/28/2000000890",
-      "title": "大学入試センター、公式サイトの資料一覧ページが公開状態に 非公開化は「誤解を避けるため」"
     },
     "3af2cd1cbfa6a89e7457": {
       "first_seen": "2026-11-17",
@@ -5285,11 +5270,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2140356.html",
       "title": "大韓航空、「スターリンク」導入 機内Wi-Fi無料"
     },
-    "5a63c8030fed79f30c45": {
-      "first_seen": "2026-08-29",
-      "link": "https://gigazine.net/news/20260829-glm-5-3-open",
-      "title": "中国製AIモデル「GLM-5.3」が約束通りオープンモデルとして無償公開される、Claude Fable 5やGPT-5.6 Solに匹敵する高性能モデル"
-    },
     "5a7cfba950cd4c2c7a94": {
       "first_seen": "2026-11-05",
       "link": "https://www.watch.impress.co.jp/docs/watchplus/2153087.html",
@@ -5644,6 +5624,11 @@
       "first_seen": "2026-10-09",
       "link": "https://gigazine.net/news/20261009-microsoft-cloud-storage",
       "title": "Microsoft 365の「Family」と「Premium」プランでOneDriveの容量が「1人1TB×最大6人」から「全員で2TB」に減少"
+    },
+    "61b993c6e90a4f9efe94": {
+      "first_seen": "2026-11-29",
+      "link": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer",
+      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw"
     },
     "61d52b693b2e296042b4": {
       "first_seen": "2026-10-16",
@@ -6820,11 +6805,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2157382.html",
       "title": "ジェンスン・フアン氏がNVIDIA CEO復帰に意欲 取締役会は「復職はない」"
     },
-    "75e49a819bf1d56925e8": {
-      "first_seen": "2026-08-29",
-      "link": "https://gigazine.net/news/20260829-fujifilm-utsurundesu-black-and-white",
-      "title": "「写ルンです」で白黒のモノクロ写真を誰でも簡単に撮れる「写ルンです Black and White」で撮影＆現像してみたよレビュー"
-    },
     "75e6c8c3bdfa5563ae70": {
       "first_seen": "2026-11-25",
       "link": "https://gigazine.net/news/20261125-wilkinson-ginger-apple",
@@ -6869,11 +6849,6 @@
       "first_seen": "2026-10-28",
       "link": "https://gigazine.net/news/20261028-tp-link-exceed-power-limit",
       "title": "TP-Linkのルーターが電力制限に違反していたとFCCが警告、「虚偽または不正確な情報」を提出していてさらなる販売禁止措置につながる可能性があるとの指摘も"
-    },
-    "7651de595389c792bb9d": {
-      "first_seen": "2026-08-29",
-      "link": "https://www.watch.impress.co.jp/docs/news/2135816.html",
-      "title": "口をつけずに膨らませられるネックピロー マーナ"
     },
     "767560b00874fc97698e": {
       "first_seen": "2026-10-24",
@@ -8159,6 +8134,11 @@
       "first_seen": "2026-11-15",
       "link": "https://gigazine.net/news/20261114-japanese-wives-earn-more-husbands-households",
       "title": "日本では妻の収入が増えると夫はより多くの家事をするようになるのか？"
+    },
+    "8d6a910f6a1880b17056": {
+      "first_seen": "2026-11-29",
+      "link": "https://gigazine.net/news/20261128-clickbait-paradox",
+      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果"
     },
     "8d75bd3e7899d875cb51": {
       "first_seen": "2026-10-24",
@@ -9595,6 +9575,11 @@
       "link": "https://gigazine.net/news/20261119-speech-cpp",
       "title": "録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能"
     },
+    "a7c4e37ccb837e48ceff": {
+      "first_seen": "2026-11-29",
+      "link": "https://www.watch.impress.co.jp/docs/news/2160168.html",
+      "title": "Amazonブラックフライデーのオススメは? 注目商品を編集部がセレクト"
+    },
     "a7cec99e309288950852": {
       "first_seen": "2026-11-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2157823.html",
@@ -10004,6 +9989,11 @@
       "first_seen": "2026-10-31",
       "link": "https://gigazine.net/news/20261031-gigazine-kindle-ranking-2026-09",
       "title": "『鬼滅の刃』フィギュア・『この世界の片隅に』片渕須直監督インタビュー・書店の減少問題などAmazonで売上トップ10のGIGAZINE記事ランキング2026年9月版はコレ！"
+    },
+    "af7acc4a02e27b0823bb": {
+      "first_seen": "2026-11-29",
+      "link": "https://gigazine.net/news/20261128-google-fitbit-edge-review",
+      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー"
     },
     "af85f1d70e8b649a3221": {
       "first_seen": "2026-09-14",
@@ -12530,6 +12520,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2136928.html",
       "title": "ローソン、レジ前「不要レシート」をトイレットペーパーに再生"
     },
+    "d88acaef6610410b06c9": {
+      "first_seen": "2026-11-29",
+      "link": "https://www.watch.impress.co.jp/docs/news/2159957.html",
+      "title": "手のひらサイズのカメラ、“限界超える”靴など 編集部：浅井【ブラックフライデーほしいもの】"
+    },
     "d8941b0614efbb28c15a": {
       "first_seen": "2026-10-22",
       "link": "https://www.watch.impress.co.jp/docs/news/2149971.html",
@@ -14834,6 +14829,11 @@
       "first_seen": "2026-11-06",
       "link": "https://www.watch.impress.co.jp/docs/news/2154351.html",
       "title": "米国中間選挙でAIデータセンターに逆風 OpenAI、Googleらが地域貢献をアピール"
+    },
+    "fd44b9349e00c917db5c": {
+      "first_seen": "2026-11-29",
+      "link": "https://gigazine.net/news/20261128-pc-deal-check",
+      "title": "組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」"
     },
     "fd4f81df190f215302c4": {
       "first_seen": "2026-09-01",

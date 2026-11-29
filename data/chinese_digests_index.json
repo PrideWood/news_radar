@@ -1,32 +1,39 @@
 {
   "digests": [
     {
+      "date": "2026-11-29",
+      "file": "chinese_digests/2026-11-29.md",
+      "title": "News Radar - 2026-11-29",
+      "item_count": 10,
+      "updated_at": "2026-11-29T07:13:17+00:00"
+    },
+    {
       "date": "2026-11-28",
       "file": "chinese_digests/2026-11-28.md",
       "title": "News Radar - 2026-11-28",
       "item_count": 10,
-      "updated_at": "2026-11-28T07:38:09+00:00"
+      "updated_at": "2026-11-29T07:13:09+00:00"
     },
     {
       "date": "2026-11-27",
       "file": "chinese_digests/2026-11-27.md",
       "title": "News Radar - 2026-11-27",
       "item_count": 10,
-      "updated_at": "2026-11-28T07:37:57+00:00"
+      "updated_at": "2026-11-29T07:13:09+00:00"
     },
     {
       "date": "2026-11-26",
       "file": "chinese_digests/2026-11-26.md",
       "title": "News Radar - 2026-11-26",
       "item_count": 10,
-      "updated_at": "2026-11-28T07:37:57+00:00"
+      "updated_at": "2026-11-29T07:13:09+00:00"
     },
     {
       "date": "2026-11-25",
       "file": "chinese_digests/2026-11-25.md",
       "title": "News Radar - 2026-11-25",
       "item_count": 10,
-      "updated_at": "2026-11-28T07:37:57+00:00"
+      "updated_at": "2026-11-29T07:13:09+00:00"
     }
   ]
 }

@@ -2825,11 +2825,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2142493.html",
       "title": "Suicaのペンギンに変わる新キャラ、投票は9月23日まで"
     },
-    "30f90ae2e09cfaca77c2": {
-      "first_seen": "2026-08-30",
-      "link": "https://gigazine.net/news/20260829-apple-watch-ultra-4-rumor",
-      "title": "間もなくの発表が予想されるApple Watch Ultra 4のウワサまとめ"
-    },
     "31042096bdbccdc1e4d2": {
       "first_seen": "2026-11-19",
       "link": "https://www.itmedia.co.jp/news/article/2611/18/2000003302",
@@ -3244,11 +3239,6 @@
       "first_seen": "2026-11-11",
       "link": "https://gigazine.net/news/20261111-windows-update",
       "title": "今日は毎月恒例「Windows Update」の日、1235件の脆弱性とOutlookのゼロデイ脆弱性を修正"
-    },
-    "37415999b1df73935447": {
-      "first_seen": "2026-08-30",
-      "link": "https://www.watch.impress.co.jp/docs/news/2136485.html",
-      "title": "トライアル×西友 合体スーパー5号店、青梅にオープン"
     },
     "3762a8c927e1ebb117a5": {
       "first_seen": "2026-10-30",
@@ -4255,11 +4245,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/03/2000001983",
       "title": "Apple、macOSの「フルディスクアクセス」に追加の制御を導入へ 「AIエージェントの進化でリスクが大幅に増大」"
     },
-    "4a164560113044c9359b": {
-      "first_seen": "2026-08-30",
-      "link": "https://www.watch.impress.co.jp/docs/news/2136573.html",
-      "title": "トライアル×スギ薬局の協業始動 福岡のトライアル2店に調剤薬局"
-    },
     "4a3678374b5b64b8a3f0": {
       "first_seen": "2026-10-27",
       "link": "https://gigazine.net/news/20261026-sony-microphone-ecm-ax10-appearance",
@@ -5035,11 +5020,6 @@
       "link": "https://gigazine.net/news/20261124-nvidia-pair",
       "title": "複数のPCにローカルAIの処理を割り振れるNVIDIA製ツール「Personal AI Router(PAIR)」の有用性検証結果が公開される"
     },
-    "55a32131d12ffaac97cb": {
-      "first_seen": "2026-08-30",
-      "link": "https://www.watch.impress.co.jp/docs/news/2136651.html",
-      "title": "グーグル、購入した電子書籍を「Gemini Notebook」に追加可能に"
-    },
     "55b6f9ff1be1d932d409": {
       "first_seen": "2026-11-26",
       "link": "https://gigazine.net/news/20261126-xnu-linux",
@@ -5580,6 +5560,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/30/2000002683",
       "title": "“AI面接官”は人間より内定を出しやすい？ 定着率も18％増 約7万人で実験"
     },
+    "605fd7a154d983afb745": {
+      "first_seen": "2026-11-30",
+      "link": "https://www.watch.impress.co.jp/docs/news/2160068.html",
+      "title": "シャオミ初イヤーカフイヤフォン、年末の掃除用品 編集部：佐々木【ブラックフライデーほしいもの】"
+    },
     "606be0968c1aab7eb416": {
       "first_seen": "2026-09-24",
       "link": "https://www.itmedia.co.jp/news/article/2609/23/2000001674",
@@ -5814,11 +5799,6 @@
       "first_seen": "2026-10-13",
       "link": "https://gigazine.net/news/20261013-strength-training-shrink-fat-cells",
       "title": "筋トレは「体重が減る前」から脂肪細胞を縮小させて健康にメリットをもたらす可能性"
-    },
-    "64a5537401514806e4cf": {
-      "first_seen": "2026-08-30",
-      "link": "https://www.itmedia.co.jp/news/article/2608/28/2000000908",
-      "title": "トレファク子会社に不正アクセス、13万人超の顧客情報漏えい 二段階認証設定しておらず"
     },
     "64c7603bc4922a7dd2ea": {
       "first_seen": "2026-10-30",
@@ -7275,6 +7255,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/16/2000002340",
       "title": "ファンケルとアテニア、計約83万件の会員情報漏えい ECサイトに不正アクセス"
     },
+    "7dbb3376b670ab138401": {
+      "first_seen": "2026-11-30",
+      "link": "https://gigazine.net/news/20261129-ai-shortcut",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明"
+    },
     "7de3e6651597f8e343c5": {
       "first_seen": "2026-10-24",
       "link": "https://www.watch.impress.co.jp/docs/news/2149742.html",
@@ -7505,11 +7490,6 @@
       "link": "https://gigazine.net/news/20261028-claude-mythos-5-failure",
       "title": "Claude Mythos 5がGitHubに悪意あるコードを送り込み偽アカウントで開発者に圧力をかけた問題の原因をAnthropicが分析"
     },
-    "812f413827d054d65ac7": {
-      "first_seen": "2026-08-30",
-      "link": "https://gigazine.net/news/20260829-aphantasia-guide",
-      "title": "「赤いリンゴを心の中で思い浮かべて」と言われても何も視覚化できない「アファンタジア」入門ガイド"
-    },
     "819a826295a1c6e4a2c7": {
       "first_seen": "2026-11-12",
       "link": "https://www.itmedia.co.jp/news/article/2611/12/2000003138",
@@ -7624,6 +7604,11 @@
       "first_seen": "2026-09-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2139817.html",
       "title": "楽天、東京・豊洲に自動配送ロボ 晴海とあわせ湾岸5万戸をカバー"
+    },
+    "83ead9c6c0831acaf8b6": {
+      "first_seen": "2026-11-30",
+      "link": "https://gigazine.net/news/20261129-mini-pc-finder",
+      "title": "無料でお得なミニPCを自動的に発見できる「Mini PC Finder」"
     },
     "840cd3b41ff7d72e17f0": {
       "first_seen": "2026-10-17",
@@ -8589,6 +8574,11 @@
       "first_seen": "2026-10-19",
       "link": "https://www.itmedia.co.jp/news/article/2610/19/2000002358",
       "title": "Studio漏えい、個情委への報告で混乱 フォーム利用者に「報告必要な場合も」→翌日「保留して」"
+    },
+    "947c0b23db6fb97f7dbb": {
+      "first_seen": "2026-11-30",
+      "link": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts",
+      "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」"
     },
     "948bd07f67207ecbd570": {
       "first_seen": "2026-10-14",
@@ -9634,6 +9624,11 @@
       "first_seen": "2026-11-13",
       "link": "https://gigazine.net/news/20261113-nvidia-rtx-5080-store-price",
       "title": "「GeForce RTX 5080」がNVIDIAのアメリカ向け公式ストアから一時姿を消す、実売価格は希望小売価格の約2.2倍に"
+    },
+    "a83a7676a424ae8f1500": {
+      "first_seen": "2026-11-30",
+      "link": "https://gigazine.net/news/20261129-google-pixel-tag",
+      "title": "Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー"
     },
     "a87b64ee3692e5ab7f2c": {
       "first_seen": "2026-10-18",
@@ -11789,6 +11784,11 @@
       "first_seen": "2026-11-22",
       "link": "https://gigazine.net/news/20261122-happiness-emotional-lever-openness-diversity",
       "title": "多様性を受け入れるには「幸福感」が重要かもしれないとの研究結果"
+    },
+    "cb8f120b16381b020427": {
+      "first_seen": "2026-11-30",
+      "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality",
+      "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性"
     },
     "cbaa900e293a17699a8e": {
       "first_seen": "2026-10-04",

@@ -185,6 +185,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2160111.html",
       "title": "Microsoft 365が21％オフ、Dropbox Plusが24％オフ【Amazonブラックフライデー】"
     },
+    "02fe7cbc1f5dd5b57287": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161982.html",
+      "title": "京急・神奈川新町駅、12月8日に橋上駅舎へ 中央改札を移設"
+    },
     "030e389e5b0e2bd70ff2": {
       "first_seen": "2026-10-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2148944.html",
@@ -294,6 +299,11 @@
       "first_seen": "2026-10-02",
       "link": "https://www.watch.impress.co.jp/docs/news/2144840.html",
       "title": "こどもNISA、口座開設の事前申込が各社でスタート"
+    },
+    "049d96b3792edf6f8e94": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161981.html",
+      "title": "Meta、ラベルのないAIコンテンツをおすすめ非表示に"
     },
     "04b5a15f76825c9a1986": {
       "first_seen": "2026-10-13",
@@ -424,6 +434,11 @@
       "first_seen": "2026-11-30",
       "link": "https://www.watch.impress.co.jp/docs/news/2160392.html",
       "title": "SUUMO、理想の家をAI生成する無料アプリ「おうちメーカー」"
+    },
+    "06103e5405b87e552e01": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712",
+      "title": "AWSとOpenAIが協力してFDEを展開へ"
     },
     "0611428a9c1abfb0fe5b": {
       "first_seen": "2026-11-17",
@@ -910,11 +925,6 @@
       "link": "https://gigazine.net/news/20261120-bluesky-impression",
       "title": "Blueskyで投稿の閲覧数を確認できる機能のベータテストが始まる"
     },
-    "0ddb2643005b46ab7073": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001411",
-      "title": "「すばやさがあがるリュック」など……ドラクエ商品予約にアクセス集中、エラー連発→完売 グラニフ謝罪、追加受注へ"
-    },
     "0dec33602030071b6373": {
       "first_seen": "2026-10-30",
       "link": "https://www.watch.impress.co.jp/docs/news/2152548.html",
@@ -969,6 +979,11 @@
       "first_seen": "2026-10-29",
       "link": "https://gigazine.net/news/20261028-headline",
       "title": "2026年10月28日のヘッドラインニュース"
+    },
+    "0efd7d7ec6ef57e008a0": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung",
+      "title": "『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい"
     },
     "0f2e53a88f1c7b572d3f": {
       "first_seen": "2026-10-07",
@@ -1195,10 +1210,10 @@
       "link": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly",
       "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル"
     },
-    "13b460904db4c282b801": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260911-lotte-yukimi-daifuku-chocolate",
-      "title": "もちっと柔らかなおもちに濃厚チョコアイスとパリッと食感のチョコが詰まった「雪見だいふく 濃厚チョコ～パリッと食感チョコ入り～」を食べてみた"
+    "1430ada45b35d73c4ff3": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-winhance",
+      "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる"
     },
     "1440a1704bc8c6ace5d8": {
       "first_seen": "2026-11-02",
@@ -1399,6 +1414,11 @@
       "first_seen": "2026-11-20",
       "link": "https://www.watch.impress.co.jp/docs/series/tsukamoto/2156820.html",
       "title": "【お金の教室】お金はどこに置くのが正解? 定期預金 vs 国債 ネット銀行も含めて比べてみた"
+    },
+    "17d98a2db8a75bd859b5": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161917.html",
+      "title": "Meta、AIエージェント専用の小型端末「Muse Charm」 299ドル"
     },
     "17e8cb703806d23a3d07": {
       "first_seen": "2026-10-17",
@@ -1629,6 +1649,11 @@
       "first_seen": "2026-11-14",
       "link": "https://www.watch.impress.co.jp/docs/news/2156470.html",
       "title": "Microsoft 365、接続障害からおおむね回復 後日詳細を報告へ"
+    },
+    "1cca4036eeae569dd619": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162161.html",
+      "title": "Suica新キャラ“B案のあの子”が高輪で公開 全身360度チェックしてきた!"
     },
     "1cfe64eb3dff12d7b2e4": {
       "first_seen": "2026-12-04",
@@ -2045,6 +2070,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/14/2000002240",
       "title": "「Google Play」、AI Studioで作った自作アプリを自分の端末で実行可能に AIでゲームを探す機能も"
     },
+    "23936d67afa619fe4548": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず"
+    },
     "23a79b0f63c06d3c9e55": {
       "first_seen": "2026-10-09",
       "link": "https://www.watch.impress.co.jp/docs/news/2146812.html",
@@ -2400,15 +2430,15 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2155063.html",
       "title": "Meta「Muse」がApple WatchとWear OSに対応 アバターが動く"
     },
+    "295a279c4a2da5c27caf": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711",
+      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け"
+    },
     "297418bf37c046c6da5d": {
       "first_seen": "2026-10-15",
       "link": "https://www.itmedia.co.jp/news/article/2610/15/2000002258",
       "title": "“コネクテッドカー”はGoogleやMetaにどれだけ情報を送っている？ 21車種30アプリを調査"
-    },
-    "297d4a0962d273e5722d": {
-      "first_seen": "2026-09-13",
-      "link": "https://gigazine.net/news/20260913-ceramic-water-filter",
-      "title": "非常にシンプルな「陶器製浄水器」の仕組みと大量製造方法"
     },
     "2987dccc3707534a6cfe": {
       "first_seen": "2026-11-05",
@@ -2575,20 +2605,10 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2157983.html",
       "title": "イケア新宿跡地に「Alpen TOKYO」旗艦店 エリア2店舗目"
     },
-    "2b6fff49483dc8063847": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001406",
-      "title": "デジタル庁に不正アクセス、個人情報24.6万件漏えいか 各府省庁の職員情報など"
-    },
     "2b92f640e895d9a0a2c2": {
       "first_seen": "2026-10-27",
       "link": "https://www.itmedia.co.jp/news/article/2610/27/2000002610",
       "title": "GMO不正アクセス、犯人側は「27日に顧客のPC攻撃」予告 GMOが端末回収、ホワイトハッカーが解析中"
-    },
-    "2b96816eac9b23ccf8b9": {
-      "first_seen": "2026-09-13",
-      "link": "https://gigazine.net/news/20260912-viking-nun",
-      "title": "ヴァイキングに対抗してイングランドの歴史を形作った女王「エセルフリーダ」"
     },
     "2b98a3b0150f77a73559": {
       "first_seen": "2026-10-27",
@@ -2704,11 +2724,6 @@
       "first_seen": "2026-10-14",
       "link": "https://www.watch.impress.co.jp/docs/news/2144972.html",
       "title": "G-SHOCK、ブルーサファイアがアクセントのオールブラックモデル"
-    },
-    "2e7029dd9d16cc1815a0": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260912-wild-monkeys-track-tool-record",
-      "title": "野生のサルが木の実を割るときに「過去に使われた石」を好むことが判明"
     },
     "2e8d29e7f31944fb283d": {
       "first_seen": "2026-10-18",
@@ -3109,6 +3124,11 @@
       "first_seen": "2026-10-31",
       "link": "https://www.watch.impress.co.jp/docs/news/2152617.html",
       "title": "bitFlyer、重要取引にパスキー認証を導入"
+    },
+    "34db2a0d41980a4e73c5": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161987.html",
+      "title": "ドンキ、「食料品消費税1%」に向けた外食コラボプロジェクト"
     },
     "351950046ae37a36e2f3": {
       "first_seen": "2026-10-29",
@@ -3594,6 +3614,11 @@
       "first_seen": "2026-11-06",
       "link": "https://gigazine.net/news/20261106-openai-gpt-6-cyber",
       "title": "OpenAIがサイバーセキュリティのためのAI「GPT-6 Cyber」を発表"
+    },
+    "3c675a95dd4ed0dbb21b": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728",
+      "title": "暗号資産大手Coinbaseが「コードレッド」 耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調"
     },
     "3c6e1611dd16c3505d10": {
       "first_seen": "2026-11-20",
@@ -4510,11 +4535,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2152732.html",
       "title": "トヨタとウェイモ、27年に国内で自動運転タクシー"
     },
-    "4cf22d3eb50dbfb13076": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260912-paramedics-shoes-japan-etiquette",
-      "title": "「救急隊員の靴は脱いだ形そのままに」という日本の救急隊員の呼びかけが海外で報道され「緊急時でも靴を脱ぐべきか？」という大激論に"
-    },
     "4cf2833fc232a479da9a": {
       "first_seen": "2026-11-17",
       "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003250",
@@ -5040,11 +5060,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2141756.html",
       "title": "三井住友カード、韓国利用で最大20%Vポイント還元"
     },
-    "55469ef855a33ab2d229": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260912-maps-without-poland",
-      "title": "昔のWindowsの地図でポーランドが海になっていたのはなぜか？"
-    },
     "5578ac571810681db069": {
       "first_seen": "2026-10-18",
       "link": "https://gigazine.net/news/20261018-dokodemo-rokehan",
@@ -5100,6 +5115,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2146117.html",
       "title": "川崎重工、会話や捜し物ができるロボット「ホーム・レオ」 高齢者の日常支援"
     },
+    "5623f270359ebf4bcd65": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162149.html",
+      "title": "高速道路のETC深夜割引、27年2月4日から見直し 「時間内に走った分」だけ3割引に"
+    },
     "5636a2f848412a27e43e": {
       "first_seen": "2026-11-25",
       "link": "https://gigazine.net/news/20261125-headline",
@@ -5150,6 +5170,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2148462.html",
       "title": "りそなHDとJCBが資本業務提携 企業向け決済など連携強化"
     },
+    "57d2ad4dc72cfa81e714": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-measure-alignment",
+      "title": "OpenAIがAIの安全性測定方法を解説"
+    },
     "57da8a0e4beff6640696": {
       "first_seen": "2026-12-02",
       "link": "https://gigazine.net/news/20261202-5-foods-good-for-brain-health",
@@ -5159,6 +5184,11 @@
       "first_seen": "2026-10-23",
       "link": "https://gigazine.net/news/20261023-cloudflare-stats-php2shell-attempts",
       "title": "「PHP2Shell」脆弱性公表後に悪用試行が数百万件単位に増加したとCloudflareが報告、顧客向けには新ファイアウォールを開発して有効化"
+    },
+    "57f0b134e1f4530d207a": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-open-webui-security-authentication",
+      "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた"
     },
     "57fee1b951331e33ba29": {
       "first_seen": "2026-11-05",
@@ -5314,11 +5344,6 @@
       "first_seen": "2026-10-22",
       "link": "https://gigazine.net/news/20261021-voxtral-3",
       "title": "リアルタイム文字起こしや特定の人物の音声クローンが可能な音声AI群「Voxtral 3」"
-    },
-    "5a4545d346f50234864b": {
-      "first_seen": "2026-09-13",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140356.html",
-      "title": "大韓航空、「スターリンク」導入 機内Wi-Fi無料"
     },
     "5a7cfba950cd4c2c7a94": {
       "first_seen": "2026-11-05",
@@ -6225,6 +6250,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2609/23/2000001677",
       "title": "Apple、ロンドンにライブ会場「Apple Music Hall」を開設 空間オーディオ収録や配信設備付き"
     },
+    "6b1643478047b1d29cd4": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ"
+    },
     "6b2b28470496530b2531": {
       "first_seen": "2026-10-01",
       "link": "https://www.itmedia.co.jp/news/article/2609/30/2000001892",
@@ -6310,15 +6340,15 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/16/2000002343",
       "title": "うるう秒、27年5月に廃止 国際度量衡総会で決定 通信や情報システムの障害防止へ"
     },
-    "6cb7bfbb029fb58ac808": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/12/2000001428",
-      "title": "「壁紙DIY」とイマドキの超短焦点4Kプロジェクターを寝室で試したら検証が止められなくなった"
-    },
     "6ccfba12670877ca405f": {
       "first_seen": "2026-10-07",
       "link": "https://gigazine.net/news/20261007-xbpx-exclusive-cloud-gta6",
       "title": "XBOXがGTA6のクラウドストリーミング独占権を獲得したとの報道、本当ならPCでもすぐプレイ可能に"
+    },
+    "6cd155cf4aa25e1f1304": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162044.html",
+      "title": "楽天市場・楽天トラベル「スーパーSALE」開始 ヒーター半額・宿泊35%オフ"
     },
     "6cdf321fbd11e6fdb55f": {
       "first_seen": "2026-10-09",
@@ -6655,11 +6685,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2159088.html",
       "title": "Mastercard、Apple Pay利用で3万円分ギフトカード"
     },
-    "71cd655ff56939d097c6": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140316.html",
-      "title": "大学学園祭の「20歳未満の飲酒防止」にマイナンバーカードを デジタル庁"
-    },
     "71df9d9b7019bb3bc635": {
       "first_seen": "2026-11-17",
       "link": "https://www.watch.impress.co.jp/docs/news/2156263.html",
@@ -6765,11 +6790,6 @@
       "link": "https://www.watch.impress.co.jp/docs/review/minireview/2156000.html",
       "title": "何枚も撮りたくなる小型カメラ「instax Pal 2」 エフェクトも豊富【ミニレビュー】"
     },
-    "740f0e67c9157eb0e435": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260911-the-beatles-quoted-by-paper",
-      "title": "科学論文のタイトルで楽曲や歌詞が最も多く引用されるアーティストは「ビートルズ」"
-    },
     "742ed2c50f8a774762d8": {
       "first_seen": "2026-12-01",
       "link": "https://gigazine.net/news/20261130-illustration-manga-creation-club-workshop",
@@ -6779,11 +6799,6 @@
       "first_seen": "2026-09-17",
       "link": "https://www.itmedia.co.jp/news/article/2609/17/2000001570",
       "title": "OpenAI、モデルの「ミスアライメント」報告の新フレームワーク公開 データ捏造など6件の事例も公表"
-    },
-    "74391a173225f3d500fe": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001419",
-      "title": "松本デジタル相、24.6万件漏えい可能性について説明 「既知の脆弱性を対応前に悪用」"
     },
     "743b201362689a4d1d4e": {
       "first_seen": "2026-11-06",
@@ -6924,6 +6939,11 @@
       "first_seen": "2026-09-19",
       "link": "https://gigazine.net/news/20260918-sapporo-ichiban-tamago",
       "title": "卵黄ソースが付属するカップ麺「サッポロ一番 塩らーめん タテビッグ やっぱりたまごでしょ！」試食レビュー"
+    },
+    "767eb50a6c7a746deeb1": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162015.html",
+      "title": "博多駅筑紫口に新たなシンボル・12階建オフィスビルと広場・歩行者空間"
     },
     "768bc68d607c9b658403": {
       "first_seen": "2026-12-03",
@@ -7255,6 +7275,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/28/2000002687",
       "title": "JALの予約システムに不正アクセス 約9万人分の予約情報が漏えい 一部ではパスポート番号も"
     },
+    "7c75e202ade5b6114ff3": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161942.html",
+      "title": "トライアル×西友 合体スーパー、埼玉初の小手指店 巣鴨も同日開業"
+    },
     "7c7a603be8ec8e589607": {
       "first_seen": "2026-10-29",
       "link": "https://www.watch.impress.co.jp/docs/topic/2150444.html",
@@ -7339,16 +7364,6 @@
       "first_seen": "2026-11-11",
       "link": "https://gigazine.net/news/20261111-amazon-ring-robotics",
       "title": "Amazon Ringが家の中を巡回するセキュリティロボットの「Ring Rover Cam」と屋内用ドローン「Ring Drone Cam」を発表"
-    },
-    "7e3128d62fe51ff16b15": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140357.html",
-      "title": "SBI証券、「こどもNISA」事前受付は10月から"
-    },
-    "7e32356769c7878e9214": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260911-ups-output-waveform",
-      "title": "無停電電源装置(UPS)を選ぶ際の「正弦波」「出力波形」で知っておくと役立つことまとめ"
     },
     "7e3287f29264461e13cd": {
       "first_seen": "2026-10-27",
@@ -8095,6 +8110,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/11/2000003100",
       "title": "“タッチ不要”の改札、山手線など40駅に導入 28年春から JR東"
     },
+    "8acaddb6f34fbb1d54d2": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-ai-play-slay-the-spire",
+      "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達"
+    },
     "8aec218b290b4da76787": {
       "first_seen": "2026-11-16",
       "link": "https://gigazine.net/news/20261116-spacex-starship",
@@ -8700,6 +8720,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2151488.html",
       "title": "個人でできる情報漏えい被害時の対処法 日頃の対策などIPAが解説"
     },
+    "9621a4ff05216e4f2bc5": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2161787.html",
+      "title": "割れない皿「ARAS」、鏡ピカッとクロス、スガキヤ 編集部：加藤【ブラックフライデーほしいもの】"
+    },
     "963ca0bea9672d474ab8": {
       "first_seen": "2026-10-28",
       "link": "https://gigazine.net/news/20261028-bad-apple-topology",
@@ -8975,6 +9000,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003579",
       "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大"
     },
+    "9b01ddab3ec7e5322786": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162146.html",
+      "title": "ゆうちょ銀行、1月の3連休に他行への振込を休止"
+    },
     "9b08d6b4579cabe4c38b": {
       "first_seen": "2026-10-27",
       "link": "https://www.itmedia.co.jp/news/article/2610/27/2000002619",
@@ -9179,6 +9209,11 @@
       "first_seen": "2026-11-12",
       "link": "https://www.itmedia.co.jp/news/article/2611/11/2000003112",
       "title": "メモリ8GBでも快適？ Windows 11最新アプデと「AIカスタム」した日本語入力環境で、旧型PCを蘇らせる"
+    },
+    "9e56527ad6f448f10556": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい"
     },
     "9e5edddf7d976465aad4": {
       "first_seen": "2026-11-13",
@@ -9530,11 +9565,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2154390.html",
       "title": "「松屋」公式アプリが6日午後に復旧 不正アクセスで一時停止"
     },
-    "a4d8b6d7a4d7635479a9": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260911-four-color-theory-new-proof",
-      "title": "四色定理に約30年ぶりの新証明、地図を4色で塗り分けるアルゴリズムが大幅に高速化"
-    },
     "a4e0202fbae8dd84a11b": {
       "first_seen": "2026-10-22",
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002501",
@@ -9805,6 +9835,11 @@
       "link": "https://gigazine.net/news/20261028-pay-to-revenge-algorithm",
       "title": "人間は相手がただのアルゴリズムであっても不当な扱いに怒りを抱いて復讐したがるとの研究結果"
     },
+    "aa1f04b744d036e82c32": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003745",
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外"
+    },
     "aa4939b609289618a18c": {
       "first_seen": "2026-10-24",
       "link": "https://gigazine.net/news/20261023-headline",
@@ -9889,11 +9924,6 @@
       "first_seen": "2026-10-06",
       "link": "https://gigazine.net/news/20261006-burgerking-big-mouth-guilty",
       "title": "3タイプのガーリックを使った特製ガーリックソースがガツンと来るバーガーキングの「ダブルビーフ＆ベーコン ビッグマウスギルティ」と「ビーフ＆ダブルハッシュ ビッグマウスギルティ」を食べてみた"
-    },
-    "abe805b43a99b6415510": {
-      "first_seen": "2026-09-13",
-      "link": "https://gigazine.net/news/20260911-the-deathray",
-      "title": "Macをフリーズさせるウェブページ「The Deathray」"
     },
     "ac0a8973fd358b1baf51": {
       "first_seen": "2026-12-01",
@@ -10355,11 +10385,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2149766.html",
       "title": "G-SHOCK、アナログ表示にこだわった新型「2500」シリーズ登場"
     },
-    "b356d166aee07b605aa3": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/10/2000001344",
-      "title": "「めっちゃカメレオン」Switch 2版発売 2人で開発したインディゲー、3カ月で到達"
-    },
     "b3af81b4e3c239cd8361": {
       "first_seen": "2026-10-23",
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002517",
@@ -10790,11 +10815,6 @@
       "link": "https://gigazine.net/news/20261108-ripple-65b-preview",
       "title": "アメリカ産のAIでオープンモデル「Ripple-65B Preview」登場、パラメーター数10倍の大型モデルを上回る性能で開発費は10分の1"
     },
-    "bb9f544e85f76778c208": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260912-paying-attention-body-immune-response",
-      "title": "「体の炎症に注意を向けること」が免疫反応を調節するのに役立つ可能性"
-    },
     "bba720339e8b0edb4f52": {
       "first_seen": "2026-10-08",
       "link": "https://gigazine.net/news/20261008-google-search-fundamentals-technical-seo-youtube-playlists",
@@ -10859,11 +10879,6 @@
       "first_seen": "2026-09-25",
       "link": "https://www.watch.impress.co.jp/docs/news/2143026.html",
       "title": "アマゾン「プライム感謝祭」10月16日から 400万点が特価"
-    },
-    "bd3ac694e2d0eaaec1ae": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/review/minireview/2138487.html",
-      "title": "防災の第一歩に「ウォッシャブルタンク」 防災用品も入る給水タンク【ミニレビュー】"
     },
     "bd48b4f7d13dc54c7057": {
       "first_seen": "2026-10-20",
@@ -11145,11 +11160,6 @@
       "link": "https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models",
       "title": "AnthropicとOpenAIの従業員らが「未公開モデルが強力になりすぎて一般公開するのは危険」と懸念"
     },
-    "c1433e324491f788eca2": {
-      "first_seen": "2026-09-12",
-      "link": "https://gigazine.net/news/20260912-firefox-translations",
-      "title": "Firefoxのローカル翻訳機能をGoogle翻訳っぽく使える「about:translations」が便利"
-    },
     "c146f80f421fdecf5e81": {
       "first_seen": "2026-11-18",
       "link": "https://gigazine.net/news/20261118-nvidia-not-plan-reappoint-jensen-huang-ceo",
@@ -11340,6 +11350,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/21/2000002447",
       "title": "OpenAI、「COBOL」など学習リソースの少ない言語でのコーディング能力が大幅向上 COBOL移行の正解率は最大97.9％に"
     },
+    "c3288f033e507207ed04": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-artexpot-honeypots",
+      "title": "ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」"
+    },
     "c329b6053bf2c0fd8c9d": {
       "first_seen": "2026-11-03",
       "link": "https://gigazine.net/news/20261102-alzheimer-blood-test-bill-gates",
@@ -11479,11 +11494,6 @@
       "first_seen": "2026-11-06",
       "link": "https://www.watch.impress.co.jp/docs/news/2154069.html",
       "title": "楽天証券、1500万口座突破 7カ月で100万口座増"
-    },
-    "c5f73758c015ee8c8b0d": {
-      "first_seen": "2026-09-11",
-      "link": "https://gigazine.net/news/20260910-thunderbird-desktop-settings-project-toto",
-      "title": "メールソフト「Thunderbird」がデスクトップ設定の改善計画を日本のトイレにちなんで「Project Toto」と命名"
     },
     "c61179af16e8f82c94a4": {
       "first_seen": "2026-11-12",
@@ -11695,6 +11705,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2154213.html",
       "title": "LINE、パスキーに対応 機種変更もスムーズに"
     },
+    "c93f92fbd7a7d1c3200a": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003742",
+      "title": "楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定"
+    },
     "c951b500f548a6d5d3dd": {
       "first_seen": "2026-10-27",
       "link": "https://gigazine.net/news/20261027-tokenizer-tax",
@@ -11739,6 +11754,11 @@
       "first_seen": "2026-10-06",
       "link": "https://www.itmedia.co.jp/news/article/2610/06/2000002028",
       "title": "LINEヤフー「ポケカ手数料0円」で攻勢 ヤフオクとヤフマ、トレカ取扱高は前年比約2倍"
+    },
+    "c9c6f7e2ccdffb5e53b0": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162134.html",
+      "title": "楽天証券、情報漏えいで補償検討へ 本番データのテスト利用は社内規定違反"
     },
     "c9ea2484de6634f4169d": {
       "first_seen": "2026-10-23",
@@ -11799,11 +11819,6 @@
       "first_seen": "2026-10-16",
       "link": "https://gigazine.net/news/20261015-onion-smileball-fabexkansai2026",
       "title": "生で食べても本当に辛くないタマネギ「スマイルボール」を食べてみた、ハウス食品が開発した品種"
-    },
-    "ca950094485b0050be0b": {
-      "first_seen": "2026-09-11",
-      "link": "https://www.itmedia.co.jp/news/article/2609/10/2000001380",
-      "title": "「AI社員」活用、NECは無人部署・DeNAには17体 南場社長「けなげ」と太鼓判"
     },
     "ca9d1f2148fad1ff7e25": {
       "first_seen": "2026-09-26",
@@ -12049,6 +12064,11 @@
       "first_seen": "2026-10-08",
       "link": "https://www.watch.impress.co.jp/docs/news/2146531.html",
       "title": "日本語特化「PLaMo翻訳」が進化 最上位モデル級精度を低コストで"
+    },
+    "cf34e43f732fe61636d3": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-open-weight-model-score",
+      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？"
     },
     "cf4a7ee0daf6e870e8fc": {
       "first_seen": "2026-09-19",
@@ -12300,6 +12320,16 @@
       "link": "https://gigazine.net/news/20261021-sam-altmans-sexual-abuse-lawsuit-dismisses",
       "title": "サム・アルトマンに対して妹が起こした性的虐待訴訟は原告が第三者診断を拒否したため判事が棄却"
     },
+    "d369c07c782dda705535": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case",
+      "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発"
+    },
+    "d3b0704b0c60b053a384": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-google-parents-lawsuit",
+      "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める"
+    },
     "d3d5b1ac53e3badb5d0f": {
       "first_seen": "2026-11-18",
       "link": "https://www.itmedia.co.jp/news/article/2611/18/2000003265",
@@ -12324,11 +12354,6 @@
       "first_seen": "2026-10-17",
       "link": "https://www.watch.impress.co.jp/docs/review/review/2148940.html",
       "title": "【レビュー】「Surface Laptop Ultra」を試す 81万円のRTX Spark搭載機はMacBook Proを凌駕するか"
-    },
-    "d426abab4671295cd973": {
-      "first_seen": "2026-09-11",
-      "link": "https://www.itmedia.co.jp/news/article/2609/10/2000001385",
-      "title": "「婚活・恋活」にAI活用、20歳から39歳男女の3分の2 「模擬問答」で客観的意見求める"
     },
     "d4443d43492299ba9cf0": {
       "first_seen": "2026-12-03",
@@ -12429,6 +12454,11 @@
       "first_seen": "2026-10-30",
       "link": "https://www.itmedia.co.jp/news/article/2610/30/2000002753",
       "title": "松屋のアプリに不正アクセス、約238万件の個人情報が漏えい 停止中の補償も予定"
+    },
+    "d574caeb7bdbd14d2152": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence",
+      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気"
     },
     "d58d462aa9929bb58d2a": {
       "first_seen": "2026-10-18",
@@ -12970,11 +13000,6 @@
       "link": "https://gigazine.net/news/20261020-acecook-mara-kurozu-tantanmen",
       "title": "練りゴマベースのスープに花椒のしびれや黒酢のさっぱりした酸味が効いた「タテ型 飲み干す一杯 麻辣担担麺／黒酢担担麺」を食べてみた"
     },
-    "de82410a3ca105f733f9": {
-      "first_seen": "2026-09-13",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001398",
-      "title": "かっぱ寿司「配布前のコラボグッズ、フリマで買わないで」 プリキュアコラボ発表日に注意喚起"
-    },
     "deb52002c51d8c6678a1": {
       "first_seen": "2026-11-24",
       "link": "https://gigazine.net/news/20261123-witch-on-the-holy-night-steam-players",
@@ -13014,11 +13039,6 @@
       "first_seen": "2026-10-25",
       "link": "https://gigazine.net/news/20261025-madonna-voice-age",
       "title": "マドンナの声が科学的に年齢不詳であることが判明"
-    },
-    "df1a7f926aca873c72f5": {
-      "first_seen": "2026-09-13",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001417",
-      "title": "VAIOが再び“挑戦”する理由 ノジマが後押し、独自のマルチフリップ機構が復活へ"
     },
     "df1cde10a9a3e5549afa": {
       "first_seen": "2026-11-17",
@@ -13124,6 +13144,11 @@
       "first_seen": "2026-11-11",
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003069",
       "title": "サイバー攻撃急増で「人の手では対応しきれない」──ソフトバンク宮川社長、終わりの見えないパッチ修正に「疲弊しきっている」と吐露"
+    },
+    "e0e3d019e0be3e1fc5c2": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-openeurollm-prelude-9b",
+      "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表"
     },
     "e0f1274b23dd0b3e447a": {
       "first_seen": "2026-12-03",
@@ -13425,11 +13450,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001418",
       "title": "OpenAI、最先端AI開発の減速を検討か アルトマンCEOが社員に説明と米報道"
     },
-    "e4bdf6661b223a3c8dc7": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140226.html",
-      "title": "ヨドバシ池袋店に日本酒テーマパーク「Yodobloom SAKE」"
-    },
     "e4bee042df86cee5daa5": {
       "first_seen": "2026-10-27",
       "link": "https://www.watch.impress.co.jp/docs/news/2151201.html",
@@ -13625,6 +13645,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/20/2000003381",
       "title": "デジ庁、政府機関向けファイル共有サービスで漏えいか 7月末から第三者がアクセス"
     },
+    "e7a2eb68f0724f3ece65": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727",
+      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に"
+    },
     "e7b5c8b3dc80b86d4ee0": {
       "first_seen": "2026-10-22",
       "link": "https://gigazine.net/news/20261021-how-many-steps-day-sharpen-attention",
@@ -13639,6 +13664,11 @@
       "first_seen": "2026-11-14",
       "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2156240.html",
       "title": "王なきAIの世界で ジェンスン・フアン氏退任とAIへの逆風"
+    },
+    "e83c0a3842be63a4bb22": {
+      "first_seen": "2026-12-05",
+      "link": "https://gigazine.net/news/20261204-hianime-jailed",
+      "title": "海賊版アニメサイト運営者に最長10年の実刑判決、ただしメインは海賊行為ではなく広告収入の資金洗浄"
     },
     "e87a9b01f96f33bed3cf": {
       "first_seen": "2026-11-26",
@@ -13669,11 +13699,6 @@
       "first_seen": "2026-09-27",
       "link": "https://www.itmedia.co.jp/news/article/2609/25/2000001747",
       "title": "「退職代行」サービス停止、1年で2割超 「モームリ」摘発も影響か"
-    },
-    "e91c6a241dab90da32dd": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001424",
-      "title": "テスラの無人タクシーが東京・青山に ハンドルもペダルもない「Cybercab」 日本での展開は？"
     },
     "e947cd1b3fe2d308675c": {
       "first_seen": "2026-10-20",
@@ -13795,6 +13820,11 @@
       "link": "https://gigazine.net/news/20261024-tymeslot",
       "title": "無料で予約ページ・カレンダー同期・ビデオ会議室・自動メール送信機能などのダブルブッキングしないようにする機能を駆使してスケジュールの自動調整ができる「Tymeslot」、オープンソースでセルフホスト可能"
     },
+    "eaf28937a6b1b9e9834e": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003715",
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ"
+    },
     "eb025618a8a2615bd933": {
       "first_seen": "2026-10-17",
       "link": "https://gigazine.net/news/20261016-meta-scraping",
@@ -13809,11 +13839,6 @@
       "first_seen": "2026-11-04",
       "link": "https://gigazine.net/news/20261104-google-chrome-157",
       "title": "「Google Chrome 157」安定版リリース、Android版でオンデバイスの言語判定が可能に"
-    },
-    "eb57e8cc29b5710ba828": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140322.html",
-      "title": "ペン先が“×”の「バッテンマーカー」 1本で4種の表現"
     },
     "eb720e1b96c9f8967d1f": {
       "first_seen": "2026-11-27",
@@ -13865,11 +13890,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/07/2000002088",
       "title": "関西国際大に不正アクセス、学生の記録などが外部流出か 授業や手続きにも支障"
     },
-    "ec2915a74cd9af2aed66": {
-      "first_seen": "2026-09-13",
-      "link": "https://www.itmedia.co.jp/news/article/2609/13/2000001432",
-      "title": "AnthropicのアモデイCEO、AI開発の「ペース調整」訴えるエッセイ公開 アルトマン氏とマスク氏も賛同"
-    },
     "ec709aac7ffc59a09387": {
       "first_seen": "2026-10-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2147312.html",
@@ -13884,11 +13904,6 @@
       "first_seen": "2026-11-06",
       "link": "https://www.watch.impress.co.jp/docs/news/2154002.html",
       "title": "フジテレビ、ドラマ制作に生成AIを積極導入 27年には全ドラマ対応へ"
-    },
-    "ec7e75f183e9b13657b2": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001427",
-      "title": "なぜ酒蔵の許諾なしに？ 「VTuberコラボ日本酒」騒動、主催者が経緯説明 仲介者による調整で「準備進んでいると認識」"
     },
     "ecbcd7b18a92d944374c": {
       "first_seen": "2026-10-28",
@@ -14425,11 +14440,6 @@
       "link": "https://gigazine.net/news/20260923-firefox-pip-speed-new-tab",
       "title": "Firefoxに「ピクチャーインピクチャーで再生する動画の速度調整」や「新規タブにウェブサイトの未読通知をバッジで表示」などの新機能が追加予定"
     },
-    "f633b96a56d41fda9a43": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.itmedia.co.jp/news/article/2609/11/2000001409",
-      "title": "本物そっくり“AI生成レシート“が経費精算の脅威に マネフォ「自力で見破るのは難しい」 企業はどう備える？"
-    },
     "f63636443e19b9ac1712": {
       "first_seen": "2026-10-16",
       "link": "https://gigazine.net/news/20261016-linus-torvalds-claude-code",
@@ -14489,11 +14499,6 @@
       "first_seen": "2026-11-11",
       "link": "https://gigazine.net/news/20261110-myojo-ippei-tartar",
       "title": "「明星 一平ちゃん夜店の焼そば 大盛 だっくだくタルタルソース えびフライ味」は具だくさんタルタルソースたっぷりで満腹の一品"
-    },
-    "f757936cf812e3c3e136": {
-      "first_seen": "2026-09-13",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140422.html",
-      "title": "パナソニック、浄水型ウォーターサーバー参入 月額2420円"
     },
     "f7850ec7291db3581d3a": {
       "first_seen": "2026-10-28",
@@ -14715,11 +14720,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2140239.html",
       "title": "TCL、見やすさにこだわった薄型・軽量11型Androidタブレット"
     },
-    "fa4d57e842ea2cf6b77b": {
-      "first_seen": "2026-09-11",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140015.html",
-      "title": "日本郵便、消印の時間帯表示廃止へ"
-    },
     "fa5003a179ff5c30f412": {
       "first_seen": "2026-11-17",
       "link": "https://www.watch.impress.co.jp/docs/news/2156859.html",
@@ -14729,11 +14729,6 @@
       "first_seen": "2026-09-14",
       "link": "https://www.itmedia.co.jp/news/article/2609/14/2000001440",
       "title": "レベルファイブ発表会のAI演出が物議 「不自然」「内容よりAIが気になる」 日野社長「派手にしたかった」"
-    },
-    "fa76a47a9894b5d2b855": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140319.html",
-      "title": "大阪駅に「仕事もメイクもできる」新駅ナカ空間 15分200円から"
     },
     "fa80f4f4abc90ba0637e": {
       "first_seen": "2026-10-13",
@@ -14800,6 +14795,11 @@
       "link": "https://gigazine.net/news/20261203-ai2-dr-tulu-2",
       "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場"
     },
+    "fc2461d87115afa698a0": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719",
+      "title": "ITシステムの「暗号破り」、AIで早まる恐れ 米政府とIT大手が勧告 仮想通貨は暴落"
+    },
     "fc4097872664a23fe877": {
       "first_seen": "2026-10-28",
       "link": "https://www.watch.impress.co.jp/docs/news/2151857.html",
@@ -14829,6 +14829,11 @@
       "first_seen": "2026-11-25",
       "link": "https://www.itmedia.co.jp/news/article/2611/25/2000003432",
       "title": "JAXAの衛星データ提供システムに不正アクセス コマンドインジェクション脆弱性悪用、アカウント情報流出"
+    },
+    "fcd1b2157d82c1218a11": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も"
     },
     "fd2a2893552fc834ef1d": {
       "first_seen": "2026-11-19",
@@ -14904,11 +14909,6 @@
       "first_seen": "2026-11-11",
       "link": "https://www.watch.impress.co.jp/docs/series/ishino/2154973.html",
       "title": "【石野純也のモバイル通信SE】楽天が進める“日本主権”衛星サービスの狙い 「最強衛星」は足踏み"
-    },
-    "fe2f82badb635c8b06f4": {
-      "first_seen": "2026-09-12",
-      "link": "https://www.watch.impress.co.jp/docs/news/2140219.html",
-      "title": "キングジム、火山灰から目・呼吸器を守る防災セット A5サイズでオフィス備蓄"
     },
     "fe31ebcbf9db338ea5f3": {
       "first_seen": "2026-10-27",

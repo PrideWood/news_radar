@@ -1,5 +1,10 @@
 {
   "seen": {
+    "000e700d8be492389c73": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv"
+    },
     "001282ce57e355309e02": {
       "first_seen": "2026-11-17",
       "link": "https://www.npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year",
@@ -360,6 +365,11 @@
       "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
       "title": "'No present quite like a book,' says Queen Camilla in open letter to nation"
     },
+    "07260035bd48a97abb7d": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "title": "One of the world’s largest insects is making an incredible comeback"
+    },
     "0731935fb0ac2a4d0e2c": {
       "first_seen": "2026-11-23",
       "link": "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-top-1022-rdf",
@@ -574,6 +584,11 @@
       "first_seen": "2026-12-01",
       "link": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
       "title": "Who won and what stars wore to the Fashion Awards 2026"
+    },
+    "09bd9684972df7e572c7": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us",
+      "title": "World Soil Day: Sustainability for the soil that sustains us"
     },
     "09ca9a5a658a5ee8e511": {
       "first_seen": "2026-11-20",
@@ -924,6 +939,11 @@
       "first_seen": "2026-12-03",
       "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process"
+    },
+    "0f1f535f85752bf983f9": {
+      "first_seen": "2026-12-05",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "title": "Sols 5091-5096: The Little Camera That Could"
     },
     "0f1fe5dc4746f0487691": {
       "first_seen": "2026-11-21",
@@ -1335,11 +1355,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168851",
       "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen"
     },
-    "166ac44f3d5c3ea32b22": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.propublica.org/article/followers-of-christ-faith-healing-documentary",
-      "title": "His Church or His Child? A Sixth-Generation Member of a Faith-Healing Sect Had to Choose."
-    },
     "16a1127bbdb84618ef01": {
       "first_seen": "2026-11-15",
       "link": "https://www.dw.com/en/fact-check-iranian-content-farms-reach-millions/a-79934190?maca=en-rss-en-top-1022-rdf",
@@ -1630,11 +1645,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
       "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue"
     },
-    "1b12f010944b0ca19d88": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/entertainment/russell-brand-sexual-assault-more-allegations-9.7420884?cmp=rss",
-      "title": "Russell Brand accused by 6 women of sexual misconduct, assault following rape conviction"
-    },
     "1b3a60d3d934a26896d7": {
       "first_seen": "2026-11-21",
       "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
@@ -1720,11 +1730,6 @@
       "link": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen",
       "title": "Making Fashion for the Soviet Citizen"
     },
-    "1cfeb24b06e591c720d7": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/canada/british-columbia/3-dead-squamish-boating-incident-9.7420872?cmp=rss",
-      "title": "3 dead after boat crash in flooded river near Squamish, B.C."
-    },
     "1d1aec768f84b47b5460": {
       "first_seen": "2026-12-04",
       "link": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
@@ -1744,11 +1749,6 @@
       "first_seen": "2026-12-03",
       "link": "https://www.smithsonianmag.com/travel/the-ten-best-books-about-travel-of-2026-180989915",
       "title": "The Ten Best Books About Travel of 2026"
-    },
-    "1d6a0432d0c5f957f919": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/newsletters/2026/11/books-briefing-writers-reconstruct-past-lamela/689429",
-      "title": "The Writers Who Tried to Reconstruct the Past"
     },
     "1d81e22a25ffc945affa": {
       "first_seen": "2026-12-03",
@@ -1900,11 +1900,6 @@
       "link": "https://news.mongabay.com/2026/11/study-maps-jaguars-across-the-americas-to-help-their-populations-rebound",
       "title": "Study maps jaguars across the Americas to help their populations rebound"
     },
-    "1f816e0da34359ddd6ad": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/no-emails-no-problem-workers-joke-about-microsoft-outage?traffic_source=rss",
-      "title": "No emails, no problem? Workers joke about Microsoft outage"
-    },
     "1f968809e74611d90069": {
       "first_seen": "2026-11-18",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168823",
@@ -1990,16 +1985,6 @@
       "link": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
       "title": "What exile was like for the first people called ‘refugees’"
     },
-    "20dd693ca82a9fa0ec69": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.smithsonianmag.com/smart-news/thawing-permafrost-may-have-created-a-new-type-of-landslide-which-could-become-more-common-as-the-world-warms-180989863",
-      "title": "Thawing Permafrost May Have Created a New Type of Landslide, Which Could Become More Common as the World Warms"
-    },
-    "20f95594ba1385c0478e": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/entertainment/avril-lavigne-gives-birth-baby-girl-9.7420873?cmp=rss",
-      "title": "Avril Lavigne welcomes baby girl"
-    },
     "20fdadf99baaa2f4be91": {
       "first_seen": "2026-11-23",
       "link": "https://www.theatlantic.com/newsletters/2026/11/culture-entertainment-recs-club-kid-anna-karenina-nintendo/689511",
@@ -2009,11 +1994,6 @@
       "first_seen": "2026-11-16",
       "link": "https://www.aljazeera.com/sports/2026/11/15/morocco-becomes-first-arab-nation-in-fifas-top-five-mens-rankings?traffic_source=rss",
       "title": "Morocco becomes first Arab nation in FIFA’s top five men’s rankings"
-    },
-    "2107a68ec13d64e606a3": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/eu-leaders-urged-to-act-now-to-stay-ai-competitive-with-us-china/a-79937463?maca=en-rss-en-top-1022-rdf",
-      "title": "EU leaders urged to 'act now' to stay AI competitive with US, China"
     },
     "210bbb508551414b0a40": {
       "first_seen": "2026-11-18",
@@ -2060,6 +2040,11 @@
       "link": "https://www.theatlantic.com/technology/2026/11/electric-cars-delivery-vans-robotaxis/689423",
       "title": "The EV Boom Is Happening Without Car Buyers"
     },
+    "21af6da88adf945560a4": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-top-1022-rdf",
+      "title": "US F-16 fighter jet goes down near Strait of Hormuz"
+    },
     "21bc4173de32a91ab948": {
       "first_seen": "2026-11-25",
       "link": "https://www.bbc.co.uk/news/articles/c6z7407zrgwvo?at_medium=RSS&at_campaign=rss",
@@ -2090,11 +2075,6 @@
       "link": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-top-1022-rdf",
       "title": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge"
     },
-    "2262ab958c25fd65de8f": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/spacex-launches-starship-rocket-fails-to-recover-booster/a-79946091?maca=en-rss-en-top-1022-rdf",
-      "title": "SpaceX launches Starship rocket, fails to recover booster"
-    },
     "2267a70fae9088e56af3": {
       "first_seen": "2026-12-03",
       "link": "https://www.cbc.ca/news/canada/jensen-huang-alice-huang-chinese-espionage-tropes-9.7444140?cmp=rss",
@@ -2120,11 +2100,6 @@
       "link": "https://www.aljazeera.com/news/2026/11/24/turkish-military-helicopter-crash-kills-five-in-western-turkiye?traffic_source=rss",
       "title": "Turkish military helicopter crash kills five in western Turkiye"
     },
-    "22eb3de9760f07c5c415": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program",
-      "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program"
-    },
     "22f251e43e4fe2e4fda6": {
       "first_seen": "2026-11-24",
       "link": "https://grist.org/cop31/nepal-glacier-flood-cop31-climate-finance",
@@ -2135,20 +2110,10 @@
       "link": "https://www.bbc.co.uk/news/videos/cwlym2gy3y3eo?at_medium=RSS&at_campaign=rss",
       "title": "'Can you believe it?': SpaceX catches part of its Starship rocket on return to Earth"
     },
-    "22fb6109d7b72acf0932": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/technology/2026/11/flight-stop-safety/689447",
-      "title": "How to Land 4,000 Planes During a Ground Stop"
-    },
     "22fef1d8978ed6139673": {
       "first_seen": "2026-11-18",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168822",
       "title": "‘Hunger should not be a concern’: WFP steps in for families in Kenya who fled Ethiopia violence"
-    },
-    "23012249182e2d5283a0": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6040418/dhs-head-markwayne-mullin-says-there-is-not-a-threat-to-the-u-s-amid-faa-ground-stop",
-      "title": "DHS head Markwayne Mullin says there is not a threat to the U.S. amid FAA ground stop"
     },
     "231581bed343f3837013": {
       "first_seen": "2026-11-30",
@@ -2220,11 +2185,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168862",
       "title": "Gaza war has undone 77 years of human development, UN warns"
     },
-    "23fef81049a163688e6c": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_un-israeli-policies-worsened-gaza-storms-impact-131126?traffic_source=rss",
-      "title": "UN says Israeli policies worsened deadly impact of Gaza winter storm"
-    },
     "244fb7e375f6decdcf14": {
       "first_seen": "2026-11-30",
       "link": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole",
@@ -2289,11 +2249,6 @@
       "first_seen": "2026-11-27",
       "link": "https://www.cbc.ca/news/canada/british-columbia/fort-st-john-freezing-rain-skating-9.7437589?cmp=rss",
       "title": "Residents skate the streets as freezing rain blankets Fort St. John, B.C."
-    },
-    "25a7f72702edf2f2cd14": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/trump-to-meet-xi-putin-for-three-way-huddle-on-nuclear-arms-talks/a-79946408?maca=en-rss-en-top-1022-rdf",
-      "title": "Trump to meet Xi, Putin for three-way huddle on nuclear arms talks"
     },
     "25c65daa6e32387353f0": {
       "first_seen": "2026-11-20",
@@ -2470,15 +2425,15 @@
       "link": "https://www.aljazeera.com/news/2026/11/22/virginia-reports-first-measles-linked-death-of-2026-in-child-younger-than-5?traffic_source=rss",
       "title": "Virginia reports first measles-linked death of 2026 in child younger than 5"
     },
-    "295b3c78db14da2d4395": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/canada/toronto/richard-neil-woodland-verdict-9.7409563?cmp=rss",
-      "title": "Richard Neil found guilty in 1990s 'woodland rapist' cold case"
-    },
     "297180f88a25cc103629": {
       "first_seen": "2026-11-21",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168841",
       "title": "‘Losing the battle’: AI hands predators new ways to target children"
+    },
+    "29736c0cc5db0efa5605": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "Militants attack Pakistan mine and seize dozens of hostages including Australians"
     },
     "298a391017676505e401": {
       "first_seen": "2026-12-01",
@@ -2494,6 +2449,11 @@
       "first_seen": "2026-11-21",
       "link": "https://www.dw.com/en/us-judge-approves-bayer-s-7-25-billion-cancer-settlement/a-80007474?maca=en-rss-en-top-1022-rdf",
       "title": "US judge approves Bayer's $7.25 billion cancer settlement"
+    },
+    "29b35c25941b456c7342": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669",
+      "title": "Aaron Rodgers Violated the Code"
     },
     "29c1cc325e9541fa69cb": {
       "first_seen": "2026-12-01",
@@ -2675,6 +2635,11 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach",
       "title": "Eruption Extends Iwo Jima’s Beach"
     },
+    "2c710e1743f3ccdcbde5": {
+      "first_seen": "2026-12-05",
+      "link": "https://theconversation.com/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-intersections-arent-ready-296641",
+      "title": "E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready"
+    },
     "2c7a1b19d3afb59071b7": {
       "first_seen": "2026-11-17",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168812",
@@ -2840,11 +2805,6 @@
       "link": "https://www.npr.org/2026/11/24/nx-s1-6051028/jamie-raskin-donald-trump-jr-1789-capital-democrats-investigation",
       "title": "Democrats probe whether Trump Jr.-aligned businesses benefit from government access"
     },
-    "2eafa4b1bb39d8eb3ba1": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/cw20xmy0m5yyo?at_medium=RSS&at_campaign=rss",
-      "title": "'Miracle on Mississippi' - All passengers rescued after New Orleans cruise ship collision"
-    },
     "2eb18e04bd9118b8f897": {
       "first_seen": "2026-11-20",
       "link": "https://www.bbc.co.uk/weather/articles/c30rkzwvwy49o?at_medium=RSS&at_campaign=rss",
@@ -2874,6 +2834,11 @@
       "first_seen": "2026-11-26",
       "link": "https://news.mongabay.com/2026/11/a-stunning-colorful-bird-losing-ground-to-deforestation-and-climate-change-study",
       "title": "A ‘stunning,’ colorful bird losing ground to deforestation and climate change: Study"
+    },
+    "2f032095b6dd8ea59a89": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people"
     },
     "2f16e29e794aeda17bf3": {
       "first_seen": "2026-11-23",
@@ -2935,11 +2900,6 @@
       "link": "https://theconversation.com/todays-thanksgiving-holiday-was-invented-amid-the-civil-war-to-unite-a-divided-country-289016",
       "title": "Today’s Thanksgiving holiday was invented amid the Civil War to unite a divided country"
     },
-    "2f9800cf0158e3b78c6f": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-hits-nhs-hospitals-gps-schools-and-police-across-uk",
-      "title": "Microsoft outage hits hospitals, GPs, schools and police across UK"
-    },
     "2fa23f824832d9faa5fd": {
       "first_seen": "2026-11-26",
       "link": "https://www.theguardian.com/education/2026/nov/26/children-overcrowded-homes-gcse-results-study",
@@ -2994,6 +2954,11 @@
       "first_seen": "2026-11-20",
       "link": "https://www.cbc.ca/news/canada/british-columbia/surrey-police-dog-9.7427367?cmp=rss",
       "title": "Surrey, B.C.'s newest crime fighter has a nose for finding hidden electronic devices"
+    },
+    "30577f4bc6b4fb8512da": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "title": "Trump mocks California county, renames forest after John Wayne"
     },
     "307e98b05da69a0258cc": {
       "first_seen": "2026-11-24",
@@ -3055,16 +3020,6 @@
       "link": "https://www.cbc.ca/news/canada/lululemon-chip-wilson-comments-9.7438843?cmp=rss",
       "title": "Lululemon founder makes 'egregious' remarks about women at Calgary leadership forum"
     },
-    "31cf46d610c791d20844": {
-      "first_seen": "2026-11-14",
-      "link": "https://grist.org/indigenous/indigenous-leaders-at-cop31-say-its-past-time-to-turn-promises-into-action",
-      "title": "Indigenous leaders at COP31 say it’s past time to turn promises into action"
-    },
-    "31f02c3617af6f0c38b8": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/us-lifts-nationwide-ground-stop-for-airports-hours-after-halting-all-departures/a-79945062?maca=en-rss-en-top-1022-rdf",
-      "title": "US lifts nationwide ground stop for airports hours after halting all departures"
-    },
     "31f6766070feba6b1cfc": {
       "first_seen": "2026-11-18",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/18/rare-video-of-brazilian-amazon-tribe?traffic_source=rss",
@@ -3105,6 +3060,11 @@
       "link": "https://www.aljazeera.com/news/2026/11/18/what-has-happened-to-the-18bn-pledged-to-trumps-board-of-peace-for-gaza?traffic_source=rss",
       "title": "What has happened to the $18bn pledged to Trump’s Board of Peace for Gaza?"
     },
+    "327b4fd5aaf9a3a82625": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/photography/2026/12/day-4-2026-space-telescope-advent-calendar-nebula-close/689627",
+      "title": "A Nebula Close-Up"
+    },
     "327d08c77a2bf1c9c79a": {
       "first_seen": "2026-11-21",
       "link": "https://news.mongabay.com/2026/11/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion",
@@ -3119,11 +3079,6 @@
       "first_seen": "2026-11-29",
       "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
       "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports"
-    },
-    "32a6ff6263e446ac2e90": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/world/mexico-ryan-wedding-motorbike-collection-auction-9.7420729?cmp=rss",
-      "title": "Mexico raises $5.4M for social services by selling off Ryan Wedding's motorbike collection"
     },
     "32b37ac6f0f1162d352a": {
       "first_seen": "2026-11-16",
@@ -3185,11 +3140,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq4gn3109pzgo?at_medium=RSS&at_campaign=rss",
       "title": "The EU that Burnham is eyeing up is very different to the one Britain left"
     },
-    "334ebcca23065263348a": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss",
-      "title": "Microsoft 'deeply sorry' for global outage as it reports broad recovery"
-    },
     "3377784d6bac9ccc771a": {
       "first_seen": "2026-12-02",
       "link": "https://www.cbc.ca/news/canada/montreal/saqijuq-kuujjuaq-on-the-land-program-inuit-youth-hunting-tradition-9.7436086?cmp=rss",
@@ -3219,11 +3169,6 @@
       "first_seen": "2026-12-05",
       "link": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed",
       "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed"
-    },
-    "3430d6796949695b60ae": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theguardian.com/world/2026/nov/14/university-hungary-orban-soros-ceu",
-      "title": "University hounded out of Hungary by Orbán reaches out to new government"
     },
     "343e54a63d9e3771f3ea": {
       "first_seen": "2026-12-04",
@@ -3300,20 +3245,10 @@
       "link": "https://www.dw.com/en/cop31-fossil-fuels-still-missing-from-draft-deal-at-un-climate-summit/live-79999516?maca=en-rss-en-top-1022-rdf",
       "title": "COP31: Fossil fuels still missing from draft deal at UN climate summit"
     },
-    "35c61273fdb3ae01078a": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/ideas/2026/11/faa-grounding-flights-cancelled/689444",
-      "title": "Of Course Americans Blamed the Ground Stop on AI"
-    },
     "35cb6d5769c702625b29": {
       "first_seen": "2026-11-23",
       "link": "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment",
       "title": "Climate change talks fall apart in final hours over fossil fuels"
-    },
-    "35dbb86acbe584285401": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/world/livestory/faa-grounds-all-flights-united-states-air-traffic-control-live-updates-9.7421404?cmp=rss",
-      "title": "U.S. flights cleared to take off again after ground stop order caused thousands of delays and cancellations"
     },
     "3606257f388b47990171": {
       "first_seen": "2026-11-21",
@@ -3324,11 +3259,6 @@
       "first_seen": "2026-11-18",
       "link": "https://news.mongabay.com/specials/2026/11/drcs-critical-minerals-moment",
       "title": "DRC’s Critical Minerals Moment"
-    },
-    "364abc9fc93eec6956e6": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/news/2026/11/14/lagos-art-week-confronts-history-identity-and-belonging?traffic_source=rss",
-      "title": "Lagos Art Week confronts history, identity and belonging"
     },
     "365b79647a09b18cb913": {
       "first_seen": "2026-12-04",
@@ -3344,6 +3274,11 @@
       "first_seen": "2026-11-29",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
       "title": "Why damaged nerves struggle to heal may come down to a single protein"
+    },
+    "369355b0e4c81b2b0cc3": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "title": "Why Europe is struggling to contain the rise of the far right"
     },
     "36986cb7c834174dd74b": {
       "first_seen": "2026-11-30",
@@ -3404,11 +3339,6 @@
       "first_seen": "2026-11-15",
       "link": "https://www.dw.com/en/werner-holzer-prize-awarded-to-katja-gloger-and-dw-s-jaafar-abdul-karim/a-79946916?maca=en-rss-en-top-1022-rdf",
       "title": "Werner Holzer Prize awarded to Katja Gloger and DW's Jaafar Abdul Karim"
-    },
-    "37b802dc2a6ac6565946": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6040409/trump-mail-in-voting",
-      "title": "GOP state officials push to revive Trump's mail voting restrictions for 2028 election"
     },
     "37c6555f5b5d9cada6fd": {
       "first_seen": "2026-11-28",
@@ -3495,16 +3425,6 @@
       "link": "https://www.theatlantic.com/culture/2026/11/kennedy-trump-arch-arlington/689478",
       "title": "Trump’s Arch Must Be Stopped"
     },
-    "38e2338c2a237d4bbff8": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.mongabay.com/2026/11/fruit-bats-emerge-as-unlikely-allies-in-the-atlantic-forest-restoration",
-      "title": "Fruit bats emerge as unlikely allies in the Atlantic Forest restoration"
-    },
-    "39024a738ef678c8a43d": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/politics/2026/11/unlikely-congress-midterm-winners/689388",
-      "title": "The Democrats Who Are Stunned to Find Themselves in Congress"
-    },
     "391a7b45a8bbbed79c08": {
       "first_seen": "2026-11-24",
       "link": "https://www.dw.com/en/india-report-warns-of-deepening-authoritarianism-under-modi/live-80027405?maca=en-rss-en-top-1022-rdf",
@@ -3535,11 +3455,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck9d7e9wvvweo?at_medium=RSS&at_campaign=rss",
       "title": "French police officers sentenced for beating of music producer Michel Zecler"
     },
-    "398b16b5b927310c0869": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/weather/articles/cqlyml59mdj0o?at_medium=RSS&at_campaign=rss",
-      "title": "Widespread frost and freezing fog forecast as cold health alerts continue"
-    },
     "399a27a88bf4684aecdd": {
       "first_seen": "2026-12-03",
       "link": "https://www.bbc.co.uk/news/videos/c8y5xgvzv6e7o?at_medium=RSS&at_campaign=rss",
@@ -3560,20 +3475,10 @@
       "link": "https://www.cbc.ca/news/business/ubisoft-layoffs-166-montreal-quebec-city-9.7428473?cmp=rss",
       "title": "Ubisoft cuts 166 jobs at Montreal and Quebec City video game studios"
     },
-    "39de7efce9733b77150c": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261112025531.htm",
-      "title": "Scientists discover a hidden danger of viral infections that vaccines may prevent"
-    },
     "39f5f3535d23cd1d60ab": {
       "first_seen": "2026-11-15",
       "link": "https://www.aljazeera.com/news/2026/11/14/us-suggested-ukraine-cede-parts-of-donbas-to-russia-to-become-part-of-nato?traffic_source=rss",
       "title": "US suggested Ukraine cede parts of Donbas to Russia to become part of NATO"
-    },
-    "3a0059f8e9ef00d92513": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168804",
-      "title": "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount"
     },
     "3a2fec55863791d07666": {
       "first_seen": "2026-11-15",
@@ -3614,11 +3519,6 @@
       "first_seen": "2026-11-22",
       "link": "https://www.bbc.co.uk/news/videos/cqevrddp91z8o?at_medium=RSS&at_campaign=rss",
       "title": "Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv"
-    },
-    "3b08370629327fc3da8a": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theguardian.com/environment/2026/nov/13/storm-charles-floods-flight-cancellations-southern-europe-weather",
-      "title": "Storm Charles causes floods and flight cancellations across southern Europe"
     },
     "3b0dfcf874f9353f4797": {
       "first_seen": "2026-11-25",
@@ -3895,15 +3795,15 @@
       "link": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565",
       "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs"
     },
-    "408b0666c15317a4477c": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.mongabay.com/short-article/2026/11/south-african-court-dismisses-appeal-over-planned-coal-fired-power-plants",
-      "title": "South African court dismisses appeal over planned coal-fired power plants"
-    },
     "409d37431141dca96114": {
       "first_seen": "2026-12-02",
       "link": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it",
       "title": "Congress passed a bill that speeds up clean energy. Environmentalists hate it."
+    },
+    "40a0900873019543b505": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-top-1022-rdf",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary"
     },
     "40b0a0ec66fa09dcf293": {
       "first_seen": "2026-12-03",
@@ -3919,11 +3819,6 @@
       "first_seen": "2026-11-22",
       "link": "https://www.npr.org/2026/11/21/nx-s1-6044647/highlights-and-challenges-from-covering-an-historic-month-in-south-america",
       "title": "Highlights and challenges from covering an historic month in South America"
-    },
-    "41295576871478be2940": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6040403/faa-nationwide-groundstop-airports",
-      "title": "Old tech blamed for the ground stop that caused flight chaos: 'It got overloaded'"
     },
     "412d8d18996417f012b3": {
       "first_seen": "2026-11-25",
@@ -3954,6 +3849,11 @@
       "first_seen": "2026-11-15",
       "link": "https://www.aljazeera.com/economy/2026/11/14/canadas-stelco-to-recall-175-workers-after-government-pressure?traffic_source=rss",
       "title": "Canada’s Stelco to recall 175 workers after government pressure"
+    },
+    "41cbc7defa4da657ed83": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/canada/toronto/opp-amber-alert-december-9.7449322?cmp=rss",
+      "title": "Amber Alert ended after 2 girls last seen in Hamilton, Ont., found"
     },
     "41ceb8db6bde3d56334f": {
       "first_seen": "2026-11-19",
@@ -4039,6 +3939,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
       "title": "US stocks fall further as fears over AI intensify"
+    },
+    "42ba2ad5802770ab196f": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984",
+      "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'"
     },
     "42cf53cbfadc92825818": {
       "first_seen": "2026-11-15",
@@ -4190,6 +4095,11 @@
       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
     },
+    "45b69665045261fd9393": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670",
+      "title": "The Humiliation of Jensen Huang"
+    },
     "45f5d312e487508e7037": {
       "first_seen": "2026-11-25",
       "link": "https://www.aljazeera.com/news/2026/11/24/us-army-to-detonate-more-than-4-tonnes-of-lead-azide-in-iowa-on-wednesday?traffic_source=rss",
@@ -4204,11 +4114,6 @@
       "first_seen": "2026-12-01",
       "link": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas",
       "title": "New grant backs local management of six key Southern African conservation areas"
-    },
-    "4675e9e351d38058fb7b": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/videos/cqr7g5j41mezo?at_medium=RSS&at_campaign=rss",
-      "title": "Watch: BBC undercover reporter is offered fake art and awards for talent visa"
     },
     "46945ffdebce8e73c05e": {
       "first_seen": "2026-11-16",
@@ -4355,6 +4260,11 @@
       "link": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-top-1022-rdf",
       "title": "How permanent crisis fuels an appetite for radical change"
     },
+    "4859e9be44bf4d41a541": {
+      "first_seen": "2026-12-05",
+      "link": "https://theconversation.com/colorados-2025-domestic-violence-fatality-report-points-to-persistent-gaps-in-keeping-guns-out-of-high-risk-homes-297231",
+      "title": "Colorado’s 2025 domestic violence fatality report points to persistent gaps in keeping guns out of high-risk homes"
+    },
     "487693b7b93a8466702b": {
       "first_seen": "2026-11-21",
       "link": "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington",
@@ -4374,11 +4284,6 @@
       "first_seen": "2026-11-28",
       "link": "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-top-1022-rdf",
       "title": "Indian workers fill Germany's labor gaps but face hurdles and risks"
-    },
-    "48f4c41fb88a6ee287fd": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.nasa.gov/image-article/outbursts-from-a-massive-star",
-      "title": "Outbursts from a Massive Star"
     },
     "49026e2af53d35290d6b": {
       "first_seen": "2026-12-01",
@@ -4409,6 +4314,11 @@
       "first_seen": "2026-11-25",
       "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
       "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine"
+    },
+    "49862494207f1767f10a": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss",
+      "title": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026"
     },
     "49988e158f3c4bb009ba": {
       "first_seen": "2026-11-20",
@@ -4495,11 +4405,6 @@
       "link": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
       "title": "Ukraine confirms it used naval drones to strike two Russian ships off Libya"
     },
-    "4b9724e3fa06613ffd0f": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/ukraine-updates-europe-to-send-united-front-to-potential-peace-talks/live-79937459?maca=en-rss-en-top-1022-rdf",
-      "title": "Ukraine updates: Europe to send united front to potential peace talks"
-    },
     "4bbafec6b8ea82af1d94": {
       "first_seen": "2026-11-20",
       "link": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss",
@@ -4515,6 +4420,11 @@
       "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
       "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons"
     },
+    "4c37d55dc38cedf6a562": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression"
+    },
     "4c3f25ed64115c32c505": {
       "first_seen": "2026-11-15",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/jerusalem-daily-israeli-forces-occupy-palestinian-americans-home?traffic_source=rss",
@@ -4524,11 +4434,6 @@
       "first_seen": "2026-12-04",
       "link": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study",
       "title": "Should sacred forests count toward 30×30 global conservation goals?: Study"
-    },
-    "4c9c0b3b7b04d0d6e7d9": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/senegal-youth-olympics-in-dakar-end-on-high-note/a-79944820?maca=en-rss-en-top-1022-rdf",
-      "title": "Senegal Youth Olympics in Dakar end on high note"
     },
     "4cb816b70b9e27e4d8a5": {
       "first_seen": "2026-11-16",
@@ -4615,6 +4520,11 @@
       "link": "https://www.bbc.co.uk/news/articles/cw62p4n3n1xyo?at_medium=RSS&at_campaign=rss",
       "title": "Hannah Fry feels 'unbelievably lucky' after cervical cancer treatment"
     },
+    "4db2c6bc7bf7fabc3e61": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham"
+    },
     "4de8d8258c608ac9109f": {
       "first_seen": "2026-11-29",
       "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
@@ -4624,11 +4534,6 @@
       "first_seen": "2026-12-01",
       "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
       "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates"
-    },
-    "4df7392652325ac83e00": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/ideas/2026/11/hegseth-resignation-trump-embarrassment/689435",
-      "title": "I’ve Been With Trump Since 2016. Hegseth Should Resign."
     },
     "4df90c76078fdb0ed32f": {
       "first_seen": "2026-12-03",
@@ -4649,6 +4554,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.npr.org/2026/11/26/g-s1-155934/andy-taylor-duran-duran-obit",
       "title": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65"
+    },
+    "4e53c73103ffc3efed00": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-top-1022-rdf",
+      "title": "US immigration agent shoots, critically injures man in Texas"
     },
     "4e61d5e42a1d840bb998": {
       "first_seen": "2026-11-30",
@@ -4715,6 +4625,11 @@
       "link": "https://www.cbc.ca/news/politics/supreme-court-notwithstanding-bill21-analysis-9.7439500?cmp=rss",
       "title": "Top court declined to put limits on the notwithstanding clause. That's not the end of the story"
     },
+    "50038e50e827ec0d9ea6": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/entertainment/eurovision-song-contest-canada-talk-9.7448488?cmp=rss",
+      "title": "Eurovision Canada: Here's who voters chose to represent the country"
+    },
     "503857a86c11ca7fdc9e": {
       "first_seen": "2026-11-30",
       "link": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss",
@@ -4729,11 +4644,6 @@
       "first_seen": "2026-12-01",
       "link": "https://www.theguardian.com/world/2026/dec/01/norway-university-gender-quotas-shortage-of-men",
       "title": "Norway to allow university gender quotas amid shortage of men on some courses"
-    },
-    "5048c1141d6b00225383": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/c69vwp09d7vvo?at_medium=RSS&at_campaign=rss",
-      "title": "Young people should have legal guarantee to job or training, says Milburn"
     },
     "50553c95c2a06b6deb45": {
       "first_seen": "2026-11-16",
@@ -4790,20 +4700,15 @@
       "link": "https://www.aljazeera.com/sports/2026/11/21/chelsea-beaten-4-1-by-leeds-united-at-home-in-the-premier-league?traffic_source=rss",
       "title": "Chelsea beaten 4-1 by Leeds to suffer third loss in four in Premier League"
     },
-    "50ed42af2146ca4cb516": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theguardian.com/technology/2026/nov/13/nvidia-scandal-sparks-us-national-security-concerns-china",
-      "title": "Nvidia scandal: Howard Lutnick under pressure over alleged lack of action"
-    },
     "50efc0e6e0c163895cfa": {
       "first_seen": "2026-11-21",
       "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-trial-9.7430973?cmp=rss",
       "title": "Secret audio captures 'Crypto King' planning his own kidnapping, defence lawyer says"
     },
-    "51096bd146963a87773c": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/canada/london/london-family-raises-500k-for-daughter-s-us-surgery-after-ontario-denied-funding-9.7421072?cmp=rss",
-      "title": "London, Ont., family raises $500K for daughter's U.S. surgery after being denied funding"
+    "5103007a18d53ab39790": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House"
     },
     "513361bca806eeccc979": {
       "first_seen": "2026-12-03",
@@ -4844,11 +4749,6 @@
       "first_seen": "2026-11-15",
       "link": "https://www.aljazeera.com/news/2026/11/14/italy-fines-meta-880m-over-photo-privacy?traffic_source=rss",
       "title": "Italy fines Meta $880m over photo privacy"
-    },
-    "51fea559c6b913d865e1": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/tanker-collides-with-cruise-ship-on-mississippi-in-new-orleans/a-79945080?maca=en-rss-en-top-1022-rdf",
-      "title": "Tanker collides with cruise ship on Mississippi in New Orleans"
     },
     "520e56a219a4af173a96": {
       "first_seen": "2026-11-22",
@@ -4914,11 +4814,6 @@
       "first_seen": "2026-11-20",
       "link": "https://news.mongabay.com/2026/11/central-north-amazonia-has-experienced-an-alarming-increase-in-temperatures-study",
       "title": "Central-north Amazonia has experienced an ‘alarming’ increase in temperatures: Study"
-    },
-    "53022a41165197236e21": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6038932/mauricio-pochettino-usmnt-manchester-united",
-      "title": "USMNT head coach Mauricio Pochettino is leaving for Manchester United"
     },
     "5316f88330a375a7b979": {
       "first_seen": "2026-11-20",
@@ -5044,11 +4939,6 @@
       "first_seen": "2026-12-01",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
       "title": "Ancient skulls challenge decades of thinking about human evolution"
-    },
-    "551e3bb9e5c1d454e29a": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd75geegzyo?at_medium=RSS&at_campaign=rss",
-      "title": "US Air Force says it responded to 'suspected drones' over RAF Lakenheath"
     },
     "5529167f200a2ea6cf09": {
       "first_seen": "2026-11-24",
@@ -5225,6 +5115,11 @@
       "link": "https://www.dw.com/en/at-odds-over-the-eu-budget-european-leaders-cut-summit-short/live-80056415?maca=en-rss-en-top-1022-rdf",
       "title": "At odds over the EU budget, European leaders cut summit short"
     },
+    "5870fd6e76ab13bfcb97": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river"
+    },
     "587130d356cb5c308d66": {
       "first_seen": "2026-12-02",
       "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
@@ -5235,6 +5130,11 @@
       "link": "https://www.dw.com/en/protests-in-iraqi-kurdistan-at-plans-for-government-in-baghdad-to-take-over-oil-border-crossings/a-80065994?maca=en-rss-en-top-1022-rdf",
       "title": "Protests in Iraqi Kurdistan at plans for government in Baghdad to take over oil, border crossings"
     },
+    "58a369d414f7d453078d": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.smithsonianmag.com/smart-news/after-his-death-in-1492-lorenzo-de-medici-art-collection-was-scattered-across-the-world-this-florence-exhibition-is-bringing-it-back-together-for-the-first-time-in-centuries-180989980",
+      "title": "After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries"
+    },
     "58ae7c69fbe87b4bb354": {
       "first_seen": "2026-11-26",
       "link": "https://restofworld.org/2026/taiwan-labor-strike-ai-profits",
@@ -5244,11 +5144,6 @@
       "first_seen": "2026-11-25",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168869",
       "title": "Decades of gains against AIDS could unravel as HIV funding dries up"
-    },
-    "58b6c44a82cbe52daebf": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.smithsonianmag.com/science-nature/glp-1s-are-showing-promise-beyond-weight-loss-could-they-be-wonder-drugs-for-ailments-like-addiction-dementia-and-cancer-180989867",
-      "title": "GLP-1s Are Showing Promise Beyond Weight Loss. Could They Be 'Wonder Drugs' for Ailments Like Addiction, Dementia and Cancer?"
     },
     "58b7ceb1a51005c1e808": {
       "first_seen": "2026-11-28",
@@ -5359,6 +5254,11 @@
       "first_seen": "2026-11-24",
       "link": "https://www.npr.org/2026/11/23/nx-s1-6045883/they-attended-trumps-controversial-meme-coin-dinner-it-didnt-go-well",
       "title": "They attended Trump's controversial meme coin dinner. It didn't go well"
+    },
+    "5a114441d74e02b7a8ac": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation",
+      "title": "A family-loving desert lizard finds protection in Indigenous-led conservation"
     },
     "5a25e20d56d13e66a4ea": {
       "first_seen": "2026-11-19",
@@ -5510,11 +5410,6 @@
       "link": "https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856?cmp=rss",
       "title": "Anthropic's public offering exceeds every Canadian IPO combined over last 30 years"
     },
-    "5c0a51196e9cb3b8f2da": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261112025523.htm",
-      "title": "Scientists capture electrons making seemingly impossible quantum jumps"
-    },
     "5c194595f09967d872e8": {
       "first_seen": "2026-11-18",
       "link": "https://news.harvard.edu/gazette/story/2026/11/what-gives-new-england-foliage-its-rich-palette",
@@ -5524,6 +5419,11 @@
       "first_seen": "2026-12-01",
       "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
       "title": "US warns of ‘significant deterioration in China’s investment climate’"
+    },
+    "5c2e52b792519e5b4e18": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
     },
     "5c3593920a1fc0b60576": {
       "first_seen": "2026-11-25",
@@ -5605,11 +5505,6 @@
       "link": "https://www.theatlantic.com/politics/2026/11/markwayne-mullin-outage-explanations/689498",
       "title": "The Secretary of Imprecision"
     },
-    "5d60612a8a8c60289202": {
-      "first_seen": "2026-11-14",
-      "link": "https://theconversation.com/debate-in-new-york-city-over-city-run-groceries-is-not-just-about-food-but-something-bigger-291749",
-      "title": "Debate in New York City over city-run groceries is not just about food, but something bigger"
-    },
     "5d882e06fff50d193a97": {
       "first_seen": "2026-11-29",
       "link": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884?cmp=rss",
@@ -5640,10 +5535,10 @@
       "link": "https://theconversation.com/the-surge-of-women-elected-in-the-2026-midterms-particularly-women-of-color-will-shape-political-engagement-for-a-generation-of-young-people-297233",
       "title": "The surge of women elected in the 2026 midterms, particularly women of color, will shape political engagement for a generation of young people"
     },
-    "5ddb1ad12503a446be4c": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/former-faa-official-says-nobody-really-knows-what-is-going?traffic_source=rss",
-      "title": "Former FAA official says ‘nobody really knows what is going on’"
+    "5de4180d8806f384ea69": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags"
     },
     "5de55070f5152337b1f8": {
       "first_seen": "2026-12-03",
@@ -5655,10 +5550,10 @@
       "link": "https://www.cbc.ca/news/science/king-tide-planetary-alignment-flooding-9.7434458?cmp=rss",
       "title": "How king tides happen, and what that means amid flood warnings in B.C."
     },
-    "5e00ace38605e131b48f": {
-      "first_seen": "2026-11-14",
-      "link": "https://grist.org/transportation/the-affordability-election-delivered-billions-for-public-transit",
-      "title": "The affordability election delivered billions for public transit"
+    "5dfc01102302858f447e": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz"
     },
     "5e12f7285d1f9b915ed0": {
       "first_seen": "2026-12-01",
@@ -5669,11 +5564,6 @@
       "first_seen": "2026-11-27",
       "link": "https://www.cbc.ca/news/politics/2025-election-lawsuit-ryan-williams-9.7437381?cmp=rss",
       "title": "Ex-Conservative MP sues Liberal volunteer over alleged election campaign interference"
-    },
-    "5e16b30c2de28f2e5201": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/14/g-s1-151719/midterms-alaska-governor-kreiss-tomkins",
-      "title": "Democrat Jonathan Kreiss-Tomkins wins race for Alaska governor, replaces a Republican"
     },
     "5e1d1a892508820cbdf8": {
       "first_seen": "2026-11-22",
@@ -5705,6 +5595,11 @@
       "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
       "title": "Copper thieves target Japan’s temples and shrines as metal prices surge"
     },
+    "5eee443b017a421c05d2": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+      "title": "Federal court allows Kennedy Center's main building to close for renovations"
+    },
     "5ef06037f3faa4d55810": {
       "first_seen": "2026-11-20",
       "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
@@ -5729,6 +5624,11 @@
       "first_seen": "2026-11-16",
       "link": "https://www.aljazeera.com/news/2026/11/16/pope-condemns-murders-of-perus-indigenous-leaders-deforestation-of-amazon?traffic_source=rss",
       "title": "Pope condemns murders of Peru’s Indigenous leaders, deforestation of Amazon"
+    },
+    "5f2146b3469a4a88631d": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240?cmp=rss",
+      "title": "Canadian at helm of small plane that flew over Havana, then to Florida"
     },
     "5f53c524a0869b795b10": {
       "first_seen": "2026-11-21",
@@ -5785,11 +5685,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/the-red-crabs-of-christmas-island?traffic_source=rss",
       "title": "The Red Crabs of Christmas Island"
     },
-    "5fd6654e758001a8cc41": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.smithsonianmag.com/smithsonian-institution/the-national-portrait-gallery-wasnt-allowed-to-acquire-photographs-when-it-opened-in-1968-fifty-years-later-the-smithsonian-museums-collection-has-grown-to-11000-photos-and-counting-180989823",
-      "title": "The National Portrait Gallery Wasn't Allowed to Acquire Photographs When It Opened in 1968. Fifty Years Later, the Smithsonian Museum's Collection Has Grown to 11,000 Photos and..."
-    },
     "5fd6bd68652dd7b60c25": {
       "first_seen": "2026-11-27",
       "link": "https://www.aljazeera.com/sports/2026/11/27/messi-confirms-tevez-testimonial-as-ronaldo-showdown-in-offing?traffic_source=rss",
@@ -5845,10 +5740,10 @@
       "link": "https://www.theguardian.com/world/2026/nov/25/indian-cockroach-movement-leader-asks-court-for-permission-to-fly-to-uk",
       "title": "Indian Cockroach movement leader asks court for permission to fly to UK"
     },
-    "60a97b606654159b9988": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_tanker-collision-in-new-orleans-131126?traffic_source=rss",
-      "title": "Tanker collision leaves riverboat passengers clinging to railings"
+    "60f2e9ffb6e9ab3bacd0": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+      "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals"
     },
     "60f87218a35ac4e9f7de": {
       "first_seen": "2026-11-15",
@@ -5910,20 +5805,10 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
       "title": "Nor’easter Churns Atlantic Waters"
     },
-    "6268732d2aa6eeedb5e5": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/ideas/2026/11/faa-grounding-flights-airlines/689441",
-      "title": "Airport Chaos Began Long Before the Ground Stop"
-    },
     "627cc9af78c058bf85b7": {
       "first_seen": "2026-12-01",
       "link": "https://www.cbc.ca/news/canada/montreal/livestory/oath-to-king-quebec-appeal-court-national-assembly-mnas-9.7439998?cmp=rss",
       "title": "Quebec Court of Appeal rules MNAs can begin session without swearing oath to King"
-    },
-    "628d5b8db2505b3301dc": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6039273/east-po-hearing-nov-13",
-      "title": "The government says it will close a beloved D.C. park Sunday. Will a judge step in?"
     },
     "62906022ec4a081b7732": {
       "first_seen": "2026-11-28",
@@ -5939,11 +5824,6 @@
       "first_seen": "2026-11-18",
       "link": "https://www.theatlantic.com/international/2026/11/apec-china-us-xi-jinping/689462",
       "title": "‘We Simply Cannot Trust This Belligerent Neighbor’"
-    },
-    "62e0415af0edb2f0863b": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-aiden-pleterski-kidnapping-trial-9.7421121?cmp=rss",
-      "title": "'Crypto King' Aiden Pleterski testifies he was beaten, tortured during alleged kidnapping"
     },
     "62e3e2a8f79976197a36": {
       "first_seen": "2026-11-26",
@@ -6030,11 +5910,6 @@
       "link": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096?cmp=rss",
       "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists"
     },
-    "64687ddf2926f90e2596": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/news/2026/11/13/sixth-victim-found-in-dc-condo-related-shooting-police-confirm?traffic_source=rss",
-      "title": "Sixth victim confirmed in DC condo-related shooting in US, police say"
-    },
     "6488e9b25fb437b0261f": {
       "first_seen": "2026-12-02",
       "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-top-1022-rdf",
@@ -6044,11 +5919,6 @@
       "first_seen": "2026-12-05",
       "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter"
-    },
-    "64b2ba70ca4c849eb75b": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/photography/2026/11/photography-faa-nationwide-ground-stop/689445",
-      "title": "Scenes From the Nationwide Ground Stop"
     },
     "64dc9c41f612e6c19b61": {
       "first_seen": "2026-11-20",
@@ -6114,6 +5984,11 @@
       "first_seen": "2026-11-21",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168842",
       "title": "Peacekeeping: With 500 paternity and child support claims unresolved, UN scales up accountability"
+    },
+    "661705e1f7c677af4aa5": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation",
+      "title": "In search of Iran’s elusive cheetah, author Ric Edelman explores the human side of conservation"
     },
     "6623d5f57ef6d776f1e4": {
       "first_seen": "2026-11-26",
@@ -6485,6 +6360,16 @@
       "link": "https://www.aljazeera.com/sports/2026/11/23/carlos-alcaraz-atp-finals-2026-title-alexander-zverev-tennis?traffic_source=rss",
       "title": "Alcaraz storms past world number one Zverev to win maiden ATP Finals title"
     },
+    "6b7096c26ade8c836482": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+      "title": "The peril of affordability politics"
+    },
+    "6b7359659511376c9432": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
+    },
     "6b88f842d8bfcc24149f": {
       "first_seen": "2026-11-17",
       "link": "https://www.cbc.ca/news/canada/manitoba/volunteers-operation-walk-manitoba-doug-brown-9.7424408?cmp=rss",
@@ -6520,10 +6405,10 @@
       "link": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
       "title": "Study reveals data centers’ long-distance damage to air quality"
     },
-    "6c012196fcfd1dc65e1e": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/ice-hockey-russia-threatens-against-canada-and-germany-over-exclusion-from-tournaments/a-79942676?maca=en-rss-en-top-1022-rdf",
-      "title": "Ice hockey: Russia threatens against Canada and Germany over exclusion from tournaments"
+    "6bf89ebfec0b45a9c261": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder"
     },
     "6c09061dc1901322b2dd": {
       "first_seen": "2026-11-24",
@@ -6640,6 +6525,11 @@
       "link": "https://www.cbc.ca/news/canada/toronto/home-invasions-have-toronto-on-edge-why-are-they-so-hard-to-solve-9.7443801?cmp=rss",
       "title": "Home invasions have Toronto on edge. Why are they so hard to solve?"
     },
+    "6d7f804fe5264923cf6c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care"
+    },
     "6d8411cfce3d0609cf44": {
       "first_seen": "2026-11-30",
       "link": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137?cmp=rss",
@@ -6669,11 +6559,6 @@
       "first_seen": "2026-11-18",
       "link": "https://news.mongabay.com/short-article/2026/11/three-legged-persian-leopards-150-mile-journey-highlights-caucasus-border-hazards",
       "title": "Three-legged Persian leopard’s 150-mile journey highlights Caucasus border hazards"
-    },
-    "6e132058bf22694c76b7": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.mongabay.com/short-article/2026/11/el-nino-drove-drought-but-climate-change-intensified-indonesias-fire-crisis-study",
-      "title": "El Niño drove drought, but climate change intensified Indonesia’s fire crisis: Study"
     },
     "6e34899d8b9ce241fd54": {
       "first_seen": "2026-12-03",
@@ -6765,11 +6650,6 @@
       "link": "https://theconversation.com/us-loses-measles-elimination-status-an-epidemiologist-explains-what-it-will-take-to-regain-it-296664",
       "title": "US loses measles elimination status – an epidemiologist explains what it will take to regain it"
     },
-    "6faa202474cddf1ac71a": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.mongabay.com/short-article/2026/11/in-india-volunteers-map-riverside-trees-to-make-a-case-for-urban-conservation",
-      "title": "In India, volunteers map riverside trees to make a case for urban conservation"
-    },
     "6fc3bb31bc34ec6a1dba": {
       "first_seen": "2026-11-23",
       "link": "https://www.theguardian.com/news/2026/nov/22/bank-of-england-directors-illegally-profited-enslavement-cuba",
@@ -6840,6 +6720,11 @@
       "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
       "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children"
     },
+    "70d08c3807d13bb3d336": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory"
+    },
     "70d16b5b1c39ceea5a7e": {
       "first_seen": "2026-11-27",
       "link": "https://www.bbc.co.uk/news/articles/ck053j37yr9lo?at_medium=RSS&at_campaign=rss",
@@ -6875,11 +6760,6 @@
       "link": "https://www.cbc.ca/news/world/mehdi-mahmoudian-arrest-tehran-9.7437303?cmp=rss",
       "title": "Iranian journalist, Oscar-nominated screenwriter Mehdi Mahmoudian arrested in Tehran"
     },
-    "719423d54e5287eb7cb4": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/cme3dwydp857o?at_medium=RSS&at_campaign=rss",
-      "title": "More women make allegations against Russell Brand"
-    },
     "71e6b9ab07652e53f179": {
       "first_seen": "2026-11-30",
       "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
@@ -6894,6 +6774,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.npr.org/2026/11/26/nx-s1-6054760/steelers-cut-aaron-rodgers",
       "title": "Steelers cut Aaron Rodgers after the QB rips coach Mike McCarthy on TV"
+    },
+    "725cb49e998352f89c83": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183?cmp=rss",
+      "title": "Hack of Immigration Department's access card system compromises data of 18,000 workers"
     },
     "72708cd65c688bf1c159": {
       "first_seen": "2026-11-22",
@@ -7115,11 +7000,6 @@
       "link": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
       "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city"
     },
-    "75aca750e6b885114ba1": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.smithsonianmag.com/smart-news/two-centuries-after-this-bronze-leg-emerged-from-a-scottish-bog-archaeologists-believe-it-may-have-once-belonged-to-a-towering-statue-of-a-roman-emperor-on-horseback-180989872",
-      "title": "Two Centuries After This Bronze Leg Emerged From a Scottish Bog, Archaeologists Believe It May Have Belonged to a Towering Statue of a Roman Emperor on Horseback"
-    },
     "75cac4a51ac3cdd3085d": {
       "first_seen": "2026-11-22",
       "link": "https://www.dw.com/en/russia-strikes-zelenskyy-s-hometown-killing-2/a-80009458?maca=en-rss-en-top-1022-rdf",
@@ -7245,11 +7125,6 @@
       "link": "https://www.smithsonianmag.com/smart-news/these-adorable-hatchlings-are-from-the-us-west-coasts-first-known-natural-sea-turtle-nests-now-theyve-returned-to-the-wild-180989876",
       "title": "These Adorable Hatchlings Are From the U.S. West Coast's First Known Natural Sea Turtle Nests. Now, They've Returned to the Wild"
     },
-    "774c22056460a531f634": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6040397/stuck-on-the-tarmac-without-information-travelers-share-their-ground-stop-experiences",
-      "title": "Stuck on the tarmac without information: Travelers share their ground stop experiences"
-    },
     "776f6dea0328e2d7c613": {
       "first_seen": "2026-11-29",
       "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
@@ -7290,6 +7165,11 @@
       "link": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
       "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live"
     },
+    "7837276d3ad584f88f85": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/ro-khanna-campaigning-democratic-voters/689687",
+      "title": "Ro Khanna’s Clumsy Campaigning"
+    },
     "78505a7cfd327447c3af": {
       "first_seen": "2026-11-23",
       "link": "https://www.cbc.ca/news/world/cop31-talks-collapse-fossil-fuel-9.7431847?cmp=rss",
@@ -7325,6 +7205,11 @@
       "link": "https://www.theatlantic.com/technology/2026/11/why-mass-digital-outages/689501",
       "title": "Everything Is Breaking"
     },
+    "78b24bd6fa2cc5f34d89": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper"
+    },
     "78f334aa7cda4ddf646d": {
       "first_seen": "2026-11-17",
       "link": "https://grist.org/science/carbon-dioxide-is-a-climate-problem-it-might-also-be-a-laundry-solution",
@@ -7349,6 +7234,11 @@
       "first_seen": "2026-11-18",
       "link": "https://www.dw.com/en/saudi-arabia-rights-groups-raise-alarm-over-rising-number-of-executions/a-79970773?maca=en-rss-en-top-1022-rdf",
       "title": "Saudi Arabia: Rights groups raise alarm over rising number of executions"
+    },
+    "796a49dbbd7043446f0b": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
     },
     "79709eca2daeebb8c8ca": {
       "first_seen": "2026-11-29",
@@ -7405,11 +7295,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/empower-conference-officials-and-youth-discuss-peace-and-security?traffic_source=rss",
       "title": "Empower conference: officials and youth discuss peace and security"
     },
-    "7a294ef951c94e64385e": {
-      "first_seen": "2026-11-14",
-      "link": "https://e360.yale.edu/digest/global-climate-policy",
-      "title": "Countries Growing More Ambitious on Climate, Despite U.S. Retreat"
-    },
     "7a4055fa5a7dd24f5b0f": {
       "first_seen": "2026-11-20",
       "link": "https://news.mongabay.com/2026/11/geopolitical-tensions-hamper-efforts-to-curb-overfishing-in-waters-near-europe",
@@ -7444,11 +7329,6 @@
       "first_seen": "2026-11-30",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
       "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement"
-    },
-    "7aab38c9bcda97faf0c1": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.cbc.ca/news/politics/canada-philippines-free-trade-agreement-talks-9.7422009?cmp=rss",
-      "title": "Canada, Philippines wrap talks for free-trade agreement, expected to be signed in 2027"
     },
     "7ab1951e6b06b7e00974": {
       "first_seen": "2026-11-18",
@@ -7700,6 +7580,11 @@
       "link": "https://www.cbc.ca/news/canada/toronto/ontario-ebike-sarkaria-restriction-9.7436932?cmp=rss",
       "title": "Ontario will soon require licence, registration, insurance for some e-bikes"
     },
+    "7e834612ef6749526662": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660",
+      "title": "AI Has Resurrected the Wrong Writers"
+    },
     "7ea37a9061fead47800c": {
       "first_seen": "2026-11-26",
       "link": "https://www.aljazeera.com/news/2026/11/26/how-silicon-valley-central-israel-war-palestinians?traffic_source=rss",
@@ -7750,6 +7635,11 @@
       "link": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai",
       "title": "How foreign AI romance apps are reshaping youth intimacy in Africa"
     },
+    "7f7d3abefac1bbdcb113": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana"
+    },
     "7f8bfbc9fe7f7fee5739": {
       "first_seen": "2026-11-23",
       "link": "https://www.cbc.ca/news/world/tenants-in-madrid-say-toronto-based-brookfield-is-pricing-them-out-of-formerly-public-housing-9.7424797?cmp=rss",
@@ -7779,6 +7669,11 @@
       "first_seen": "2026-11-23",
       "link": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
       "title": "'I want to destroy capitalism, not France': On the streets with the French ultra left"
+    },
+    "8031c5cdb7db9ac6e4c4": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary",
+      "title": "After COP31, what if the most powerful climate action tool is people? (commentary)"
     },
     "803537d0710cf1a936dc": {
       "first_seen": "2026-12-01",
@@ -7825,6 +7720,11 @@
       "link": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125",
       "title": "Draining peatlands leaves a long legacy of warming"
     },
+    "8122640e6b4c708e664d": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital"
+    },
     "81231055e0a0be4281ba": {
       "first_seen": "2026-11-21",
       "link": "https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o?at_medium=RSS&at_campaign=rss",
@@ -7859,11 +7759,6 @@
       "first_seen": "2026-11-17",
       "link": "https://www.theatlantic.com/newsletters/2026/11/pajamas-apology-sean-duffy-air-travel/689465",
       "title": "Are You Sure the Problem Is Pajamas, Sean Duffy?"
-    },
-    "81b051ad2db0915b8329": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/iranian-shopkeeper-goes-viral-for-netanyahu-resemblance?traffic_source=rss",
-      "title": "Iranian shopkeeper goes viral for Netanyahu resemblance"
     },
     "81ce291d65ab0a0bc20a": {
       "first_seen": "2026-12-05",
@@ -8000,11 +7895,6 @@
       "link": "https://www.theguardian.com/world/2026/nov/16/canada-carney-cars-evs-tariffs-xi-jinping-china-trump-trade-talks",
       "title": "Canada could work with Chinese automakers if US trade talks fail, says Carney"
     },
-    "849f3db0f203ba264b19": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/culture/2026/11/marco-rubio-flights-football/689424",
-      "title": "The Shamelessness of Marco Rubio"
-    },
     "84b9f69327c00cf984ab": {
       "first_seen": "2026-11-21",
       "link": "https://www.dw.com/en/repression-against-iranian-lawyers-increases/a-80006742?maca=en-rss-en-top-1022-rdf",
@@ -8030,6 +7920,11 @@
       "link": "https://www.bbc.co.uk/news/articles/cq7821d0pv49o?at_medium=RSS&at_campaign=rss",
       "title": "How Phoebe Bridgers banning phones at concerts sparked a wave of fan artwork"
     },
+    "851350249118e4eaff2d": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city",
+      "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City"
+    },
     "852a4b89227eeb9d7d4d": {
       "first_seen": "2026-12-04",
       "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
@@ -8049,11 +7944,6 @@
       "first_seen": "2026-11-28",
       "link": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
       "title": "Mexico files complaint with US over DEA tip line on alleged drug dealers"
-    },
-    "8573d9e8e576a4ad4731": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
-      "title": "Setback for SpaceX Starship rocket's double-catch test"
     },
     "8576abe5a9a67150b410": {
       "first_seen": "2026-11-21",
@@ -8129,6 +8019,11 @@
       "first_seen": "2026-11-23",
       "link": "https://www.dw.com/en/libya-suspected-drone-attack-hits-russian-ship-in-benghazi/a-80014545?maca=en-rss-en-top-1022-rdf",
       "title": "Libya: Suspected drone attack hits Russian ship in Benghazi"
+    },
+    "86b2c5771c616a75a869": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/canada/hamilton/matthew-mayich-notice-of-claim-9.7448162?cmp=rss",
+      "title": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse"
     },
     "86b337b6beb2dd80f269": {
       "first_seen": "2026-11-25",
@@ -8310,11 +8205,6 @@
       "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
       "title": "Aftershocks expected to continue following California's earthquakes, authorities say"
     },
-    "891e4b2e00acea6ad771": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/news/2026/11/14/uk-police-open-sex-offence-probe-into-comedian-and-author-david-walliams?traffic_source=rss",
-      "title": "UK police open sex offence probe into comedian and author David Walliams"
-    },
     "89264df572a64a153943": {
       "first_seen": "2026-11-20",
       "link": "https://www.theatlantic.com/newsletters/2026/11/old-traditional-cooking-recipes-dessert-thanksgiving/689496",
@@ -8359,11 +8249,6 @@
       "first_seen": "2026-11-26",
       "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman",
       "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman"
-    },
-    "89c94ed28eceea506faf": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261111005905.htm",
-      "title": "The Sun unleashed a monster storm. Earth may have made it worse"
     },
     "89ca5c5934ce4af9eee6": {
       "first_seen": "2026-11-18",
@@ -8415,20 +8300,10 @@
       "link": "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
       "title": "Five EU states announce plans for immigration ‘return hubs’ in Rwanda"
     },
-    "8aa40c9d4e2006eedbb5": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/the-dangers-of-revising-europe-s-security-architecture/a-79943049?maca=en-rss-en-top-1022-rdf",
-      "title": "The dangers of revising Europe's security architecture"
-    },
     "8ac033fb31a1e35f2367": {
       "first_seen": "2026-11-28",
       "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
       "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret"
-    },
-    "8ad9fd6c046f51826099": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.aljazeera.com/news/2026/11/14/german-spies-granted-sweeping-new-powers?traffic_source=rss",
-      "title": "German spies granted sweeping new powers"
     },
     "8ae159acd2188cb66a11": {
       "first_seen": "2026-12-01",
@@ -8570,6 +8445,11 @@
       "link": "https://www.theguardian.com/education/2026/dec/01/oxford-university-pauses-foundation-year-social-mobility-scheme",
       "title": "Oxford University pauses foundation-year scheme for disadvantaged students"
     },
+    "8d048618525ba16791be": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978",
+      "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft"
+    },
     "8d43a89395663ad62ca8": {
       "first_seen": "2026-11-24",
       "link": "https://www.smithsonianmag.com/smart-news/inside-bolivia-newly-restored-sistine-chapel-of-the-andes-centuries-old-murals-tell-biblical-stories-with-andean-imagery-180989925",
@@ -8625,11 +8505,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/peru-burns-more-than-10-tonnes-of-seized-drugs?traffic_source=rss",
       "title": "Peru burns more than 10 tonnes of seized drugs"
     },
-    "8e30c7c88d406630d207": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.theatlantic.com/ideas/2026/11/new-zelda-review-nostalgia/689420",
-      "title": "Zelda ’s Midlife Crisis"
-    },
     "8e350fea28815d661c25": {
       "first_seen": "2026-11-19",
       "link": "https://www.smithsonianmag.com/smart-news/medieval-readers-saw-floods-plagues-and-comets-as-omens-of-doom-so-they-created-a-mysterious-manuscript-of-apocalyptic-artworks-to-peruse-at-will-180989891",
@@ -8680,11 +8555,6 @@
       "link": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636",
       "title": "The End of the Netanyahu Era?"
     },
-    "8e8d04d3b9846a6967a8": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168799",
-      "title": "‘Lives are at stake’: Humanitarians call for swift entry of winter supplies in Gaza"
-    },
     "8ecad81461e9e5c03187": {
       "first_seen": "2026-11-27",
       "link": "https://www.aljazeera.com/features/2026/11/27/israel-uses-christian-villages-in-southern-lebanon-to-divide-and-conquer?traffic_source=rss",
@@ -8709,6 +8579,11 @@
       "first_seen": "2026-11-20",
       "link": "https://www.smithsonianmag.com/smart-news/harvard-returns-two-skulls-likely-belonging-to-enslaved-individuals-more-than-150-years-after-they-were-taken-from-brazil-for-eugenics-studies-180989910",
       "title": "Harvard Returns Two Skulls Likely Belonging to Enslaved Individuals, More Than 150 Years After They Were Taken From Brazil for Eugenics Studies"
+    },
+    "8f3b9c652a86329df5f9": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684",
+      "title": "Maybe Jensen Huang Needs a New Lawyer"
     },
     "8f5de30604270c937b6c": {
       "first_seen": "2026-11-23",
@@ -8789,11 +8664,6 @@
       "first_seen": "2026-11-21",
       "link": "https://www.aljazeera.com/news/2026/11/21/denmark-expels-russian-diplomat-over-alleged-plot-to-kill-ukrainian-rapper?traffic_source=rss",
       "title": "Denmark expels Russian diplomat over alleged plot to kill Ukrainian rapper"
-    },
-    "90d1d53d8850e4736d7a": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/what-s-going-on-with-the-polar-vortex/a-79943105?maca=en-rss-en-top-1022-rdf",
-      "title": "What's going on with the polar vortex?"
     },
     "9121d4275cecf6c538a7": {
       "first_seen": "2026-12-02",
@@ -9105,11 +8975,6 @@
       "link": "https://www.smithsonianmag.com/smart-news/have-archaeologists-finally-pieced-together-the-parthenon-puzzle-one-of-ancient-greece-greatest-mysteries-180989903",
       "title": "Have Archaeologists Finally Pieced Together the 'Parthenon Puzzle,' One of Ancient Greece's Greatest Mysteries?"
     },
-    "969944963a439a6459b3": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.dw.com/en/is-the-ai-bubble-bursting-just-as-anthropic-goes-public/a-79896537?maca=en-rss-en-top-1022-rdf",
-      "title": "Is the AI bubble bursting just as Anthropic goes public?"
-    },
     "96aca15dc7bd0db41cb8": {
       "first_seen": "2026-12-04",
       "link": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss",
@@ -9170,11 +9035,6 @@
       "link": "https://www.bbc.co.uk/sport/golf/articles/c6kg7rwmz1g8o?at_medium=RSS&at_campaign=rss",
       "title": "Tearful McIlroy dedicates record-equalling win to ill dad"
     },
-    "97c8aad7578ce3bfbacf": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.smithsonianmag.com/smart-news/archaeologists-in-england-discovered-8000-roman-era-frog-bones-in-a-single-ditch-they-just-solved-the-mystery-how-the-amphibians-ended-up-there-180989868",
-      "title": "Archaeologists in England Discovered 8,000 Roman-Era Frog Bones in a Single Ditch. They Just Solved the Mystery of How the Amphibians Ended Up There"
-    },
     "97ed3ec8705eacca4ddb": {
       "first_seen": "2026-11-23",
       "link": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
@@ -9224,11 +9084,6 @@
       "first_seen": "2026-11-27",
       "link": "https://www.cbc.ca/news/politics/defence-minister-wainwright-nurse-claims-job-threatened-9.7437979?cmp=rss",
       "title": "Defence minister 'very concerned' after Poilievre claims constituent's job was threatened"
-    },
-    "98e888c373141aadcba4": {
-      "first_seen": "2026-11-14",
-      "link": "https://news.mongabay.com/short-article/2026/11/mongabay-shark-meat-investigation-shortlisted-for-two-journalism-awards-in-brazil",
-      "title": "Mongabay shark meat investigation shortlisted for two journalism awards in Brazil"
     },
     "98ea929cf22301060715": {
       "first_seen": "2026-11-16",
@@ -9454,11 +9309,6 @@
       "first_seen": "2026-11-27",
       "link": "https://www.cbc.ca/player/play/9.7438298?cmp=rss",
       "title": "Wild turkeys chase woman into a stranger's car | The Moment"
-    },
-    "9c6ec2e3d51598ade666": {
-      "first_seen": "2026-11-14",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261112025540.htm",
-      "title": "5,000-year-old skulls reveal a disturbing secret of ancient Egypt's first kings"
     },
     "9c7d90843edc63e3dd39": {
       "first_seen": "2026-11-17",
@@ -10099,6 +9949,11 @@
       "first_seen": "2026-11-30",
       "link": "https://www.dw.com/en/polls-close-in-spain-s-snap-election-as-voters-turn-out-in-numbers/live-80088854?maca=en-rss-en-top-1022-rdf",
       "title": "Polls close in Spain's snap election, as voters turn out in numbers"
+    },
+    "a890e8671097982235f7": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-top-1022-rdf",
+      "title": "Crete: Protests as more and more refugees arrive from Libya"
     },
     "a8985894cdb1b50d9cef": {
       "first_seen": "2026-12-02",
@@ -10850,6 +10705,11 @@
       "link": "https://www.theatlantic.com/books/2026/11/daisy-johnson-long-wave/689456",
       "title": "Long Wave"
     },
+    "b5117ad92d390c12f8de": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
+      "title": "Russia: What really happened at the nuclear research center blast?"
+    },
     "b51662fa7b2f690cefd6": {
       "first_seen": "2026-11-18",
       "link": "https://www.aljazeera.com/news/2026/11/17/more-than-100000-take-part-in-france-pay-protests?traffic_source=rss",
@@ -11034,6 +10894,11 @@
       "first_seen": "2026-11-19",
       "link": "https://www.aljazeera.com/news/2026/11/18/world-bank-official-says-lebanon-reconstruction-making-slow-progress?traffic_source=rss",
       "title": "World Bank official says Lebanon reconstruction making slow progress"
+    },
+    "b850d1540bafcd2d41bc": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.harvard.edu/gazette/story/2026/12/fighting-breast-cancer-personally-and-in-the-lab",
+      "title": "Fighting breast cancer — personally and in the lab"
     },
     "b86c7e2b84b07009b0e9": {
       "first_seen": "2026-12-01",
@@ -11395,6 +11260,16 @@
       "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
       "title": "US preparing to unveil plan for new tariffs on global trading partners"
     },
+    "be71bc8c69a7089f9cc8": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside"
+    },
+    "be819338ab799e52c58d": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary"
+    },
     "be87dc3bf2565849967d": {
       "first_seen": "2026-11-27",
       "link": "https://news.mongabay.com/2026/11/in-nepal-experts-debate-future-of-mega-dams-after-augusts-flood",
@@ -11455,6 +11330,11 @@
       "link": "https://www.theguardian.com/technology/ng-interactive/2026/nov/13/universities-drop-flock-camera-contracts",
       "title": "US university students tell surveillance cameras to Flock off"
     },
+    "bf7e44cba3785cad0ec7": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns"
+    },
     "bfb6e5f7d325db706087": {
       "first_seen": "2026-11-25",
       "link": "https://news.mongabay.com/short-article/2026/11/army-entire-u-s-stockpile-of-lead-azide-is-at-iowa-plant-and-set-to-be-detonated-wednesday-morning",
@@ -11464,6 +11344,11 @@
       "first_seen": "2026-11-14",
       "link": "https://psyche.co/turning-points/what-does-motherhood-look-like-without-my-best-friend",
       "title": "My friend, my witness"
+    },
+    "bfdb02c04794e9c2ead1": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony"
     },
     "c01cdc0931f2b9d0a2cf": {
       "first_seen": "2026-11-14",
@@ -11720,6 +11605,11 @@
       "link": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175?cmp=rss",
       "title": "DoorDash says customers' personal data was accessed in AI-assisted cybersecurity breach"
     },
+    "c4fa93a7930cbc445c8c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/world/trump-california-forest-john-wayne-9.7449285?cmp=rss",
+      "title": "Trump signs order renaming California national forest after John Wayne"
+    },
     "c50008a2f355592ad87f": {
       "first_seen": "2026-12-01",
       "link": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-top-1022-rdf",
@@ -11769,6 +11659,11 @@
       "first_seen": "2026-11-30",
       "link": "https://www.theatlantic.com/podcasts/2026/11/why-have-kids/689548",
       "title": "Why Have Kids?"
+    },
+    "c5f9223d143c11ea61f5": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/culture/2026/12/kennedy-center-renovation/689685",
+      "title": "A Win for the Kennedy Center, but Not for Trump"
     },
     "c629975f6df709bb0836": {
       "first_seen": "2026-11-15",
@@ -11875,6 +11770,11 @@
       "link": "https://www.propublica.org/article/hhs-alicia-jackson-ethics-complaint",
       "title": "Ethics Watchdog Urges Investigation Into Top Health Official, Alleging Conflict of Interest Over Hormone Therapy Policy"
     },
+    "c792a368f43d4b6d8175": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
+      "title": "Tunisia: At least 23 people dead after migrant boat capsizes"
+    },
     "c79d5085be20e20b689a": {
       "first_seen": "2026-11-24",
       "link": "https://news.harvard.edu/gazette/story/2026/11/how-to-reject-mediocrity",
@@ -11934,6 +11834,11 @@
       "first_seen": "2026-11-24",
       "link": "https://www.bbc.co.uk/news/articles/cmlydn1zye23o?at_medium=RSS&at_campaign=rss",
       "title": "Teenage girl stabbed multiple times by 14-year-old boy, murder trial told"
+    },
+    "c89f726f85de8cd0760d": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo",
+      "title": "Africa’s rarest birds just hatched in UK zoo"
     },
     "c8a28efd97301e4d9492": {
       "first_seen": "2026-11-25",
@@ -12510,6 +12415,11 @@
       "link": "https://www.cbc.ca/news/canada/toronto/liberal-leadership-race-results-9.7431298?cmp=rss",
       "title": "Ontario Liberals elect Navdeep Bains as new party leader"
     },
+    "d146aee9b9169a0b7cfa": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-top-1022-rdf",
+      "title": "Pakistan: Separatists seize hostages at Canadian-run mine"
+    },
     "d16a6fe9446d46f50d14": {
       "first_seen": "2026-11-17",
       "link": "https://www.sciencedaily.com/releases/2026/11/261115085535.htm",
@@ -12524,6 +12434,11 @@
       "first_seen": "2026-11-24",
       "link": "https://www.dw.com/en/weapons-war-and-wavering-trust-germans-want-to-see-more-restraint-in-foreign-policy/a-80026254?maca=en-rss-en-top-1022-rdf",
       "title": "Weapons, war and wavering trust: Germans want to see more restraint in foreign policy"
+    },
+    "d196ce677b103bd36ba5": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website"
     },
     "d1a2af860b564061e51c": {
       "first_seen": "2026-12-04",
@@ -12540,6 +12455,11 @@
       "link": "https://www.dw.com/en/libya-2-dead-after-ukrainian-attack-on-russian-warship-in-benghazi/a-80042348?maca=en-rss-en-top-1022-rdf",
       "title": "Libya: 2 dead after Ukrainian attack on Russian warship in Benghazi"
     },
+    "d1c66578b63174b33e5e": {
+      "first_seen": "2026-12-05",
+      "link": "https://restofworld.org/2026/ai-government-ethics-bias-risk",
+      "title": "The promise and peril of AI in government"
+    },
     "d207c8bcdf26fd9f0a85": {
       "first_seen": "2026-11-15",
       "link": "https://www.cbc.ca/news/health/hepatitis-b-drug-vaccines-9.7421089?cmp=rss",
@@ -12554,6 +12474,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
       "title": "Desperate appeals from women on death row in Iran after protests"
+    },
+    "d2695d28cc83b01c34dd": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-top-1022-rdf",
+      "title": "Meta bans 1.8M accounts tied to West Africa sextortion"
     },
     "d26e245c66732b1633ae": {
       "first_seen": "2026-11-28",
@@ -12659,6 +12584,11 @@
       "first_seen": "2026-11-17",
       "link": "https://www.theatlantic.com/culture/2026/11/robert-pattinson-james-bond-casting/689468",
       "title": "The Real Reason Robert Pattinson Is the New James Bond"
+    },
+    "d4828b9d26322bf0563c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin"
     },
     "d4cc56dec42331549cf0": {
       "first_seen": "2026-11-25",
@@ -12794,6 +12724,11 @@
       "first_seen": "2026-11-29",
       "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
       "title": "Dozens reported killed in series of Myanmar air attacks"
+    },
+    "d712af744725e1053977": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/canada/jacob-hillhouse-influencer-raft-arrested-ice-9.7447912?cmp=rss",
+      "title": "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt"
     },
     "d718cc520547bd17f470": {
       "first_seen": "2026-12-01",
@@ -13365,6 +13300,11 @@
       "link": "https://www.theatlantic.com/magazine/2027/01/edward-gibbon-ancient-rome/689409",
       "title": "He Thought About Rome Every Day"
     },
+    "e284c0244bfa84aa5fd6": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-reading-dating-singles/689679",
+      "title": "Call Me, Ishmael"
+    },
     "e28ed4a832165cfbae23": {
       "first_seen": "2026-11-18",
       "link": "https://www.aljazeera.com/news/2026/11/18/whats-in-the-air-you-breathe-how-to-stay-safe-during-smog-season-2?traffic_source=rss",
@@ -13415,6 +13355,16 @@
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons",
       "title": "Curiosity Blog, Sols 5072-5076: The Return of the Polygons"
     },
+    "e32eae90d511de4f3a0c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-top-1022-rdf",
+      "title": "Bland times for India's SpiceJet: Airline halts flights over cash woes"
+    },
+    "e34e03f9591091d8dca6": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money"
+    },
     "e34eb09fd737a8205550": {
       "first_seen": "2026-12-01",
       "link": "https://www.theatlantic.com/politics/2026/12/peace-corps-tech-ai/689605",
@@ -13449,6 +13399,11 @@
       "first_seen": "2026-12-02",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
       "title": "APOD: 2026 December 2 – The Curious Case of Abell 35"
+    },
+    "e3a82090441fa0336ee0": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673?cmp=rss",
+      "title": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years"
     },
     "e3dfbc1e48d1154d9393": {
       "first_seen": "2026-11-17",
@@ -13514,6 +13469,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.theatlantic.com/culture/2026/11/cliff-booth-once-upon-a-time-in-hollywood-sequel-review/689578",
       "title": "A Bizarre Sequel to One of Tarantino’s Best Movies"
+    },
+    "e56521c6d678c4d49c54": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS"
     },
     "e5bdcd7e5ae92e99955c": {
       "first_seen": "2026-11-14",
@@ -13945,6 +13905,11 @@
       "link": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
       "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'"
     },
+    "ec21cff90fde73728f3e": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials"
+    },
     "ec3e1c69c44682f0781c": {
       "first_seen": "2026-11-25",
       "link": "https://www.bbc.co.uk/news/articles/cv0l3nlgl80ro?at_medium=RSS&at_campaign=rss",
@@ -13959,6 +13924,11 @@
       "first_seen": "2026-11-15",
       "link": "https://www.dw.com/en/microsoft-says-all-services-working-again/a-79946887?maca=en-rss-en-top-1022-rdf",
       "title": "Microsoft says all services working again"
+    },
+    "ec9887f0322d21346607": {
+      "first_seen": "2026-12-05",
+      "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks"
     },
     "eca08a0e25ed18319102": {
       "first_seen": "2026-12-03",
@@ -14010,10 +13980,20 @@
       "link": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
       "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks"
     },
+    "ed30b147aa845c3027c1": {
+      "first_seen": "2026-12-05",
+      "link": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180",
+      "title": "Falklands dispute is not only a test of Argentinean and British resolve – it is a barometer of Anglo-American relations, too"
+    },
     "ed30c678791bf9610139": {
       "first_seen": "2026-11-17",
       "link": "https://theconversation.com/new-englands-first-bible-published-in-an-indigenous-language-had-one-aim-converting-native-americans-295848",
       "title": "New England’s first Bible, published in an Indigenous language, had one aim: Converting Native Americans"
+    },
+    "ed455f8c40fcd36ac886": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her"
     },
     "ed5da8b90db0cf931c9c": {
       "first_seen": "2026-11-27",
@@ -14285,6 +14265,11 @@
       "link": "https://news.mongabay.com/2026/11/indonesian-borneos-forests-go-quiet-as-smoke-silences-gibbons-their-singing-matter",
       "title": "Indonesian Borneo’s forests go quiet as smoke silences gibbons. Their singing matters"
     },
+    "f1d0545665245feae033": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663",
+      "title": "Brasília, Where City Planning Went Too Far"
+    },
     "f1e54dd86b24b25f69e8": {
       "first_seen": "2026-11-17",
       "link": "https://www.smithsonianmag.com/smithsonian-institution/how-did-our-galaxy-end-up-in-the-shape-of-a-spiral-and-more-questions-from-our-readers-180989843",
@@ -14384,6 +14369,11 @@
       "first_seen": "2026-11-16",
       "link": "https://www.cbc.ca/player/play/9.7423030?cmp=rss",
       "title": "Community comes together to say farewell to Bailey, a dog with cancer"
+    },
+    "f39b05cebd2d06a12c1c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
+      "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence"
     },
     "f3a5686594f4414831b4": {
       "first_seen": "2026-12-01",
@@ -14785,6 +14775,11 @@
       "link": "https://www.dw.com/en/canada-china-agree-to-ease-tariffs-amid-trade-rows-with-us/a-79964912?maca=en-rss-en-top-1022-rdf",
       "title": "Canada, China agree to ease tariffs amid trade rows with US"
     },
+    "fbc3a0bccd90fb59e41c": {
+      "first_seen": "2026-12-05",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/the-culprit-exploitation-charges-washington-state-penelope-sokolowski-vancouver-9.7448930?cmp=rss",
+      "title": "U.S. high school student took credit online for coercing Canadian teen into suicide, court documents say"
+    },
     "fc02e659077aba37a1ab": {
       "first_seen": "2026-11-25",
       "link": "https://www.cbc.ca/news/world/huawei-conspiracy-trade-secrets-ruling-9.7434554?cmp=rss",
@@ -14834,6 +14829,11 @@
       "first_seen": "2026-11-18",
       "link": "https://www.dw.com/en/rights-court-rules-turkey-must-release-jailed-lawmaker-atalay/a-79972462?maca=en-rss-en-top-1022-rdf",
       "title": "Rights court rules Turkey must release jailed lawmaker Atalay"
+    },
+    "fd13117ea83fea802685": {
+      "first_seen": "2026-12-05",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     "fd22c44e054b0d72e032": {
       "first_seen": "2026-11-14",

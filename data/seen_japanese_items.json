@@ -1375,6 +1375,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/18/2000003278",
       "title": "NVIDIAのフアン前CEO、退任後初のX投稿 「取締役会が望むならCEOに復帰したい」"
     },
+    "16ce6cf101f76517b684": {
+      "first_seen": "2026-12-07",
+      "link": "https://www.watch.impress.co.jp/docs/news/2162193.html",
+      "title": "Amazonブラックフライデー終了近づく! ポイントアップに数百円から買える注目商品"
+    },
     "16d500105ee17c9cf52f": {
       "first_seen": "2026-10-09",
       "link": "https://gigazine.net/news/20261008-agent-reviews",
@@ -1669,11 +1674,6 @@
       "first_seen": "2026-09-23",
       "link": "https://www.watch.impress.co.jp/docs/topic/2142055.html",
       "title": "アプリ「マウスカーソルげんそくん」をMicrosoft Storeで公開してみた"
-    },
-    "1d44ed045629efd57811": {
-      "first_seen": "2026-09-16",
-      "link": "https://www.itmedia.co.jp/news/article/2609/16/2000001522",
-      "title": "OpenAI、AI安全性でAnthropic、Google DeepMindと協議中──Bloomberg報道"
     },
     "1d46a3317e7b015a991f": {
       "first_seen": "2026-11-12",
@@ -2660,6 +2660,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2160456.html",
       "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明"
     },
+    "2d3eac616ba9e2d9d75e": {
+      "first_seen": "2026-12-07",
+      "link": "https://gigazine.net/news/20261206-webp-redact",
+      "title": "WebP画像は黒塗りで隠した文字の情報が画像全体に残ってしまう可能性がある"
+    },
     "2d520fae39d58adcac24": {
       "first_seen": "2026-12-03",
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678",
@@ -2804,11 +2809,6 @@
       "first_seen": "2026-10-23",
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002514",
       "title": "PHP脆弱性、海外では“政府サイトごと停止”も オランダの電子認証やWikipedia関連サービスなどにも影響"
-    },
-    "2fa799fa0f60bbe7535f": {
-      "first_seen": "2026-09-16",
-      "link": "https://gigazine.net/news/20260916-aphantasia-mental-imagery-brain-network",
-      "title": "頭の中で人や物を思い浮かべられない「アファンタジア」の研究が想像力に関する理論に影響を与えている"
     },
     "2fdbe3eedbe791dcd8de": {
       "first_seen": "2026-10-17",
@@ -4395,11 +4395,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003606",
       "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合"
     },
-    "4b78baa7ba0840602612": {
-      "first_seen": "2026-09-16",
-      "link": "https://www.itmedia.co.jp/news/article/2609/15/2000001469",
-      "title": "中国外務省、AI開発「減速論」に反応 「恐怖をあおることや対立、悪性の競争は誰の利益にもならない」"
-    },
     "4b7ad09a2ef1b37ed1ed": {
       "first_seen": "2026-10-17",
       "link": "https://gigazine.net/news/20261017-opening-machiasobi31",
@@ -4525,11 +4520,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2156644.html",
       "title": "イオン、「AEON Pay」ログインやネット通販にパスキー導入"
     },
-    "4d09aa25256aa5181d5b": {
-      "first_seen": "2026-09-16",
-      "link": "https://gigazine.net/news/20260916-living-medication-restored-bone-strength-osteoporosis",
-      "title": "自分の細胞由来の「生きた薬」が骨粗しょう症患者の骨強度を回復させる可能性"
-    },
     "4d0bd3ca3e6827b1a079": {
       "first_seen": "2026-10-29",
       "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002714",
@@ -4584,11 +4574,6 @@
       "first_seen": "2026-10-29",
       "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002691",
       "title": "Microsoft、7?9月期は19％増収 Azureは48％増、AI需要が成長けん引"
-    },
-    "4dd4f771cf58ad8a60e9": {
-      "first_seen": "2026-09-16",
-      "link": "https://www.itmedia.co.jp/news/article/2609/15/2000001506",
-      "title": "メルカリ、ポケカ最新パックの出品禁止に"
     },
     "4dfd2420f3d3cada1fe0": {
       "first_seen": "2026-12-01",
@@ -5889,6 +5874,11 @@
       "first_seen": "2026-10-16",
       "link": "https://www.watch.impress.co.jp/docs/news/2148368.html",
       "title": "“画面レス”のヘルスケアバンド「POLAR Loop」にスポーツ版"
+    },
+    "65761da8afcacd8862b6": {
+      "first_seen": "2026-12-07",
+      "link": "https://gigazine.net/news/20261206-lyra-326m",
+      "title": "1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳"
     },
     "6577e0110d3a4db69650": {
       "first_seen": "2026-12-04",
@@ -8025,6 +8015,11 @@
       "link": "https://gigazine.net/news/20261026-local-wikipedia",
       "title": "徒歩30分圏内の場所に関するWikipedia記事だけをまとめてくれる「Local Wikipedia」"
     },
+    "89e348bf5f580fff3a58": {
+      "first_seen": "2026-12-07",
+      "link": "https://gigazine.net/news/20261206-anything-frontend-art-direction",
+      "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録"
+    },
     "8a324a42fce7ffc03086": {
       "first_seen": "2026-11-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2157772.html",
@@ -8174,6 +8169,11 @@
       "first_seen": "2026-10-31",
       "link": "https://gigazine.net/news/20261030-apple-chip-sellers-impact",
       "title": "AppleはiPhoneをエサにメモリメーカーへ大幅な値引きを強要してきたがAIの登場で価格が高騰して立場が逆転しているとの指摘"
+    },
+    "8cd804527efb1b58b3ff": {
+      "first_seen": "2026-12-07",
+      "link": "https://www.watch.impress.co.jp/docs/news/2156324.html",
+      "title": "電源タップ入れ替え、お手頃ウォーターフロッサー、静音NAS 編集部：臼田【ブラックフライデーほしいもの】"
     },
     "8cee85c435080d3723c9": {
       "first_seen": "2026-10-17",

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T11:07:53+00:00",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T02:51:14+00:00",
   "source_note": "Items are collected directly from public trend pages without model processing.",
   "topics": [
     {
@@ -12,49 +12,49 @@
     },
     {
       "rank": 2,
-      "chinese_topic": "涉案金额超22亿 杨有林被执行死刑...",
-      "platform": "Baidu",
-      "heat": "hot",
-      "source_url": "https://top.baidu.com/board?tab=realtime"
-    },
-    {
-      "rank": 3,
       "chinese_topic": "“茶楼伤人案致9死通报”系伪造 近日，网传简阳茶楼伤人事件伪造警情通报，夸大伤亡人数。官方通报公布真实情况，嫌疑人已被刑拘，请勿传播虚假消息。...",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "chinese_topic": "设为首页",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "chinese_topic": "关于百度",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "chinese_topic": "About Baidu",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "chinese_topic": "使用百度前必读",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "chinese_topic": "意见反馈",
+      "platform": "Baidu",
+      "heat": "hot",
+      "source_url": "https://top.baidu.com/board?tab=realtime"
+    },
+    {
+      "rank": 8,
+      "chinese_topic": "帮助中心",
       "platform": "Baidu",
       "heat": "hot",
       "source_url": "https://top.baidu.com/board?tab=realtime"

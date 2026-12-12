@@ -850,11 +850,6 @@
       "link": "https://gigazine.net/news/20261106-burgerking-guilty-one-pounder",
       "title": "総カロリー1579kcal＆総重量513gで圧倒的ガーリック臭が炸裂する「ギルティ ザ・ワンパウンダー」をバーガーキングで食べてきた"
     },
-    "0c83b2fefe1487ae6110": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261004-cloudflare-quick-tunnels",
-      "title": "localhostを爆速でインターネットへ安全に公開する「Cloudflare Quick Tunnels」、たった1つのコマンドで暗号化された公開URLを作成可能でアカウント・DNSレコード・ポート開放は一切不要"
-    },
     "0c9fb4fada6d92849f98": {
       "first_seen": "2026-11-10",
       "link": "https://gigazine.net/news/20261110-animal-protein-lower-testosterone",
@@ -1089,6 +1084,11 @@
       "first_seen": "2026-11-13",
       "link": "https://www.watch.impress.co.jp/docs/news/2155973.html",
       "title": "野村不動産、物流拠点でコンテナ型データセンター事業に参入"
+    },
+    "11218149f1bb1078ce20": {
+      "first_seen": "2026-12-12",
+      "link": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+      "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解"
     },
     "1138e8d05acd52b1b26b": {
       "first_seen": "2026-10-28",
@@ -1385,11 +1385,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2153151.html",
       "title": "NERV防災に新機能「防災ライブ」 防災・気象情報を年中無休配信"
     },
-    "1734860171d62f06a944": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261003-windows-scroll-bar",
-      "title": "Windowsのスクロールバーには「一瞬でクリックした場所まで移動」などの隠し操作がある、Windows 2000で実装"
-    },
     "174b8a01f2b2fbc7e808": {
       "first_seen": "2026-11-14",
       "link": "https://www.watch.impress.co.jp/docs/news/2156330.html",
@@ -1399,11 +1394,6 @@
       "first_seen": "2026-11-17",
       "link": "https://www.itmedia.co.jp/news/article/2611/16/2000003233",
       "title": "ドコモ「5G SA」今月3度目の障害、約6時間で復旧 原因は同じ「交換機への通信集中」"
-    },
-    "179003da3f7d3f98e431": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145129.html",
-      "title": "ドンキ、トイザらス買収 玩具業界シェアNo.1狙う"
     },
     "17c76fb5d410822ff4ce": {
       "first_seen": "2026-11-16",
@@ -1479,11 +1469,6 @@
       "first_seen": "2026-11-16",
       "link": "https://www.itmedia.co.jp/news/article/2611/16/2000003208",
       "title": "OpenAI、AIエージェントが代わりに支払う「ChatGPT Wallet」 カード番号は渡さず、購入ごとに生体認証"
-    },
-    "18a6dd283acc2f0fe32f": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145347.html",
-      "title": "スガキヤ、ハンバーガーの「ドムドム」をグループ会社化"
     },
     "18dd2cfc808586c22967": {
       "first_seen": "2026-11-28",
@@ -1680,6 +1665,11 @@
       "link": "https://gigazine.net/news/20261207-bill-gates-open-letter-congress-ai",
       "title": "ビル・ゲイツが「AIは前例のないチャンスであり脅威」として議会が取るべき7つの施策を提案"
     },
+    "1de8982dd1d68eb1a264": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-tsuzuri",
+      "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」"
+    },
     "1df15e4f012c1aa20b8c": {
       "first_seen": "2026-10-09",
       "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002161",
@@ -1834,6 +1824,11 @@
       "first_seen": "2026-12-11",
       "link": "https://www.watch.impress.co.jp/docs/news/2163975.html",
       "title": "全国銀行協会、12万人分の情報漏えいの可能性 本人申告・開示など"
+    },
+    "1fcb0ae86606afeaa194": {
+      "first_seen": "2026-12-12",
+      "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える"
     },
     "1fd09590b83c579f183d": {
       "first_seen": "2026-10-17",
@@ -3395,11 +3390,6 @@
       "link": "https://www.watch.impress.co.jp/docs/pa/impress/2151942.html",
       "title": "【from Impress】推しへの愛を手書きで残す SNSで話題の「推し活ライフ手帳」"
     },
-    "38c0771d4fbc0ddd26e3": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261002-google-push-ai-gemini-education-schools",
-      "title": "GoogleのAIが学校教育に浸透する中で子どもの認知機能や成績に悪影響が出ていると保護者や教師の反発が強まる"
-    },
     "38d9ef916f3b04f528a8": {
       "first_seen": "2026-10-08",
       "link": "https://gigazine.net/news/20261007-opentpu",
@@ -3459,11 +3449,6 @@
       "first_seen": "2026-10-17",
       "link": "https://www.watch.impress.co.jp/docs/news/2148815.html",
       "title": "PhotoshopなどアドビアプリがRTX Spark最適化 処理速度は最大2倍に"
-    },
-    "39d4902f92bb49042cd2": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261004-photon-matrix",
-      "title": "レーザービーム式蚊撃ち器の予約受付が開始される"
     },
     "3a3f7dccf3dd16cead6e": {
       "first_seen": "2026-11-26",
@@ -7200,6 +7185,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761",
       "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も"
     },
+    "7c13f7c0aa2c838512dd": {
+      "first_seen": "2026-12-12",
+      "link": "https://www.watch.impress.co.jp/docs/series/itsmo/2163771.html",
+      "title": "【いつモノコト】「Nape Pro」でトラックボールデビュー もう手放せない!"
+    },
     "7c512fa5613d53b1f418": {
       "first_seen": "2026-10-28",
       "link": "https://www.watch.impress.co.jp/docs/news/2149338.html",
@@ -7539,6 +7529,11 @@
       "first_seen": "2026-11-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2154855.html",
       "title": "小田急電鉄、新型80000形の円形窓から眺望を楽しめる4人掛け「展望シート」"
+    },
+    "81effb91acb21faeee7b": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call",
+      "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表"
     },
     "8231c49b34c457595322": {
       "first_seen": "2026-12-11",
@@ -9230,6 +9225,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/21/2000002445",
       "title": "Google Cloud障害で英国が混乱「ATMで引き出せない」「裁判延期」……ロンドン拠点の電源不具合、約8時間にわたり"
     },
+    "9f530c6a3517d92dd6a9": {
+      "first_seen": "2026-12-12",
+      "link": "https://www.watch.impress.co.jp/docs/news/2163217.html",
+      "title": "G-SHOCK新型グラビティマスター、パイロット仕様のナイロンベルト"
+    },
     "9f683cd0526b6bd79367": {
       "first_seen": "2026-10-15",
       "link": "https://gigazine.net/news/20261015-grok-voice-3",
@@ -10075,6 +10075,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2147737.html",
       "title": "富士通、ゴジラ襲来をシミュレーション ゴジラにもなれる【CEATEC 2026】"
     },
+    "ae7dda5421969a8ca88c": {
+      "first_seen": "2026-12-12",
+      "link": "https://www.watch.impress.co.jp/docs/news/2164275.html",
+      "title": "ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査"
+    },
     "aea504e608ab7529bfe9": {
       "first_seen": "2026-10-15",
       "link": "https://www.watch.impress.co.jp/docs/news/2148012.html",
@@ -10319,6 +10324,11 @@
       "first_seen": "2026-11-29",
       "link": "https://gigazine.net/news/20261129-invisivle-tatoo-inks",
       "title": "化学者が消えるタトゥーを考案"
+    },
+    "b20a44a3a9bf5e1eeaed": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-gta6-actor-find-own-character",
+      "title": "GTA6のモーションキャプチャ俳優がゲーム内で自分が誰なのか全く分からずSNSで自分のキャラクターを探す騒動に発展"
     },
     "b22768cf789e87e870eb": {
       "first_seen": "2026-11-21",
@@ -12980,11 +12990,6 @@
       "link": "https://gigazine.net/news/20261012-geiger",
       "title": "無料で自分のPCにインストールされているAIエージェント・ハーネス・MCPサーバー・プラグイン・AI拡張機能をすべてスキャンして列挙してレポートしてくれる「Geiger」"
     },
-    "ddb12b13b8be1f561176": {
-      "first_seen": "2026-10-03",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145246.html",
-      "title": "GPS不要、日本橋の地下で「屋内ナビ」開始 三井不動産"
-    },
     "ddb720720415e3a52861": {
       "first_seen": "2026-11-21",
       "link": "https://www.watch.impress.co.jp/docs/news/2158373.html",
@@ -13424,11 +13429,6 @@
       "first_seen": "2026-10-29",
       "link": "https://gigazine.net/news/20261029-desktop-mate-mori-calliope-dlc",
       "title": "ホロライブの人気VTuber「森カリオペ」がPC画面で動き回って録り下ろしボイスをしゃべる「Desktop Mate」新DLCを使ってみた"
-    },
-    "e39750679aab06a4a154": {
-      "first_seen": "2026-10-03",
-      "link": "https://www.itmedia.co.jp/news/article/2610/03/2000001935",
-      "title": "貧乏な子どもが“稼げる大人”になる条件とは？ 米ハーバード大などがFacebook7000万アカウント超から分析 2022年にNature掲載"
     },
     "e3a2c6f00789ab983290": {
       "first_seen": "2026-11-09",
@@ -14005,11 +14005,6 @@
       "link": "https://gigazine.net/news/20261113-humans-still-evolving-5-signs",
       "title": "人類は今もなお進化し続けている、人類の体に現れている「5つの進化の兆候」とは？"
     },
-    "ee10cfa23676a7d78853": {
-      "first_seen": "2026-10-03",
-      "link": "https://www.itmedia.co.jp/news/article/2610/02/2000001967",
-      "title": "女性のAI活用に「自信の壁」 民間団体が白書公表、専門家「挑戦してみて」"
-    },
     "ee1ee49bc2732f97233d": {
       "first_seen": "2026-11-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2157908.html",
@@ -14409,6 +14404,11 @@
       "first_seen": "2026-11-19",
       "link": "https://gigazine.net/news/20261118-xestrata",
       "title": "無料でIntel・AMD・NVIDIAのGPUを使ってQwen3.8-Flash-Nextをローカルで動かせる「XeStrata」"
+    },
+    "f532b9a814d735150609": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-musically-trained-children-higher-intelligence",
+      "title": "楽器の演奏をしている子どもは認知能力や学業成績が優れている可能性"
     },
     "f533ec3b5235383f65b3": {
       "first_seen": "2026-12-11",

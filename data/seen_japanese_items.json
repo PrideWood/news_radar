@@ -2640,6 +2640,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2154541.html",
       "title": "傑作《黒船屋》が約40年ぶりに東京へ! 約500点で迫る大正ロマンの旗手「竹久夢二」"
     },
+    "2cb4c5517610e11f2a3e": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー"
+    },
     "2cddfedad51be703e76e": {
       "first_seen": "2026-12-11",
       "link": "https://gigazine.net/news/20261211-headline",
@@ -4250,11 +4255,6 @@
       "link": "https://www.watch.impress.co.jp/docs/topic/special/2157222.html",
       "title": "XRグラスの最適解「VITURE Beast」が7万円台に 買うならブラックフライデー[Sponsored]"
     },
-    "48f3afc36255c9696b55": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261003-growing-up-east-germany-cognitive-health",
-      "title": "社会主義の東ドイツで育った高齢者は西ドイツ育ちよりも認知機能が良好との研究結果"
-    },
     "49006daa6e48308f0d3e": {
       "first_seen": "2026-12-10",
       "link": "https://gigazine.net/news/20261210-nasa-roman-space-telescope-first-images",
@@ -4299,11 +4299,6 @@
       "first_seen": "2026-11-14",
       "link": "https://gigazine.net/news/20261113-ethereum-foundation-sword",
       "title": "イーサリアム財団のライセンスを順守しなかった時は剣で自らの命を絶つ「切腹ライセンス」を拒否したことで解雇された従業員が訴訟を提起"
-    },
-    "49ec3c62526bda871ba6": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.itmedia.co.jp/news/article/2610/03/2000001983",
-      "title": "Apple、macOSの「フルディスクアクセス」に追加の制御を導入へ 「AIエージェントの進化でリスクが大幅に増大」"
     },
     "4a3678374b5b64b8a3f0": {
       "first_seen": "2026-10-27",
@@ -6135,11 +6130,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2159536.html",
       "title": "最新Fire TV Stick 4K半額、Echo Time登場 ブラックフライデーはAmazonデバイスが安い"
     },
-    "694fe44c70a2d99a692a": {
-      "first_seen": "2026-10-04",
-      "link": "https://gigazine.net/news/20261002-book-of-shapes",
-      "title": "無料でカスタマイズ可能SVGパターンをいろいろ作成できる「Book of Shapes」"
-    },
     "695c6524f81050f755c9": {
       "first_seen": "2026-11-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2155153.html",
@@ -6249,11 +6239,6 @@
       "first_seen": "2026-10-14",
       "link": "https://gigazine.net/news/20261013-yandex-no-failover",
       "title": "Yandexのデータセンターがウクライナによる攻撃でフェイルオーバーできず多数のサービスがダウン"
-    },
-    "6c8809aca49797ed205a": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145125.html",
-      "title": "Kindleを手元で操作できる「Kindle Click」 明るさ調整・スリープも"
     },
     "6c98e81a57b84d2b626b": {
       "first_seen": "2026-10-28",
@@ -6409,11 +6394,6 @@
       "first_seen": "2026-10-10",
       "link": "https://gigazine.net/news/20261010-hospital-water-bacterial-infections",
       "title": "病院の給水システムが原因で患者40人が細菌に感染"
-    },
-    "6f7c74303b2971716249": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/review/minireview/2144582.html",
-      "title": "「Osmo Pocket 4P」を1カ月持ち歩いた 旅先で“撮る”が習慣に【ミニレビュー】"
     },
     "6f864c900f0d77904951": {
       "first_seen": "2026-11-14",
@@ -7520,6 +7500,11 @@
       "link": "https://gigazine.net/news/20261028-claude-mythos-5-failure",
       "title": "Claude Mythos 5がGitHubに悪意あるコードを送り込み偽アカウントで開発者に圧力をかけた問題の原因をAnthropicが分析"
     },
+    "812cf0a4b8fdd8540e03": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212firefox-on-ios",
+      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明"
+    },
     "819a826295a1c6e4a2c7": {
       "first_seen": "2026-11-12",
       "link": "https://www.itmedia.co.jp/news/article/2611/12/2000003138",
@@ -8374,6 +8359,11 @@
       "first_seen": "2026-10-17",
       "link": "https://gigazine.net/news/20261017-cyberattack-engineer-sentenced",
       "title": "エンジニアが勤務先の管理者アカウントをロックして約1億円相当の身代金を要求したとして有罪判決を受ける"
+    },
+    "9126612adc59af1704bc": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-gpt-6-3-astra",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント"
     },
     "91364f5e5cd7da797c34": {
       "first_seen": "2026-11-10",
@@ -14195,6 +14185,11 @@
       "link": "https://gigazine.net/news/20261106-virtual-reality-lower-presurgery-anxiety",
       "title": "VRを利用することで手術前の子どもたちの不安を減らせるかもしれない"
     },
+    "f1c881768f1121cf1ab3": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた"
+    },
     "f1eae109e9e5fa569d7b": {
       "first_seen": "2026-11-05",
       "link": "https://www.watch.impress.co.jp/docs/news/2153916.html",
@@ -14289,6 +14284,11 @@
       "first_seen": "2026-11-18",
       "link": "https://gigazine.net/news/20261117-project-maya",
       "title": "VRAMが数百GBなくてもGPU1基でGLM-5.3-Flashを動かすことができる「Project Maya」"
+    },
+    "f3c21ec7378b22492c6a": {
+      "first_seen": "2026-12-12",
+      "link": "https://gigazine.net/news/20261212-claude-sabotages",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？"
     },
     "f3d1cf1a35fa0ff69892": {
       "first_seen": "2026-12-03",

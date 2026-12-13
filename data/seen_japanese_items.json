@@ -60,11 +60,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2151961.html",
       "title": "楽天カード、Google Payのタッチ決済に対応 Visa・Mastercard・JCB"
     },
-    "0149a2f3433817cc06f0": {
-      "first_seen": "2026-10-05",
-      "link": "https://gigazine.net/news/20261004-purple-animals",
-      "title": "「紫色の動物」が自然界にほとんどいないのはなぜなのか？"
-    },
     "0155016a46ce6e9a822b": {
       "first_seen": "2026-11-04",
       "link": "https://gigazine.net/news/20261104-healthiest-parts-fruit-vegetables",
@@ -149,6 +144,11 @@
       "first_seen": "2026-11-02",
       "link": "https://gigazine.net/news/20261102-sam-altman-ram-cloud-then-desk",
       "title": "OpenAIのサム・アルトマンCEOはどういう意図で「RAM(メモリ)は個人が抱えるよりもデータセンターで持つ方がいい」と発言したのか？"
+    },
+    "025a6138d42141699106": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026",
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆"
     },
     "02627c114fe91d26e1f0": {
       "first_seen": "2026-12-09",
@@ -3280,6 +3280,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2158432.html",
       "title": "動画配信の「Apple TV」が月額600円に 6カ月間50%OFFキャンペーン"
     },
+    "36f491841c1580d54bb6": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia",
+      "title": "「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果"
+    },
     "36fbd3e81360e09ee945": {
       "first_seen": "2026-10-16",
       "link": "https://gigazine.net/news/20261015-clova-email",
@@ -4969,6 +4974,11 @@
       "first_seen": "2026-10-20",
       "link": "https://www.itmedia.co.jp/news/article/2610/20/2000002410",
       "title": "「My SoftBank」サイト停止中 不正アクセスの試み検知 「My Y!mobile」も"
+    },
+    "5562fd87f86338ba001c": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-stalwart",
+      "title": "無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能"
     },
     "5578ac571810681db069": {
       "first_seen": "2026-10-18",
@@ -6665,6 +6675,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2150714.html",
       "title": "イオン、「そよらひたち野うしく」11月18日開業 茨城県内2店舗目"
     },
+    "73a22a4a4aae846224e7": {
+      "first_seen": "2026-12-13",
+      "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開"
+    },
     "73aee2704f7c668305ef": {
       "first_seen": "2026-11-26",
       "link": "https://www.watch.impress.co.jp/docs/news/2159504.html",
@@ -8240,6 +8255,11 @@
       "link": "https://gigazine.net/news/20261110-unlock-any-car-from-x-brand",
       "title": "車を遠隔解錠できる脆弱性が存在していたことが発覚、トヨタが対象の可能性あり"
     },
+    "8f6c6f05e56293e92bfe": {
+      "first_seen": "2026-12-13",
+      "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2163753.html",
+      "title": "Alexa+を1カ月使った あまり変わらないけれどそれでいい"
+    },
     "8fbd455c3bd3a319bec1": {
       "first_seen": "2026-12-07",
       "link": "https://gigazine.net/news/20261207-google-search-profile-japan",
@@ -8820,11 +8840,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003785",
       "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法 欧州チームが実証"
     },
-    "992ab2f67dd7de9e03fd": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.itmedia.co.jp/news/article/2610/02/2000001977",
-      "title": "赤沢経産相、パワー半導体事業の国内再編「後押しする」 ロームなど統合協議難航受け"
-    },
     "992c9e4ec7af5d7ac277": {
       "first_seen": "2026-11-20",
       "link": "https://www.watch.impress.co.jp/docs/news/2158217.html",
@@ -8844,11 +8859,6 @@
       "first_seen": "2026-11-07",
       "link": "https://www.itmedia.co.jp/news/article/2611/06/2000002967",
       "title": "サイバー攻撃対策で自社通販サイト閉店 ドールのアゾン「個人情報を社内に保管しない」方針へ"
-    },
-    "996673a6e83310ee11e3": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145297.html",
-      "title": "NTT、神経線維の「痛み」信号をチップ上で再現"
     },
     "99738c70240bb6256c3a": {
       "first_seen": "2026-11-24",
@@ -9715,6 +9725,11 @@
       "link": "https://gigazine.net/news/20261113-nvidia-rtx-5080-store-price",
       "title": "「GeForce RTX 5080」がNVIDIAのアメリカ向け公式ストアから一時姿を消す、実売価格は希望小売価格の約2.2倍に"
     },
+    "a838dc692b5dabc60c9a": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy",
+      "title": "パートナーの体臭を好む人は性的な満足度も高い"
+    },
     "a83a7676a424ae8f1500": {
       "first_seen": "2026-11-30",
       "link": "https://gigazine.net/news/20261129-google-pixel-tag",
@@ -10155,11 +10170,6 @@
       "link": "https://gigazine.net/news/20261117-dgx-spark-developer-kit",
       "title": "NVIDIAが小型AIスパコンDGX Sparkを4台つなげてメモリ容量512GBを実現する「DGX Spark Developer Kit」を発表、最大700Bのモデルを実行可能"
     },
-    "afa59f826b50051b67a4": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.itmedia.co.jp/news/article/2610/02/2000001968",
-      "title": "「Androidのマイナンバーカード」提供へ 20日から 物理カードなしでも本人確認など可能に"
-    },
     "afb9088957d4b9d8ba0f": {
       "first_seen": "2026-11-10",
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003060",
@@ -10244,11 +10254,6 @@
       "first_seen": "2026-12-02",
       "link": "https://gigazine.net/news/20261202-crowdgpt",
       "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上"
-    },
-    "b1386f10404943d912ef": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.itmedia.co.jp/news/article/2610/04/2000001987",
-      "title": "個人向けGeminiのモデル選択が厳格化 無料ユーザーが使えるのは「Flash-Lite」のみに"
     },
     "b14a4171aac0775f7a52": {
       "first_seen": "2026-12-03",
@@ -11909,11 +11914,6 @@
       "first_seen": "2026-11-30",
       "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality",
       "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性"
-    },
-    "cbaa900e293a17699a8e": {
-      "first_seen": "2026-10-04",
-      "link": "https://www.watch.impress.co.jp/docs/news/2144233.html",
-      "title": "ミズノ、ゴアテックス搭載フラッグシップ「WAVE PROPHECY LS GTX」新色"
     },
     "cbc5e8d4a2903da15272": {
       "first_seen": "2026-11-10",

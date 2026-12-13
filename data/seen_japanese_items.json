@@ -2050,11 +2050,6 @@
       "link": "https://gigazine.net/news/20261103-ebook-google-apple",
       "title": "GoogleとAppleの電子書籍ストア開設したので90％オフの記念セール実施中！【2026年11月10日(火)まで】"
     },
-    "2374a313ba12b299e6d8": {
-      "first_seen": "2026-10-05",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145266.html",
-      "title": "普通のメガネなのに網膜投影 TDKがレンズに埋め込める透明ミラー"
-    },
     "237ab67a29122a0def67": {
       "first_seen": "2026-10-14",
       "link": "https://www.itmedia.co.jp/news/article/2610/14/2000002240",
@@ -3040,11 +3035,6 @@
       "link": "https://gigazine.net/news/20261117-headline",
       "title": "2026年11月17日のヘッドラインニュース"
     },
-    "335d8e4e933c024abf54": {
-      "first_seen": "2026-10-05",
-      "link": "https://www.watch.impress.co.jp/docs/news/2145346.html",
-      "title": "PORTER、コペンハーゲン発のサイクリングウェアブランドとコラボ"
-    },
     "335e29a3d3ddaf379812": {
       "first_seen": "2026-12-10",
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003912",
@@ -3184,11 +3174,6 @@
       "first_seen": "2026-11-24",
       "link": "https://gigazine.net/news/20261124-inkling-2-mini",
       "title": "Qwen3.8 27Bより高性能なアメリカ製オープンモデル「Inkling 2 Mini」が公開される＆メモリ16GBで実行できる量子化版も登場"
-    },
-    "35d986358a0792a77746": {
-      "first_seen": "2026-10-05",
-      "link": "https://gigazine.net/news/20261004-mobile-stationery-business-card-case",
-      "title": "名刺ケースがボタン1つで自動展開！わずか0.2秒で圧倒的なインパクトと共に名刺を出せる「機動文具 自動変形名刺ケース」レビュー"
     },
     "35dc98799d9424306b1d": {
       "first_seen": "2026-12-08",
@@ -3444,6 +3429,11 @@
       "first_seen": "2026-11-18",
       "link": "https://www.watch.impress.co.jp/docs/news/2157450.html",
       "title": "note、AI学習に続き「AI参照」でも収益還元"
+    },
+    "39ac40740ca1aef38f8b": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-anthropic-thoughts-ai",
+      "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開"
     },
     "39c38cda622c386dc869": {
       "first_seen": "2026-10-08",
@@ -3819,6 +3809,11 @@
       "first_seen": "2026-11-10",
       "link": "https://gigazine.net/news/20261110-llm-judges-identity-resolution",
       "title": "Opusに助けを求めることができるJevならOpusと同等の精度を4分の1のコストで実現可能"
+    },
+    "3f7797d569328d569b1c": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf",
+      "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成"
     },
     "3fa4b55aeb48b3f168e1": {
       "first_seen": "2026-10-30",
@@ -4799,6 +4794,11 @@
       "first_seen": "2026-11-22",
       "link": "https://gigazine.net/news/20261122-anthropic-claude-said-riemann-hypothesis-solved",
       "title": "Anthropicの研究者がAI「Claude」とともに数学の未解決問題「リーマン予想」を証明したと発表、1700万行の証明コードを専門家が検証中"
+    },
+    "52794770e628174ec46d": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-3d-print-titanium-alloy",
+      "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功"
     },
     "52a3949449db929aecdd": {
       "first_seen": "2026-11-19",
@@ -7160,11 +7160,6 @@
       "link": "https://gigazine.net/news/20261211-jensen-huang-pay",
       "title": "NVIDIAのCEOに復帰したジェンスン・フアンの給料が1ドルに"
     },
-    "7bd4e2e695531c86fbde": {
-      "first_seen": "2026-10-05",
-      "link": "https://www.itmedia.co.jp/news/article/2610/04/2000001986",
-      "title": "「OpenAIの文化は壊れている」──安全性報告書を統括した従業員が退社し、寄稿"
-    },
     "7bd96e9dbd38dca9f3e8": {
       "first_seen": "2026-11-13",
       "link": "https://www.itmedia.co.jp/news/article/2611/13/2000003182",
@@ -7219,11 +7214,6 @@
       "first_seen": "2026-10-14",
       "link": "https://gigazine.net/news/20261013-youtuber-built-flock-camera-track-cops",
       "title": "YouTuberがパトカーを追跡する「自動ナンバープレート撮影システム」を自作したら自宅に警官がやって来る事態に発展"
-    },
-    "7cd75b9c88e95a4dc8e9": {
-      "first_seen": "2026-10-05",
-      "link": "https://www.itmedia.co.jp/news/article/2610/03/2000001985",
-      "title": "Amazon、データセンター批判に反論 10億ドル超の地域支援策も発表"
     },
     "7cf3a49e937f672c1d9a": {
       "first_seen": "2026-10-20",
@@ -8370,11 +8360,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677",
       "title": "不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか"
     },
-    "90e43ec7836a4ffde5fd": {
-      "first_seen": "2026-10-05",
-      "link": "https://gigazine.net/news/20261005-cats-and-happiness-link-93-countries",
-      "title": "飼いネコが多い国は「国民の幸福度」が高い傾向にあることが判明"
-    },
     "90e56e96c6c22391f7d5": {
       "first_seen": "2026-10-17",
       "link": "https://gigazine.net/news/20261017-cyberattack-engineer-sentenced",
@@ -9499,6 +9484,11 @@
       "first_seen": "2026-10-07",
       "link": "https://gigazine.net/news/20261007-openai-mathematics",
       "title": "OpenAIが社内AIモデルで722本の未解決問題に関する数学的成果を発表、新たな数学的ブレークスルーへ"
+    },
+    "a432a3f3e299700cde02": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor",
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止"
     },
     "a436cf3002a1618b0c41": {
       "first_seen": "2026-11-26",
@@ -12495,6 +12485,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/09/2000003015",
       "title": "モニターにも値上げの波？ アイオーデータは10月に実施、EIZOも12月以降に メーカー各社に聞いた"
     },
+    "d4f9eb52ac0e5b2c0805": {
+      "first_seen": "2026-12-13",
+      "link": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+      "title": "ANA、会員向けサービスを一時停止 不正アクセスの疑い"
+    },
     "d51131f4f6c8d323aa92": {
       "first_seen": "2026-10-05",
       "link": "https://www.itmedia.co.jp/news/article/2610/05/2000001937",
@@ -14934,6 +14929,11 @@
       "first_seen": "2026-11-19",
       "link": "https://gigazine.net/news/20261119-high-school-job-mid-life-career",
       "title": "「高校時代のバイト経験」が中年期のキャリアに影響を及ぼすことが判明"
+    },
+    "fe9c1ff064917a8fc592": {
+      "first_seen": "2026-12-13",
+      "link": "https://gigazine.net/news/20261213-olo-desktop",
+      "title": "旧世代OS風のGUIなのにAIエージェント対応なLinuxデスクトップ環境「Olo Desktop」"
     },
     "fef43ffda78e509f30f9": {
       "first_seen": "2026-10-22",

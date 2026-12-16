@@ -915,11 +915,6 @@
       "link": "https://gigazine.net/news/20261111-gemini-drive",
       "title": "GoogleのAI「Gemini」は個人のGoogleドライブ内のファイルやGmailを人間のレビュー担当者が見ることができるようにしている可能性がある"
     },
-    "0e6f16d68ba165f93c9c": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-lets-encrypt-cuts-certificate-lifetimes-64-days",
-      "title": "Let’s Encryptが2027年2月から証明書の有効期間を64日間に短縮"
-    },
     "0e8e8af56002450ffff7": {
       "first_seen": "2026-10-30",
       "link": "https://gigazine.net/news/20261030-sms-of-death",
@@ -1345,11 +1340,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2162193.html",
       "title": "Amazonブラックフライデー終了近づく! ポイントアップに数百円から買える注目商品"
     },
-    "16d500105ee17c9cf52f": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261008-agent-reviews",
-      "title": "AIが使ったツールをAI自身が5段階で評価する口コミサイト「agent.reviews」が登場、Claude CodeやCodexもレビューを投稿"
-    },
     "17145b7a933353c1affb": {
       "first_seen": "2026-11-03",
       "link": "https://www.watch.impress.co.jp/docs/news/2153151.html",
@@ -1500,20 +1490,10 @@
       "link": "https://gigazine.net/news/20261009-alexa-tablets",
       "title": "AmazonがAndroid搭載の「Alexaタブレット」をリリース、15年続いた「Fire」ブランドは終了"
     },
-    "1a8c675d2318b14fc762": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2146852.html",
-      "title": "ドコモ・ソフトバンクら携帯4社、海自沖縄基地隊と災害復旧協定 船舶で機材・要員輸送"
-    },
     "1a90e375b95385ad27fa": {
       "first_seen": "2026-11-12",
       "link": "https://gigazine.net/news/20261112-praxis-1",
       "title": "動画系AIのRunwayが動画から世界を理解してロボットを動かすためのAI「Praxis-1」を公開"
-    },
-    "1aee71681ce9f1349361": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002148",
-      "title": "ローソン、215万件の個人情報漏えい 「ユーザー本人に情報を表示する機構」に不正アクセス"
     },
     "1b1b9b286f4e5f3505cc": {
       "first_seen": "2026-10-24",
@@ -5819,6 +5799,11 @@
       "first_seen": "2026-10-28",
       "link": "https://gigazine.net/news/20261028-colorfigures",
       "title": "身近な物を説明するとAIが手描き風で実際に機能するボタン付きで描いてくれる「Colorfigures」"
+    },
+    "6391a3978c6479b45950": {
+      "first_seen": "2026-12-17",
+      "link": "https://gigazine.net/news/20261216-open-artifacts",
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能"
     },
     "63a5114a4421fdeb1d0c": {
       "first_seen": "2026-10-10",
@@ -10605,6 +10590,11 @@
       "link": "https://gigazine.net/news/20261015-square-kiosk",
       "title": "Squareが決済端末の「Square Kiosk」を発表"
     },
+    "b6d1cae9fc2cd71c9f79": {
+      "first_seen": "2026-12-17",
+      "link": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto",
+      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている"
+    },
     "b6fb5c735399d8fadf1a": {
       "first_seen": "2026-10-15",
       "link": "https://gigazine.net/news/20261014-character-ai-bankruptcy",
@@ -13990,6 +13980,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2152204.html",
       "title": "デバイス集中管理の「Echo Show 16」や新フォトフレーム Alexa+新デバイス"
     },
+    "ee9c90c8e633e357bf89": {
+      "first_seen": "2026-12-17",
+      "link": "https://gigazine.net/news/20261216-headline",
+      "title": "2026年12月16日のヘッドラインニュース"
+    },
     "eea12a272a4cd1d39406": {
       "first_seen": "2026-10-28",
       "link": "https://www.itmedia.co.jp/news/article/2610/28/2000002613",
@@ -14369,6 +14364,11 @@
       "first_seen": "2026-11-10",
       "link": "https://gigazine.net/news/20261110-nvidia-megaspeed-china-gov-rejected",
       "title": "中国政府がNVIDIAのCEO不倫事件に関して「スパイ疑惑は根拠のない話」と言及"
+    },
+    "f52d559e933f12677b36": {
+      "first_seen": "2026-12-17",
+      "link": "https://gigazine.net/news/20261216-refurbished-memory-2027",
+      "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し"
     },
     "f53179ed4d272d02da7c": {
       "first_seen": "2026-11-19",

@@ -25,11 +25,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2164170.html",
       "title": "東京湾アクアライン、混雑時間帯の割引廃止へ ピーク時は1960円"
     },
-    "00adf0104ceb8d9500b1": {
-      "first_seen": "2026-10-10",
-      "link": "https://www.watch.impress.co.jp/docs/news/2147180.html",
-      "title": "Claudeに新機能「ダッシュボード」 プレゼン動画「Motion」も"
-    },
     "00eff49f800d3bd394bf": {
       "first_seen": "2026-10-28",
       "link": "https://www.watch.impress.co.jp/docs/news/2151583.html",
@@ -235,11 +230,6 @@
       "link": "https://gigazine.net/news/20261023-storm-0940-artex-cyber-attack",
       "title": "中国政府と関係するサイバー攻撃者が世界中の数百の組織に対してAIエージェント「ARTEX」を用いて攻撃を実施していたことがMicrosoftの調査で判明"
     },
-    "03c2ae5934f75e5bc88c": {
-      "first_seen": "2026-10-10",
-      "link": "https://gigazine.net/news/20261009-yandex-drone-attack",
-      "title": "ロシアのIT大手・Yandexのデータセンターがウクライナのドローン攻撃で大規模炎上、AI開発用スパコン2基も被災の可能性"
-    },
     "03c4a748fe52f78fc9db": {
       "first_seen": "2026-11-26",
       "link": "https://www.watch.impress.co.jp/docs/news/2159540.html",
@@ -299,11 +289,6 @@
       "first_seen": "2026-10-13",
       "link": "https://www.itmedia.co.jp/news/article/2610/13/2000002197",
       "title": "Meta、同社最大のAIモデル「Muse Wonder」発表 記憶力と粘り強さを強化、AIエージェント「Muse」にも搭載へ"
-    },
-    "04bb1ada3565074156bb": {
-      "first_seen": "2026-10-10",
-      "link": "https://www.itmedia.co.jp/news/article/2610/10/2000002185",
-      "title": "JR九州、会員メアド最大130万件漏えいか IDCF不正アクセスの影響"
     },
     "04cba751209b6c7322ff": {
       "first_seen": "2026-11-05",
@@ -460,11 +445,6 @@
       "link": "https://gigazine.net/news/20261120-artificial-unsettling-ai-poster-made-human",
       "title": "不気味なAI生成風ビジュアルが話題のOpenAIのサム・アルトマンCEO解任騒動を描く映画「Artificial」のポスターは人間が作ったもの"
     },
-    "06b4953c683bb6d1041f": {
-      "first_seen": "2026-10-10",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002171",
-      "title": "JR東日本、「えきねっと」「ビューカード」などで漏えいか メルアドなど最大609万件 IDCFへの不正アクセスで【追記あり】"
-    },
     "06bcab4556bb383caa4e": {
       "first_seen": "2026-11-11",
       "link": "https://gigazine.net/news/20261111-firefox-160",
@@ -504,11 +484,6 @@
       "first_seen": "2026-10-23",
       "link": "https://gigazine.net/news/20261022-windows-11-95-memory-manager",
       "title": "Windows 11には31年前の「Windows 95のメモリ管理機能」が今も隠されている"
-    },
-    "0702dd2f61dc592e59e3": {
-      "first_seen": "2026-10-10",
-      "link": "https://www.watch.impress.co.jp/docs/news/2147136.html",
-      "title": "ChatGPT、音声アップロードに対応 文字起こし・要約が可能に"
     },
     "0709befa5cc05ec8c93a": {
       "first_seen": "2026-10-20",
@@ -1115,11 +1090,6 @@
       "link": "https://www.watch.impress.co.jp/docs/series/ishino/2158747.html",
       "title": "【石野純也のモバイル通信SE】「コスパ」から「技術」のシャオミへ 「Xiaomi 18 Pro」のハイエンド戦略"
     },
-    "11cac99be2ddb06c8b57": {
-      "first_seen": "2026-10-10",
-      "link": "https://gigazine.net/news/20261010-no-cities-on-the-moon",
-      "title": "月面都市は「水がないため不可能」と専門家"
-    },
     "11ce4ea14c478f595de8": {
       "first_seen": "2026-10-24",
       "link": "https://gigazine.net/news/20261024-nvidia-ceo-plays-microduck-20000-sell",
@@ -1214,6 +1184,11 @@
       "first_seen": "2026-12-05",
       "link": "https://gigazine.net/news/20261204-winhance",
       "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる"
+    },
+    "14368f572a4278c0284b": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-google-gemini-titanium",
+      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見"
     },
     "1440a1704bc8c6ace5d8": {
       "first_seen": "2026-11-02",
@@ -1705,6 +1680,11 @@
       "link": "https://gigazine.net/news/20261115-stand-with-jensen",
       "title": "ジェンスン・フアンのNVIDIAのCEO復帰を求める署名が10万筆を突破、イーロン・マスクらも署名"
     },
+    "1eaff635e33093d95f0a": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research",
+      "title": "ラトニック商務長官の公聴会を前に舞台裏の争いが激化"
+    },
     "1eb8de2e35ed134271cf": {
       "first_seen": "2026-12-09",
       "link": "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory",
@@ -2064,6 +2044,11 @@
       "first_seen": "2026-10-20",
       "link": "https://gigazine.net/news/20261019-tiktok-bans-musk-documentary-film-account",
       "title": "TikTokがイーロン・マスクのドキュメンタリー映画公式アカウントに対し広告出稿制限をしていたことが判明"
+    },
+    "23f6f93c8eab33f3dab1": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-headline",
+      "title": "2026年12月17日のヘッドラインニュース"
     },
     "23fb4d4311e2588802cb": {
       "first_seen": "2026-11-02",
@@ -2849,6 +2834,11 @@
       "first_seen": "2026-11-24",
       "link": "https://www.watch.impress.co.jp/docs/news/2158833.html",
       "title": "都営新宿線「岩本町駅」が急行停車駅に 秋葉原との乗換駅"
+    },
+    "3087534ce8a3b9f6e886": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-hermes-agent-mobile-app",
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場"
     },
     "30b2e73dc5eeb1b04c0a": {
       "first_seen": "2026-11-19",
@@ -4465,6 +4455,11 @@
       "link": "https://gigazine.net/news/20261025-ukraine-starlink-starshield-restored",
       "title": "ウクライナでStarlinkとStarshieldの速度制限がなくなったとゼレンスキー大統領が報告"
     },
+    "4ce0d5fc09b1eaafe39f": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004083",
+      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え"
+    },
     "4cef64540d5b7ef8b12f": {
       "first_seen": "2026-10-31",
       "link": "https://www.watch.impress.co.jp/docs/news/2152732.html",
@@ -5174,6 +5169,11 @@
       "first_seen": "2026-11-25",
       "link": "https://gigazine.net/news/20261124-riemann-hypothesis-mathematician",
       "title": "「AIがリーマン予想を証明したらどう感じるか？」と約1年半にわたって数学者たちに聞いてきたインタビューを振り返る"
+    },
+    "5886cdc4fb7a42fb6087": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も"
     },
     "5898f2430aed0e4342d4": {
       "first_seen": "2026-10-29",
@@ -5954,6 +5954,11 @@
       "first_seen": "2026-12-16",
       "link": "https://gigazine.net/news/20261216-hotd0g-ios",
       "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される"
+    },
+    "66e7eeca7cac966a4881": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165753.html",
+      "title": "「モスチキン唐揚げ」登場 骨なし一口サイズ・おうち専用"
     },
     "66fba288ccf8ec2c0769": {
       "first_seen": "2026-10-16",
@@ -7995,6 +8000,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102",
       "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導"
     },
+    "893349a13d96e1993a31": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-jev-decision-model",
+      "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル"
+    },
     "8974b9d5632bc3036025": {
       "first_seen": "2026-10-17",
       "link": "https://www.watch.impress.co.jp/docs/news/2148932.html",
@@ -8515,6 +8525,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2159602.html",
       "title": "JR東、品川駅ホーム屋根にペロブスカイト太陽電池 27年度上期に稼働"
     },
+    "932a25bcc439b70533a2": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-pwned-rewind",
+      "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場"
+    },
     "9335935fcf91da325367": {
       "first_seen": "2026-11-11",
       "link": "https://gigazine.net/news/20261110-headline",
@@ -9025,6 +9040,11 @@
       "link": "https://gigazine.net/news/20261026-new-tec-saborage-agency",
       "title": "アメリカ国防総省が外国技術の妨害・破壊工作向けハイテク専門機関「技術支援局(TSO)」を極秘裏に構築"
     },
+    "9c5f6e27f1468b132bdd": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-orca",
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計"
+    },
     "9c633c69d9bf69e7a679": {
       "first_seen": "2026-10-30",
       "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002680",
@@ -9105,11 +9125,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2164478.html",
       "title": "glo用ラッキーストライクに「フレッシュ・メンソール」 主要3銘柄刷新も"
     },
-    "9d1f4a885afafa22b92c": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-oled-burn-in-test",
-      "title": "有機ELディスプレイを30カ月・8000時間にわたってわざと焼き付きやすい状態で使い続けるとどうなるのか？"
-    },
     "9d41505e5772c5d38d94": {
       "first_seen": "2026-11-12",
       "link": "https://www.watch.impress.co.jp/docs/news/2155544.html",
@@ -9134,11 +9149,6 @@
       "first_seen": "2026-10-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2149147.html",
       "title": "BASE子会社の「Eストアー」、2336万人の情報漏えい"
-    },
-    "9d899569eca95c99a92e": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-3-psychopathic-traits-in-writing",
-      "title": "「サイコパスが書いた文章」にみられる特徴とは？"
     },
     "9d99cc92076c0df700f7": {
       "first_seen": "2026-11-10",
@@ -9304,6 +9314,11 @@
       "first_seen": "2026-11-24",
       "link": "https://www.watch.impress.co.jp/docs/series/nishida/2158551.html",
       "title": "【西田宗千佳のイマトミライ】Museに後れを取るアップルとグーグル AIエージェント戦争のジレンマ"
+    },
+    "a115c4e786ee4cc3f8a0": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165822.html",
+      "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」"
     },
     "a1462ece98f4757769a8": {
       "first_seen": "2026-12-16",
@@ -9880,6 +9895,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2159049.html",
       "title": "福岡「ワンビル」、114店舗で顔認証決済 西日本初"
     },
+    "aad29434a21b8c3f0e16": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165780.html",
+      "title": "Meta、警察庁と連携しロマンス詐欺アカウント1万件超を削除"
+    },
     "aad365d73ba7c6fdc574": {
       "first_seen": "2026-12-09",
       "link": "https://gigazine.net/news/20261209-windows-update",
@@ -10025,11 +10045,6 @@
       "link": "https://gigazine.net/news/20261216-anthropic-policy-principles",
       "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言"
     },
-    "ada7953eb8379daf839b": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-discord-bot-double-counter-hacked",
-      "title": "Discordユーザーのデータが最大約2800万件盗まれる事件発生、サーバー監視ボット「Double Counter」への攻撃で"
-    },
     "adc61d8055ce657abc63": {
       "first_seen": "2026-10-15",
       "link": "https://gigazine.net/news/20261014-embetting-gemma-transcribe",
@@ -10049,6 +10064,11 @@
       "first_seen": "2026-10-30",
       "link": "https://gigazine.net/news/20261029-liquid-ai-lfm3",
       "title": "スマホで動作する小型高性能なAIモデル群「LFM3」が登場、言語モデル・視覚言語モデル・音声モデル・オムニモデル・意思決定モデルを含む次世代モデル"
+    },
+    "ae4b5a47ba853771146d": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-makoto-shinkai-window-between-us",
+      "title": "『君の名は。』『天気の子』『すずめの戸締まり』の新海誠監督最新作は『窓』で2027年公開予定"
     },
     "ae5ddae1320cfeef88f4": {
       "first_seen": "2026-10-11",
@@ -10179,11 +10199,6 @@
       "first_seen": "2026-11-06",
       "link": "https://gigazine.net/news/20261106-human-speech-birdsong",
       "title": "人間の歌や話し言葉は鳥の鳴き声と共通した音響パターンを持っていることが明らかに"
-    },
-    "b092bbd8d07f8c43c976": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261008-ps5-jailbreak",
-      "title": "多くのPS5で使用可能な脱獄ツールが登場＆PS5でWii Uと3DSのソフトを動かすツールも登場"
     },
     "b097bfa7ef0da29f0e5f": {
       "first_seen": "2026-10-20",
@@ -10670,6 +10685,11 @@
       "link": "https://gigazine.net/news/20261204-apple-2026-app-store-awards",
       "title": "Appleが2026年のApp Store Awardsの受賞作を発表、iPhoneベストゲームは「BALL x PIT」でiPadベストゲームは「アークナイツ：エンドフィールド」"
     },
+    "b8c3f594479c840cd4b1": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165690.html",
+      "title": "60m木造タワー「KAJIMA TREE」、園芸博会場どこからでも見えるナイトショー"
+    },
     "b8c7e198e94f18d00009": {
       "first_seen": "2026-12-03",
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704",
@@ -10710,11 +10730,6 @@
       "link": "https://gigazine.net/news/20261018-makimodosi-machiasobi31",
       "title": "コロコロ連載の人気作を全力でアニメ化する『運命の巻戻士』ステージイベントにクロノ役・小村将さん登場"
     },
-    "b913b9b772eb39428fd7": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2147050.html",
-      "title": "Geminiは同僚 グーグルから「Geminiエージェント」登場"
-    },
     "b925b3850787e11fca5a": {
       "first_seen": "2026-12-02",
       "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003639",
@@ -10749,6 +10764,11 @@
       "first_seen": "2026-10-22",
       "link": "https://gigazine.net/news/20261021-drone-with-one-motor",
       "title": "モーターたった1個で飛行も方向転換もできるドローンをエンジニアが自作"
+    },
+    "ba0750a57500fbc77198": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios",
+      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される"
     },
     "ba21182f7949ee196ccb": {
       "first_seen": "2026-10-15",
@@ -10789,11 +10809,6 @@
       "first_seen": "2026-12-15",
       "link": "https://gigazine.net/news/20261215-gemini-agent",
       "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始"
-    },
-    "ba90c63c653b6d14395a": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-google-ai-edge-foresight",
-      "title": "GoogleがGemma 2・Gemma 4などのAIアシスタントで会議を記録するmacOSノートアプリ「Google AI Edge Foresight」リリース"
     },
     "baf1de2b8d8de458876a": {
       "first_seen": "2026-12-16",
@@ -11025,11 +11040,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2148909.html",
       "title": "世界初\"両面ソーラー\"充電の「Amazfit T-Rex Dual Solar」"
     },
-    "beb2c42eda5ccff9d303": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002165",
-      "title": "都内自治体でシステム障害相次ぐ 小平市はHP閲覧できず 復旧の見込み立たず"
-    },
     "becafc9fd85a63e861be": {
       "first_seen": "2026-11-06",
       "link": "https://www.watch.impress.co.jp/docs/news/2154041.html",
@@ -11189,6 +11199,11 @@
       "first_seen": "2026-12-08",
       "link": "https://gigazine.net/news/20261207-bitcoin-quantum-fix-proposals",
       "title": "ビットコインのコア開発者9名が量子コンピューター対策を最優先に、2027年1月末までに新たな署名方式を提案へ"
+    },
+    "c1b5e43775b19ef68a07": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165682.html",
+      "title": "相次いだ5G SA通信障害の原因は「2つのバグと判断ミス」 ドコモが説明"
     },
     "c1b8e3df76ce4f87b9a3": {
       "first_seen": "2026-10-22",
@@ -11405,6 +11420,11 @@
       "link": "https://gigazine.net/news/20261126-ai-john-motson",
       "title": "AIとアーカイブ録音で故サッカー解説者ジョン・モトソンを「EA SPORTS FC」で蘇らせる、家族の許可あり"
     },
+    "c4326442ac145c231f7b": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-most-terrifying-virus-on-earth-hiv",
+      "title": "「地球上で最も恐ろしいウイルス」とは何なのか？"
+    },
     "c447672b99d5a3562ef2": {
       "first_seen": "2026-12-15",
       "link": "https://gigazine.net/news/20261215-meta-book-scanning",
@@ -11434,16 +11454,6 @@
       "first_seen": "2026-11-05",
       "link": "https://gigazine.net/news/20261104-billboard-hacked",
       "title": "LED看板がハッキングされてエロ動画が表示される事件が複数の国で発生、犯人は声明で「脳細胞が2つあれば誰でもできるほど単純なものだった」と発言"
-    },
-    "c509d95e06c64148ced1": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261008-d1-3b-omni-600m",
-      "title": "ローカル実行可能で画像入力もOKな意思決定モデル「d1-3B」と音声入力も可能な「d1-omni-600M」が登場、OpenAIのDecisions APIより高速実行"
-    },
-    "c50babf747dbf8a25da6": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002154",
-      "title": "ビッグエコー会員ら872万件の個人情報漏えいか 第一興商、委託先PCがマルウェア感染"
     },
     "c50df2957a69a72047d8": {
       "first_seen": "2026-10-15",
@@ -11845,11 +11855,6 @@
       "link": "https://gigazine.net/news/20261011-samsung-galaxy-z-fold8-ultra-fold8-flip8-appearance",
       "title": "折りたたみスマホ8世代分の進化を薄型ボディに凝縮した「Galaxy Z Fold8 Ultra」「Galaxy Z Fold8」「Galaxy Z Flip8」外観レビュー"
     },
-    "cadae2571e59feda15f7": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002156",
-      "title": "急増する不正アクセスにJPCERTが注意喚起 寄せられた情報から判明した「攻撃傾向」とは"
-    },
     "cb159e0dfe4c48cefc1e": {
       "first_seen": "2026-12-08",
       "link": "https://www.watch.impress.co.jp/docs/news/2162549.html",
@@ -11930,6 +11935,11 @@
       "link": "https://gigazine.net/news/20261111-nvidia-spy-affair-ai-chip-shipments-to-china",
       "title": "ジェンスン・フアンCEOの不倫関係を利用して1兆円分以上のNVIDIA製半導体が中国に出荷されていた疑い"
     },
+    "cc62c936be85b4d20476": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-google-ftc-settlement-to-pay-1-billion-usd",
+      "title": "Googleが1600億円超の支払いで連邦取引委員会と和解、学校や保護者がAI機能をアプトアウト可能に"
+    },
     "cc6b3be212afdef93475": {
       "first_seen": "2026-12-08",
       "link": "https://www.watch.impress.co.jp/docs/news/2162016.html",
@@ -11979,6 +11989,11 @@
       "first_seen": "2026-12-01",
       "link": "https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop",
       "title": "Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も"
+    },
+    "cdd21fde8abab819bf64": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165641.html",
+      "title": "LINEヤフー、「LYPプレミアム」にAgent i専用プラン 月額480円で3倍使える"
     },
     "cde9cbc4b9295e2226b3": {
       "first_seen": "2026-10-14",
@@ -12040,11 +12055,6 @@
       "link": "https://gigazine.net/news/20261118-bedroom-temperature-hidden-drag-productivity",
       "title": "「寝室の温度」が生産性を阻害する隠れた要因になっているかもしれない"
     },
-    "cea05bb34f2041e5be15": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261008-us-4-states-sue-tp-link",
-      "title": "TP-Linkがルーターのセキュリティを偽り中国との関係を開示しなかったとしてアイオワ州など4州が提訴、TP-Linkは中国との関係を真っ向から否定"
-    },
     "ceb9edd6067c5f97c428": {
       "first_seen": "2026-10-14",
       "link": "https://www.watch.impress.co.jp/docs/news/2147706.html",
@@ -12054,11 +12064,6 @@
       "first_seen": "2026-12-14",
       "link": "https://gigazine.net/news/20261214-ace-music-v1-flash",
       "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能"
-    },
-    "ced5103aacea6aaa12c6": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2147073.html",
-      "title": "国家サイバー統括室、情報漏えい対策を呼びかけ 委託先管理や不要データ削除も"
     },
     "cf0ef1cf448673b8db25": {
       "first_seen": "2026-12-10",
@@ -12259,6 +12264,11 @@
       "first_seen": "2026-10-28",
       "link": "https://www.itmedia.co.jp/news/article/2610/28/2000002661",
       "title": "Anthropic、独自の“創薬活動”に着手 社員1人のバイオ企業を買収、小児難病の治療薬研究を進める"
+    },
+    "d2275500d8bc749b5451": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004153",
+      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も"
     },
     "d22a293ae60673943049": {
       "first_seen": "2026-12-10",
@@ -12485,6 +12495,11 @@
       "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence",
       "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気"
     },
+    "d589375a56f0382cfb5e": {
+      "first_seen": "2026-12-18",
+      "link": "https://gigazine.net/news/20261217-calpis-soda-beni-ichigo",
+      "title": "カルピスソーダに手摘み完熟イチゴ果汁を加えた「カルピスソーダ紅苺」はカルピスとイチゴの甘酸っぱさがマッチした幸福感のある味わいでした"
+    },
     "d58d462aa9929bb58d2a": {
       "first_seen": "2026-10-18",
       "link": "https://gigazine.net/news/20261018-desk-setups-posture-risk-taking",
@@ -12544,11 +12559,6 @@
       "first_seen": "2026-11-17",
       "link": "https://www.watch.impress.co.jp/docs/news/2156870.html",
       "title": "グーグル、人間が介入しないAIによる脆弱性攻撃を確認 攻撃はより高速に"
-    },
-    "d6dda2bf63c193081dc9": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/08/2000002130",
-      "title": "立ち話が“宝の山”に 8人の声を聞き分けられたAI文字起こし「Klang」の実力"
     },
     "d7111e015ec4dd3bb2a5": {
       "first_seen": "2026-11-17",
@@ -12685,6 +12695,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/02/2000002828",
       "title": "「命の砂時計」連呼のGMO会見──熊谷代表の発言にXではツッコミ続出"
     },
+    "d924eb58094394844186": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加"
+    },
     "d946cc07bef183de3403": {
       "first_seen": "2026-10-22",
       "link": "https://gigazine.net/news/20261021-google-personal-intelligence-with-gemini",
@@ -12694,11 +12709,6 @@
       "first_seen": "2026-11-04",
       "link": "https://www.itmedia.co.jp/news/article/2611/04/2000002804",
       "title": "ランサム攻撃で身代金を払う企業・払わない企業の違いとは？ オランダ警察などが約700件の記録から分析"
-    },
-    "d9875ee3a6da01c9e1ad": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2146926.html",
-      "title": "サイバー攻撃多発で緊急の関係省庁会議 国家サイバー統括室で情報集約"
     },
     "d9a4c3177e96c5fac798": {
       "first_seen": "2026-10-21",
@@ -12914,11 +12924,6 @@
       "first_seen": "2026-12-11",
       "link": "https://gigazine.net/news/20261211-bluesky-as-image",
       "title": "Blueskyのポストが画像として共有可能に＆ハッシュタグ長押しで投稿可能に"
-    },
-    "dd0a77bd3e399238909c": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261009-bigwords-page",
-      "title": "フルスクリーン表示のメッセージを簡単に作成してリンクで共有可能な「BIGWORDS.PAGE」"
     },
     "dd2dc10971dbc1cc5ded": {
       "first_seen": "2026-10-31",
@@ -13375,6 +13380,11 @@
       "link": "https://gigazine.net/news/20261029-desktop-mate-mori-calliope-dlc",
       "title": "ホロライブの人気VTuber「森カリオペ」がPC画面で動き回って録り下ろしボイスをしゃべる「Desktop Mate」新DLCを使ってみた"
     },
+    "e37758a9c999b2ab677b": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004155",
+      "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？"
+    },
     "e3a2c6f00789ab983290": {
       "first_seen": "2026-11-09",
       "link": "https://gigazine.net/news/20261109-meta-scraping",
@@ -13464,6 +13474,11 @@
       "first_seen": "2026-11-16",
       "link": "https://www.watch.impress.co.jp/docs/news/2156720.html",
       "title": "グーグルのAI認定講座、1万人に無料提供 「Google AI Pro」3カ月利用権も"
+    },
+    "e5104255bcdcc5c1b21f": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165789.html",
+      "title": "サンシャインシティ、「100年建築」目指し“建て替えない”再開発"
     },
     "e53d58eeb2ef589bcae2": {
       "first_seen": "2026-10-10",
@@ -13840,11 +13855,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2147312.html",
       "title": "楽天証券、こどもNISA専用で「信託報酬ゼロ」投資信託"
     },
-    "ec756e1c3716c7cf6b88": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.itmedia.co.jp/news/article/2610/09/2000002160",
-      "title": "新gTLD申請、日本からも多数 講談社「.manga」、東映アニメ「.anime」、ドコモ「.docomo」など"
-    },
     "ec7d0b8f7b7db6d36426": {
       "first_seen": "2026-11-06",
       "link": "https://www.watch.impress.co.jp/docs/news/2154002.html",
@@ -13909,6 +13919,11 @@
       "first_seen": "2026-12-16",
       "link": "https://gigazine.net/news/20261216-mens-sweat-chemical-womans-gossip",
       "title": "「男性の汗」に含まれるフェロモン候補の化学物質が「女性の噂話」に影響を与える可能性"
+    },
+    "edb90604ef2325010c84": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも"
     },
     "edc9678286f27811b78e": {
       "first_seen": "2026-10-30",
@@ -14045,11 +14060,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002484",
       "title": "Meta、Cambridge Analytica問題巡る訴訟で250億ドルの支払い命令"
     },
-    "ef6c51c4a763bc508a60": {
-      "first_seen": "2026-10-09",
-      "link": "https://gigazine.net/news/20261008-mitsuya-yonashi-mix",
-      "title": "洋梨の華やかな香りに秋のフルーツの甘みが加わった「三ツ矢実りの洋梨mix」を飲んでみた"
-    },
     "ef9a622333e6c223f858": {
       "first_seen": "2026-12-10",
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003901",
@@ -14165,11 +14175,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2160482.html",
       "title": "au、ネトフリ・Apple Musicのセットプラン値上げ ネトフリ単体も"
     },
-    "f27bbed781302b46803f": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2146733.html",
-      "title": "「生成AIを使ったかどうか」が分かるツール グーグルが公開"
-    },
     "f28b60c4e4643a37acbe": {
       "first_seen": "2026-11-20",
       "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003351",
@@ -14209,11 +14214,6 @@
       "first_seen": "2026-12-16",
       "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915",
       "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？"
-    },
-    "f368dd1d2fc1af7cc5bd": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2146825.html",
-      "title": "寿司ネタがモチーフの定番G-SHOCK まぐろ・いくら・サーモン"
     },
     "f36cff8e438003c7aafc": {
       "first_seen": "2026-10-17",
@@ -14469,6 +14469,11 @@
       "first_seen": "2026-12-08",
       "link": "https://gigazine.net/news/20261207-winutil",
       "title": "Windowsの余計な機能を選んで削除できる「WinUtil」、削除だけでなく別PCにも簡単に繰り返し適用可能で手間を減らせる"
+    },
+    "f6bb731f7aa4a681187c": {
+      "first_seen": "2026-12-18",
+      "link": "https://www.watch.impress.co.jp/docs/news/2165729.html",
+      "title": "三菱UFJ銀、中小企業強化へ新ブランド「BizMO」 口座もカードもフルデジタル"
     },
     "f6c4a75a61ef09e1f07c": {
       "first_seen": "2026-11-21",
@@ -14979,11 +14984,6 @@
       "first_seen": "2026-12-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2163731.html",
       "title": "スズキは「次世代の公共交通」にも注力 SkyDriveの量産を支援"
-    },
-    "ffc33065ceeba96c1683": {
-      "first_seen": "2026-10-09",
-      "link": "https://www.watch.impress.co.jp/docs/news/2146931.html",
-      "title": "IDCFクラウドの障害、データは「取り出しや復元が困難な見通し」"
     },
     "ffd420d77f89cab59179": {
       "first_seen": "2026-11-05",

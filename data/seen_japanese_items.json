@@ -20,6 +20,11 @@
       "link": "https://gigazine.net/news/20261221-omp",
       "title": "無料でオープンソースのAIコーディングエージェント「omp」、IDE相当のコード解析・デバッグ機能を内蔵しWSL不要のWindowsネイティブで動作"
     },
+    "006a080a71ba5fd4e676": {
+      "first_seen": "2026-12-27",
+      "link": "https://gigazine.net/news/20261226-pomerado",
+      "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」"
+    },
     "006f19b8f1c9f80790ad": {
       "first_seen": "2026-10-28",
       "link": "https://gigazine.net/news/20261028-israeli-company-targeted-starlink-users",
@@ -2155,11 +2160,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2168154.html",
       "title": "KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン”"
     },
-    "2576d340fd96c6c8cc01": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149442.html",
-      "title": "AIが若手の採用を減らし、ボトルネックは「人間の注意」に アンソロピックで起きた変化"
-    },
     "257732c4475d726947ca": {
       "first_seen": "2026-12-22",
       "link": "https://www.watch.impress.co.jp/docs/news/2166824.html",
@@ -2334,11 +2334,6 @@
       "first_seen": "2026-11-11",
       "link": "https://www.watch.impress.co.jp/docs/news/2155291.html",
       "title": "タカラトミー、合併以来初のロゴ刷新 海外も「TAKARATOMY」ブランドに統一"
-    },
-    "288dfab3342f858ced41": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.itmedia.co.jp/news/article/2610/20/2000002413",
-      "title": "メドレー、不正アクセスで停止中のサービスを作り直して再開へ 従来システムは再稼働させず"
     },
     "28bd768f9187106271fb": {
       "first_seen": "2026-12-16",
@@ -2594,11 +2589,6 @@
       "first_seen": "2026-11-17",
       "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003257",
       "title": "モリサワや「mineo」など会員情報漏えい マーケツール「KARTE」不正アクセス、外部サービス連携用シークレットキーなども"
-    },
-    "2d040305dc13fca23c0e": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149565.html",
-      "title": "楽天ドローン、マンション修繕の業者選びを支援 外壁調査から見積もりまで"
     },
     "2d165396b4ac5574e07e": {
       "first_seen": "2026-11-30",
@@ -3694,6 +3684,11 @@
       "first_seen": "2026-12-19",
       "link": "https://gigazine.net/news/20261219-anime-2027winter",
       "title": "2027年冬開始の新作アニメ一覧"
+    },
+    "3f16735a9365c54b425e": {
+      "first_seen": "2026-12-27",
+      "link": "https://gigazine.net/news/20261226-rare-lego-piece",
+      "title": "貨物船から約500万個のレゴが海に流出した事故から29年を経て超レアパーツが海岸で発見される"
     },
     "3f2395fe814e48f6ea63": {
       "first_seen": "2026-10-30",
@@ -10494,6 +10489,11 @@
       "first_seen": "2026-11-03",
       "link": "https://gigazine.net/news/20261102-nanochat-jp",
       "title": "nanochatの日本語版フォーク「nanochat-jp」、トークナイザ学習・事前学習・SFT・RL・評価・推論を単一リポジトリで完結させ、SentencePiece Unigram トークナイザ・日本語コーパスと日本語 SFT/RL データ・日本語ベンチマーク（CORE / ChatCORE）・HuggingFace形式への変換器あり"
+    },
+    "b5231239a103baf86033": {
+      "first_seen": "2026-12-27",
+      "link": "https://gigazine.net/news/20261227-access",
+      "title": "ついに始まったGIGAZINE冬のプレゼント企画への応募ドシドシお待ちしています！2026年度11月分のGIGAZINEのアクセス解析結果はこんな感じ"
     },
     "b537bfd0a1641fff9e91": {
       "first_seen": "2026-11-25",

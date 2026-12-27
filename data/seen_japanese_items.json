@@ -1470,6 +1470,11 @@
       "link": "https://gigazine.net/news/20261124-openai-perplexity",
       "title": "OpenAIがAIの進化を測る内部指標「パープレキシティ」を公開、2027年の技術革新ラッシュを見据え開発制限を提唱"
     },
+    "1994014a412dd9d3d2e3": {
+      "first_seen": "2026-12-28",
+      "link": "https://gigazine.net/news/20261227-cli-printing-press",
+      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」"
+    },
     "19abcc5a90ec5ae4c9b1": {
       "first_seen": "2026-11-11",
       "link": "https://www.itmedia.co.jp/news/article/2611/11/2000003105",
@@ -4130,6 +4135,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2165301.html",
       "title": "電車の遅延・運休がLINEでわかる 「Yahoo!路線情報」LINEミニアプリに"
     },
+    "4798471cafc2f46bd1b4": {
+      "first_seen": "2026-12-28",
+      "link": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e",
+      "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始"
+    },
     "479d27568536047c54a7": {
       "first_seen": "2026-12-23",
       "link": "https://gigazine.net/news/20261223-workplace-bully-employees-targets",
@@ -6350,11 +6360,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/13/2000003161",
       "title": "Microsoft 365で大規模障害 「Outlook」でメールにアクセスできず、「Teams」など複数サービスに影響"
     },
-    "6f426e0c3907e98eeef4": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.itmedia.co.jp/news/article/2610/20/2000002409",
-      "title": "メール配信のユミルリンクに不正アクセス メアドなど約900万件漏えいか"
-    },
     "6f53947125f0ca827062": {
       "first_seen": "2026-12-22",
       "link": "https://gigazine.net/news/20261222-gigazine-user-insurance",
@@ -6440,11 +6445,6 @@
       "link": "https://gigazine.net/news/20261127-nvidia-adobe-pirate",
       "title": "NVIDIAが海賊版書籍を配布しAdobeと共有したと著者らが主張"
     },
-    "707db6f367159836e051": {
-      "first_seen": "2026-10-20",
-      "link": "https://gigazine.net/news/20261020-psa-graded-trading-cards-stolen-delivery-truck",
-      "title": "貴重なトレーディングカードを鑑定する「PSA」の鑑定済みカード配送車両を狙った盗難事件が発生"
-    },
     "7086626967e12fb0bf3e": {
       "first_seen": "2026-11-28",
       "link": "https://www.watch.impress.co.jp/docs/news/2160081.html",
@@ -6479,6 +6479,11 @@
       "first_seen": "2026-10-30",
       "link": "https://www.watch.impress.co.jp/docs/news/2152397.html",
       "title": "スマートグラス「Even G2」にべっ甲柄の新色+AI強化 CMは本田圭佑"
+    },
+    "70c595507855229617b4": {
+      "first_seen": "2026-12-28",
+      "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test",
+      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの"
     },
     "70cf035de4f19521189f": {
       "first_seen": "2026-12-08",
@@ -6829,11 +6834,6 @@
       "first_seen": "2026-12-22",
       "link": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6",
       "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場"
-    },
-    "760bdaa96c0c2f2cb727": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.itmedia.co.jp/news/article/2610/19/2000002391",
-      "title": "「ふるさとチョイス」不正アクセスの疑いでサービス停止"
     },
     "760c83049972d0ac8dc9": {
       "first_seen": "2026-10-28",
@@ -7219,11 +7219,6 @@
       "first_seen": "2026-10-22",
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002483",
       "title": "高市総理「大至急、PHPパッチ適用を」Xで異例の要請 エンジニアは評価「経営層に伝わる」"
-    },
-    "7cf3a49e937f672c1d9a": {
-      "first_seen": "2026-10-20",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149413.html",
-      "title": "JR東日本のコード決済「テッペイ」スタート 2万円超え決済などSuica拡張"
     },
     "7cf60d3642da92fa315f": {
       "first_seen": "2026-11-20",
@@ -11164,6 +11159,11 @@
       "first_seen": "2026-11-02",
       "link": "https://gigazine.net/news/20261102-lenovo-fingerprint-usb-not-encrypted",
       "title": "指紋認証＆暗号化対応のUSBメモリを分解したら中身は暗号化されていない普通のSDカードだったことが判明"
+    },
+    "c167657c90362f654491": {
+      "first_seen": "2026-12-28",
+      "link": "https://gigazine.net/news/20261227-sculta",
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン"
     },
     "c16fd168c5b4e46af303": {
       "first_seen": "2026-11-01",

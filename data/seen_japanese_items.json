@@ -290,6 +290,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2161981.html",
       "title": "Meta、ラベルのないAIコンテンツをおすすめ非表示に"
     },
+    "04c6b4c9691677b959af": {
+      "first_seen": "2026-12-31",
+      "link": "https://gigazine.net/news/20261230-ebook-store",
+      "title": "AmazonのKindleストア・Apple Books・Google Playブックスで電子書籍を販売するための手順をまとめてみた、どのストアのUI・UXが優れているのか？"
+    },
     "04cba751209b6c7322ff": {
       "first_seen": "2026-11-05",
       "link": "https://www.watch.impress.co.jp/docs/news/2153411.html",
@@ -494,6 +499,11 @@
       "first_seen": "2026-12-14",
       "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003993",
       "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった 「パスワード平文流出」の原因公表"
+    },
+    "0878415471b6a66cdcaa": {
+      "first_seen": "2026-12-31",
+      "link": "https://gigazine.net/news/20261230-google-gemini-attack",
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出"
     },
     "08a2aa176565d152107e": {
       "first_seen": "2026-12-25",
@@ -10785,6 +10795,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2157226.html",
       "title": "サムスン、約41gのGemini搭載スマートグラス 米韓で395ドルから"
     },
+    "b9d4d01308d98c1a4c37": {
+      "first_seen": "2026-12-31",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004476",
+      "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」 横浜⇔岡山の往復で実感した自宅充電の価値"
+    },
     "b9e10c2aa4a4333c0ae7": {
       "first_seen": "2026-12-01",
       "link": "https://www.watch.impress.co.jp/docs/news/2160900.html",
@@ -12610,6 +12625,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2165960.html",
       "title": "年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起"
     },
+    "d84ea902ddab6f870be7": {
+      "first_seen": "2026-12-31",
+      "link": "https://gigazine.net/news/20261230-spacex-lunarlink",
+      "title": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画"
+    },
     "d85439a025e5d7a4ddee": {
       "first_seen": "2026-11-05",
       "link": "https://www.watch.impress.co.jp/docs/news/2153626.html",
@@ -12805,11 +12825,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2150808.html",
       "title": "ドコモ、8980円の「スマートウォッチ03」"
     },
-    "db6ad327d9f7dc6a4fce": {
-      "first_seen": "2026-10-21",
-      "link": "https://gigazine.net/news/20261021-openai-cobol-fortran-visual-basic",
-      "title": "GPT-6シリーズは「COBOL」「Fortran」「Visual Basic」といった学習データの少ない言語も得意"
-    },
     "db7542200ac5d182a894": {
       "first_seen": "2026-11-10",
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000002975",
@@ -12824,11 +12839,6 @@
       "first_seen": "2026-11-06",
       "link": "https://gigazine.net/news/20261106-claude-code-mail-address",
       "title": "Claude Codeがユーザーのメールアドレスを外部サイトに勝手に送信する問題が発覚、約4カ月前から報告されていたことも判明"
-    },
-    "dbc0d0f6365f4467192c": {
-      "first_seen": "2026-10-21",
-      "link": "https://gigazine.net/news/20261020-four-european-operators-joint-bid-for-mobile-satellite-services-spectrum",
-      "title": "ヨーロッパの通信事業者4社が移動衛星サービス向け周波数帯割り当てを巡り共同入札を検討"
     },
     "dbc0ea61de89b3c4a5ae": {
       "first_seen": "2026-11-16",
@@ -12950,11 +12960,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275",
       "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで"
     },
-    "de3979efcfb660ad4002": {
-      "first_seen": "2026-10-21",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149866.html",
-      "title": "岩井コスモ証券、不正アクセスで意図せぬ売買注文 対策は完了"
-    },
     "de550ae494946878aee2": {
       "first_seen": "2026-11-18",
       "link": "https://gigazine.net/news/20261117-stringman-cable-robot",
@@ -12974,11 +12979,6 @@
       "first_seen": "2026-11-10",
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003052",
       "title": "アクセスキー直書き→委託先がテスト用イメージをネット公開 「ラフールサーベイ」約2.4万人の情報漏えい"
-    },
-    "de814942c6230d09bf85": {
-      "first_seen": "2026-10-21",
-      "link": "https://gigazine.net/news/20261020-acecook-mara-kurozu-tantanmen",
-      "title": "練りゴマベースのスープに花椒のしびれや黒酢のさっぱりした酸味が効いた「タテ型 飲み干す一杯 麻辣担担麺／黒酢担担麺」を食べてみた"
     },
     "de856026d17a1d1a9fb7": {
       "first_seen": "2026-12-19",
@@ -13105,11 +13105,6 @@
       "link": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai",
       "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較"
     },
-    "e06dac72883875ef0a2b": {
-      "first_seen": "2026-10-21",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149624.html",
-      "title": "ユナイテッドアローズ、人型ロボット用のオリジナルウェア ジャケットなど4アイテム"
-    },
     "e06ddabaa9636aefd98b": {
       "first_seen": "2026-12-14",
       "link": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis",
@@ -13224,6 +13219,11 @@
       "first_seen": "2026-10-30",
       "link": "https://www.watch.impress.co.jp/docs/news/2152578.html",
       "title": "dバリューパスに新特典 Uber割引やLUUPのクーポンなど"
+    },
+    "e21ea1475945c1de0196": {
+      "first_seen": "2026-12-31",
+      "link": "https://gigazine.net/news/20261230-open-notebook",
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」"
     },
     "e227a74f6fcb4f4504bc": {
       "first_seen": "2026-11-12",

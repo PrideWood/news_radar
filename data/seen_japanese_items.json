@@ -30,6 +30,11 @@
       "link": "https://gigazine.net/news/20261028-israeli-company-targeted-starlink-users",
       "title": "イスラエル企業がStarlinkユーザーの位置情報特定や監視を目的として広告を出稿していた可能性大"
     },
+    "00795d02cd0dfcd5c003": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body",
+      "title": "「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選"
+    },
     "007d083c4e38c2287afa": {
       "first_seen": "2026-12-11",
       "link": "https://www.watch.impress.co.jp/docs/news/2164170.html",
@@ -2985,6 +2990,11 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320",
       "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス"
     },
+    "3333db1dc12ce6bdbb54": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270101-9router",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能"
+    },
     "33399083085e1130c244": {
       "first_seen": "2026-12-14",
       "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004001",
@@ -4430,11 +4440,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2158722.html",
       "title": "Wi-Fiルーター、自身で購入が56.1% シェアはバッファロー、満足度はNEC"
     },
-    "4bf3952026884403cc5b": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002492",
-      "title": "NVIDIA、AIファクトリーをコンテナで届ける「DSX POD」発表 アヒル型ロボット「Microduck」も登壇──GTC Berlin基調講演"
-    },
     "4bff977d29662fa2f6a6": {
       "first_seen": "2026-12-17",
       "link": "https://gigazine.net/news/20261217-happyoyster-1-5",
@@ -5290,11 +5295,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2160222.html",
       "title": "JR新宿・秋葉原駅、山手線の発車メロディが「ヨドバシカメラの歌」に"
     },
-    "5a306ed70e9f39e8bb31": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261021-voxtral-3",
-      "title": "リアルタイム文字起こしや特定の人物の音声クローンが可能な音声AI群「Voxtral 3」"
-    },
     "5a3c08ce41eae081ee20": {
       "first_seen": "2026-12-21",
       "link": "https://gigazine.net/news/20261221-anthropic-expand-safeguards",
@@ -5425,11 +5425,6 @@
       "link": "https://gigazine.net/news/20261222-chibi-asr-llm",
       "title": "ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能"
     },
-    "5c5f464c800bc3957745": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.watch.impress.co.jp/docs/news/2150109.html",
-      "title": "日立、AIデータセンターの冷却電力を30%削減するコールドプレート"
-    },
     "5c77c84a86c3798dd374": {
       "first_seen": "2026-12-07",
       "link": "https://www.watch.impress.co.jp/docs/news/2162177.html",
@@ -5555,11 +5550,6 @@
       "link": "https://gigazine.net/news/20261204-ai-agent-context-rot",
       "title": "AIエージェントのセッション履歴が長くなると性能が低下する「コンテキスト腐敗」とは？"
     },
-    "5eabd1e29eea43aa8bec": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261022-permit-pending",
-      "title": "神の如く自由な都市開発を行うのではなく市民の要望を聞き建設計画には議会の承認が必要となる都市シミュレーター「Permit Pending」"
-    },
     "5eb8afa64fea48148872": {
       "first_seen": "2026-12-18",
       "link": "https://www.watch.impress.co.jp/docs/news/2165815.html",
@@ -5629,11 +5619,6 @@
       "first_seen": "2026-10-27",
       "link": "https://www.watch.impress.co.jp/docs/news/2151375.html",
       "title": "GMO不正アクセス、犯人が27日12時の利用者PC攻撃を予告 80億円の金銭要求"
-    },
-    "5fd25723b594d0479cad": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261021-ornith-1-5-122b",
-      "title": "Qwen3.8-Flash-Nextと競合するオープンモデル「Ornith-1.5-122B」が登場"
     },
     "5fec26ed68560e3063e4": {
       "first_seen": "2026-11-12",
@@ -5979,6 +5964,11 @@
       "first_seen": "2026-11-01",
       "link": "https://gigazine.net/news/20261031-m3e-canvas",
       "title": "Material 3 Expressiveの画面をブラウザで組み立てて画面同士をつなぎタップして確かめてそのままAIコーディング用のプロンプトにするツール「M3E Canvas」"
+    },
+    "667c666cc0e67ffaf322": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270101-grok-5-beta",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好"
     },
     "66b307928ad3b9448945": {
       "first_seen": "2026-10-23",
@@ -7089,6 +7079,11 @@
       "first_seen": "2026-11-10",
       "link": "https://www.watch.impress.co.jp/docs/news/2154947.html",
       "title": "楽天、自社衛星通信網を本格整備へ 国家戦略「J-LEO」に採択"
+    },
+    "790245e587d48a982b11": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal",
+      "title": "世界石投げ選手権大会での不正行為スキャンダル"
     },
     "791da9294e91bd019735": {
       "first_seen": "2026-12-01",
@@ -8794,6 +8789,11 @@
       "first_seen": "2026-11-26",
       "link": "https://www.watch.impress.co.jp/docs/news/2159496.html",
       "title": "メルカリ、3年ぶりに“実家”体験復活 「実家の私物そのまま」問題を解消"
+    },
+    "9754b22e0d4fc5e9937d": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+      "title": "「Grok 5」発表 SpaceXやテスラの開発でGPT-6.3 Astra超え"
     },
     "9773101a846edce7e3dd": {
       "first_seen": "2026-11-28",

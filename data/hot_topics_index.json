@@ -1,6 +1,13 @@
 {
   "digests": [
     {
+      "date": "2027-01-02",
+      "file": "data/hot_topics/2027-01-02.json",
+      "title": "Domestic Hot Topics - 2027-01-02",
+      "item_count": 8,
+      "updated_at": "2027-01-01T19:43:48+00:00"
+    },
+    {
       "date": "2027-01-01",
       "file": "data/hot_topics/2027-01-01.json",
       "title": "Domestic Hot Topics - 2027-01-01",

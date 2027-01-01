@@ -2730,11 +2730,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/10/2000003045",
       "title": "三井化学、JSRを1兆8400億円で買収 「国内トップクラスの半導体材料企業に」"
     },
-    "2f93adb558f07cd48d7e": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.itmedia.co.jp/news/article/2610/21/2000002469",
-      "title": "au PAY「使えるお店」、個人事業主約46万人分の情報を無断掲載か 個人情報保護法抵触のおそれも"
-    },
     "2f9caea88d802502ce93": {
       "first_seen": "2026-10-23",
       "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002514",
@@ -2979,6 +2974,11 @@
       "first_seen": "2026-12-23",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331",
       "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める"
+    },
+    "3317b4a827e535f0fb80": {
+      "first_seen": "2027-01-01",
+      "link": "https://gigazine.net/news/20270101-why-medicine-bitter",
+      "title": "なぜ薬は苦いのか？"
     },
     "331e7f59c88ee06c736a": {
       "first_seen": "2026-12-23",
@@ -3235,11 +3235,6 @@
       "link": "https://gigazine.net/news/20261120-rtx-spark-image-video-generation",
       "title": "RTX Spark搭載ノートPCで画像生成AIや動画生成AIのローカル実行速度を検証した結果が公開される"
     },
-    "36ed4e253bc6c19f3057": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.watch.impress.co.jp/docs/news/2149591.html",
-      "title": "ファーウェイ、「WATCH GT 7 Pro」など新スマートウォッチ eSIM対応モデルも"
-    },
     "36f3b12458095e389637": {
       "first_seen": "2026-11-22",
       "link": "https://www.watch.impress.co.jp/docs/news/2158432.html",
@@ -3314,11 +3309,6 @@
       "first_seen": "2026-12-25",
       "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004397",
       "title": "オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で"
-    },
-    "37b0c29aaaedf6ddab45": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.watch.impress.co.jp/docs/news/2150172.html",
-      "title": "PHPの重大脆弱性、発見したのは「GPT-5.6Sol」 OpenAIが防御連携を呼びかけ"
     },
     "37b3bfe49ae72dd86a06": {
       "first_seen": "2026-11-13",
@@ -3555,11 +3545,6 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2156511.html",
       "title": "X、投稿できる画像数を最大20枚まで拡大"
     },
-    "3c1ab04c4cd94a84295b": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261022-nvidia-kumo-relational",
-      "title": "NVIDIAが顧客の離脱や不正利用を追加学習なしで予測するAI「Kumo Relational」を発表"
-    },
     "3c55960436bc38083d53": {
       "first_seen": "2026-11-06",
       "link": "https://gigazine.net/news/20261106-openai-gpt-6-cyber",
@@ -3674,11 +3659,6 @@
       "first_seen": "2026-10-24",
       "link": "https://gigazine.net/news/20261024-xbox-cloud-playtime-pricing",
       "title": "XBOXがクラウドゲーミングサービスの「時間売り」のテストを開始、料金は1時間当たり約38～63円"
-    },
-    "3e26125d210ae1bf3935": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261021-php-php2shell-maintenance",
-      "title": "ニコニコやpixivなど各種ウェブサイトおよびアプリがPHPの緊急パッチに対応するべくメンテナンス入り"
     },
     "3e28f24f1833951c910e": {
       "first_seen": "2026-11-13",
@@ -4009,11 +3989,6 @@
       "first_seen": "2026-12-11",
       "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003977",
       "title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと"
-    },
-    "4380f9f74e070ac63b71": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.watch.impress.co.jp/docs/news/2150159.html",
-      "title": "国内大手サービスで緊急メンテやサービス停止 PHP脆弱性で対策"
     },
     "43856e2d8950541d55e1": {
       "first_seen": "2026-11-11",
@@ -4589,6 +4564,11 @@
       "first_seen": "2026-12-16",
       "link": "https://gigazine.net/news/20261216-openai-preserving-human-understanding",
       "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言"
+    },
+    "4e2f9c23d3915a0fd32e": {
+      "first_seen": "2027-01-01",
+      "link": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work",
+      "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに"
     },
     "4e30aa276e29fdf25379": {
       "first_seen": "2026-11-12",
@@ -5414,6 +5394,11 @@
       "first_seen": "2026-10-27",
       "link": "https://gigazine.net/news/20261027-spiders-sleep-debt-two-stage-sleep",
       "title": "クモにも「寝不足」がある可能性、人間と同様にレム睡眠を経験しており睡眠が短いと睡眠負債が蓄積か"
+    },
+    "5bb42f26b0f97e936832": {
+      "first_seen": "2027-01-01",
+      "link": "https://www.watch.impress.co.jp/docs/topic/2166913.html",
+      "title": "年始の高速道路渋滞、2日がピーク 関越道で最大40km"
     },
     "5bbea02201d60ff86bf9": {
       "first_seen": "2026-11-29",
@@ -8599,6 +8584,11 @@
       "first_seen": "2026-12-27",
       "link": "https://www.watch.impress.co.jp/docs/topic/2168276.html",
       "title": "スマートグラスが身近になった1年 お気に入りと今後への期待【私の2026】"
+    },
+    "9398091b37559d95c9fb": {
+      "first_seen": "2027-01-01",
+      "link": "https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement",
+      "title": "Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ"
     },
     "93b027932d302b5d6a87": {
       "first_seen": "2026-12-11",
@@ -13865,6 +13855,11 @@
       "link": "https://www.watch.impress.co.jp/docs/news/2154002.html",
       "title": "フジテレビ、ドラマ制作に生成AIを積極導入 27年には全ドラマ対応へ"
     },
+    "ec9571f6ff0fa6a93f4d": {
+      "first_seen": "2027-01-01",
+      "link": "https://gigazine.net/news/20270101-top-ten-games-2026",
+      "title": "2026年発売のプレイすべきゲーム10選"
+    },
     "ecbcd7b18a92d944374c": {
       "first_seen": "2026-10-28",
       "link": "https://www.itmedia.co.jp/news/article/2610/28/2000002649",
@@ -14529,6 +14524,11 @@
       "first_seen": "2026-12-01",
       "link": "https://www.watch.impress.co.jp/docs/news/2160613.html",
       "title": "大阪城東部でアリーナ整備へ 三菱地所ら5社が優先交渉権者に"
+    },
+    "f83b985af374934c0979": {
+      "first_seen": "2027-01-01",
+      "link": "https://www.watch.impress.co.jp/docs/topic/2167795.html",
+      "title": "【2027年の祝日】GWは5連休 シルバーウィークは無しでも飛び石多め"
     },
     "f85bd6087c71573e96fc": {
       "first_seen": "2026-12-20",

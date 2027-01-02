@@ -2525,6 +2525,11 @@
       "link": "https://gigazine.net/news/20261228-biological-age-change",
       "title": "血液検査で分かる「生物学的年齢」は採血する時間帯だけで7歳以上も変わることが判明"
     },
+    "2b85c0fb3224c1a2c6ba": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168852.html",
+      "title": "AIボイスレコーダーの「PLAUD」に不正アクセス 一部録音データなどに"
+    },
     "2b8c0144eb37d9966da8": {
       "first_seen": "2026-12-19",
       "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164",
@@ -4580,6 +4585,11 @@
       "link": "https://gigazine.net/news/20261112-hyperloglog-with-coin-toss",
       "title": "数十億人のユーザー数をわずか数KBのメモリで推定できるアルゴリズム「HyperLogLog」とは？"
     },
+    "4e3628a938d3a1b5423e": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.watch.impress.co.jp/docs/topic/2168033.html",
+      "title": "横浜花博の最寄駅「瀬谷」ってどんな街? 駅周辺をブラブラしてきた"
+    },
     "4e799b4025d3e1884787": {
       "first_seen": "2026-11-18",
       "link": "https://www.watch.impress.co.jp/docs/news/2157432.html",
@@ -5074,6 +5084,11 @@
       "first_seen": "2026-12-01",
       "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003578",
       "title": "「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども"
+    },
+    "56a1f26621209b7044fa": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270102-teen-one-word-answer",
+      "title": "子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？"
     },
     "56b07f63007b017dfea6": {
       "first_seen": "2026-11-04",
@@ -5760,6 +5775,11 @@
       "link": "https://gigazine.net/news/20261104-anthropic-flashprove",
       "title": "「特定のAIモデルで出力が生成されたこと」を証明できる仕組み「FlashProve」をAnthropicが開発"
     },
+    "6230be0abc0054bf3510": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168622.html",
+      "title": "G-SHOCK、葛飾北斎デザインに新作 バックライトで“完成”"
+    },
     "624f06b852acfb8070d3": {
       "first_seen": "2026-12-20",
       "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210",
@@ -5795,11 +5815,6 @@
       "link": "https://gigazine.net/news/20261202-google-search-favorite",
       "title": "GoogleがFavorites(お気に入り)機能を発表、検索の優先ソースとDiscoverのフォローを統合＆Google Search ConsoleでAI検索経由のクリック数も確認可能に"
     },
-    "6328fc5c755a85f5ea2e": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261022-php2shell-wiz-openai-calif",
-      "title": "PHPの重大脆弱性「PHP2Shell」はセキュリティ企業のCalifとWizがAIを用いて発見しOpenAIの枠組みを使って対策したことが判明"
-    },
     "632c726f4710bab8d3b0": {
       "first_seen": "2026-10-27",
       "link": "https://gigazine.net/news/20261027-instagram-test-long-form-video",
@@ -5829,11 +5844,6 @@
       "first_seen": "2026-12-31",
       "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461",
       "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究"
-    },
-    "6406e37b3a82917ee05d": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.itmedia.co.jp/news/article/2610/22/2000002488",
-      "title": "Tesla決算、営業益56％減 FSD契約は67％増の174万件 SpaceX合併は「昨日すべて話した」とマスク氏"
     },
     "64117c3f83d0de438d22": {
       "first_seen": "2026-11-16",
@@ -6065,11 +6075,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003241",
       "title": "AIに打ち明けた相談は“広告トラッカー”に筒抜け？ ChatGPT、Claude、Gemini含む42サービスを米大が調査"
     },
-    "681cd394c8f9649c4d4c": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.itmedia.co.jp/news/article/2610/21/2000002451",
-      "title": "不正アクセス急増は“SaaS離れ”を招くか？ 露呈したもう1つの「SaaS is Dead」リスク"
-    },
     "68286dcb2f541f07a869": {
       "first_seen": "2026-12-17",
       "link": "https://gigazine.net/news/20261217-annas-archive-end",
@@ -6094,11 +6099,6 @@
       "first_seen": "2026-12-11",
       "link": "https://www.watch.impress.co.jp/docs/news/2164114.html",
       "title": "名古屋パルコ南館、27年2月28日に営業終了"
-    },
-    "6865308c679db9d0d32d": {
-      "first_seen": "2026-10-22",
-      "link": "https://www.watch.impress.co.jp/docs/news/2150286.html",
-      "title": "Meta、SNSの年齢一律禁止に懸念 日本でもアプリDLに保護者承認を"
     },
     "6871947951d2904e7c3d": {
       "first_seen": "2026-10-28",
@@ -6249,6 +6249,11 @@
       "first_seen": "2026-10-24",
       "link": "https://www.watch.impress.co.jp/docs/news/2150343.html",
       "title": "NTTとJAXA、低軌道衛星で高速伝送や“超広域IoT”を目指す実験に成功"
+    },
+    "6bae569e2a798015da16": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.itmedia.co.jp/news/article/2701/02/2000004289",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫"
     },
     "6bce5c7102aef7568a5d": {
       "first_seen": "2026-10-31",
@@ -6565,11 +6570,6 @@
       "link": "https://gigazine.net/news/20261201-google-account-sms-verification",
       "title": "Googleがアカウント無効化措置の発生を減らすためシステム改善を決定、SMS認証を大幅拡大へ"
     },
-    "71132e031fea21c0534a": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261021-php2shell",
-      "title": "PHPに深刻度「9.2」の脆弱性が2件発覚、サーバー乗っ取りの恐れで緊急パッチを10月21日に公開へ"
-    },
     "712372b184f909909b03": {
       "first_seen": "2026-10-27",
       "link": "https://www.watch.impress.co.jp/docs/news/2151240.html",
@@ -6829,11 +6829,6 @@
       "first_seen": "2026-11-19",
       "link": "https://www.watch.impress.co.jp/docs/news/2157840.html",
       "title": "松坂屋名古屋店 南館に「PARCO_ya名古屋」 27年春開業"
-    },
-    "75476e224c718b69ce57": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261022-claude-duet",
-      "title": "人間の指示なしでAIが自発的にタスクを実行するClaudeのエージェントアプリ「Claude Duet」が発表される"
     },
     "754d11eec54c77e83fdf": {
       "first_seen": "2026-12-09",
@@ -7164,11 +7159,6 @@
       "first_seen": "2026-11-05",
       "link": "https://gigazine.net/news/20261105-openai-image-2-6",
       "title": "OpenAIが画像生成AIツールの「Images 2.6」をリリース、GIF生成に対応し編集工程を細かく制御可能"
-    },
-    "7ace10296bb550b5c1d9": {
-      "first_seen": "2026-10-22",
-      "link": "https://gigazine.net/news/20261022-deepwater-horizon-deep-sea-life",
-      "title": "ディープウォーター・ホライズン原油流出事故から16年が経過してもメキシコ湾の深海生物は約6割減ったまま回復していない実態が明らかに"
     },
     "7ad8f0c0b94ed97674b8": {
       "first_seen": "2026-12-08",
@@ -9554,6 +9544,11 @@
       "first_seen": "2026-11-18",
       "link": "https://www.watch.impress.co.jp/docs/topic/2155933.html",
       "title": "若者はもう検索しない? SNSとAIで変わる買い物のカタチ"
+    },
+    "a468b918fa83922d7707": {
+      "first_seen": "2027-01-02",
+      "link": "https://gigazine.net/news/20270102-elecom-egg-mouse",
+      "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー"
     },
     "a47501bcd5cc6cd889e8": {
       "first_seen": "2026-10-31",
@@ -13654,6 +13649,11 @@
       "first_seen": "2026-10-31",
       "link": "https://www.itmedia.co.jp/news/article/2610/30/2000002767",
       "title": "「低評価でキャラが悲しげな目」 モスバーガーのアンケートがSNSで話題 運営会社に狙いを聞いた"
+    },
+    "e7eda5b31f421fedf8f2": {
+      "first_seen": "2027-01-02",
+      "link": "https://www.watch.impress.co.jp/docs/news/2168840.html",
+      "title": "米政府、耐量子暗号(PQC)への移行加速を要請 優先すべき暗号を明示"
     },
     "e80a206ea4cd43844688": {
       "first_seen": "2026-12-10",
